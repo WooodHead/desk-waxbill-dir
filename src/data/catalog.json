@@ -1,0 +1,2182 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "officernd",
+      "name": "OfficeRnD Flex",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "OfficeRnD Flex: Coworking and flex-office operations platform.",
+      "url": "https://www.officernd.com",
+      "pricingUrl": "https://www.officernd.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "cobot",
+      "name": "Cobot",
+      "cat": "space-ops",
+      "model": "commercial",
+      "desc": "Cobot: Coworking and flex-office operations platform.",
+      "url": "https://www.cobot.me",
+      "pricingUrl": "https://www.cobot.me/en/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "10 paying members entry",
+        "annualMonthly": 81,
+        "monthlyRate": 81,
+        "freeTier": false,
+        "note": "Slider-based pricing on paying members starting at $81/mo for 10 members, white-label member app included.",
+        "sourceUrl": "https://www.cobot.me/en/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "spacebring",
+      "name": "Spacebring",
+      "cat": "space-ops",
+      "model": "commercial",
+      "desc": "Spacebring: Coworking and flex-office operations platform.",
+      "url": "https://www.spacebring.com",
+      "pricingUrl": "https://www.spacebring.com/pricing",
+      "rate": {
+        "unit": "per_location",
+        "planName": "Business (6-mo min)",
+        "annualMonthly": 169,
+        "monthlyRate": 169,
+        "freeTier": false,
+        "note": "Business $169/mo (6-mo min); extra locations $96/mo; +50 active users $81/mo. White-label app $107 first loc + $81 addl.",
+        "sourceUrl": "https://www.spacebring.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "optix",
+      "name": "Optix",
+      "cat": "space-ops",
+      "model": "commercial",
+      "desc": "Optix: Coworking and flex-office operations platform.",
+      "url": "https://www.optixapp.com",
+      "pricingUrl": "https://www.optixapp.com/pricing/",
+      "rate": {
+        "unit": "location_plus_member",
+        "planName": "Base + active users",
+        "annualMonthly": 197,
+        "monthlyRate": 229,
+        "includedMembers": 50,
+        "extraMemberAnnual": 1.72,
+        "extraMemberMonthly": 2,
+        "freeTier": false,
+        "note": "Includes 50 active users; extra active users $1.72/mo annual ($2 monthly). Extra loc $111/$129/mo; branded app $85/$99/mo.",
+        "sourceUrl": "https://www.optixapp.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "nexudus",
+      "name": "Nexudus",
+      "cat": "space-ops",
+      "model": "commercial",
+      "desc": "Nexudus: Coworking and flex-office operations platform.",
+      "url": "https://www.nexudus.com",
+      "pricingUrl": "https://www.nexudus.com/pricing",
+      "rate": {
+        "unit": "per_location",
+        "planName": "Base (up to 75 users)",
+        "annualMonthly": 239,
+        "monthlyRate": 239,
+        "freeTier": false,
+        "note": "$239/loc/mo up to 75 active users; Pro starts at $349/loc/mo. Multi-site add-on $150/mo for up to 5 locations.",
+        "sourceUrl": "https://www.nexudus.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "archie",
+      "name": "Archie",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Archie: Coworking and flex-office operations platform.",
+      "url": "https://archieapp.co",
+      "pricingUrl": "https://archieapp.co/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "proximity",
+      "name": "Proximity",
+      "cat": "space-ops",
+      "model": "commercial",
+      "desc": "Proximity: Coworking and flex-office operations platform.",
+      "url": "https://www.proximity.space",
+      "pricingUrl": "https://www.proximity.space/pricing/",
+      "rate": {
+        "unit": "member_tier",
+        "planName": "Per-location member bands",
+        "annualMonthly": 209,
+        "monthlyRate": 209,
+        "freeTier": false,
+        "tiers": [
+          {
+            "maxMembers": 40,
+            "annualMonthly": 209,
+            "monthlyRate": 209
+          },
+          {
+            "maxMembers": 85,
+            "annualMonthly": 259,
+            "monthlyRate": 259
+          },
+          {
+            "maxMembers": 150,
+            "annualMonthly": 329,
+            "monthlyRate": 329
+          },
+          {
+            "maxMembers": 250,
+            "annualMonthly": 449,
+            "monthlyRate": 449
+          },
+          {
+            "maxMembers": 350,
+            "annualMonthly": 559,
+            "monthlyRate": 559
+          },
+          {
+            "maxMembers": 99999,
+            "annualMonthly": 679,
+            "monthlyRate": 679
+          }
+        ],
+        "note": "USD/loc/mo: <=40 $209, 41-85 $259, 86-150 $329, 151-250 $449, 251-350 $559, >350 $679+. Access-only add-on $99/loc/mo.",
+        "sourceUrl": "https://www.proximity.space/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "coworks",
+      "name": "Coworks",
+      "cat": "space-ops",
+      "model": "commercial",
+      "desc": "Coworks: Coworking and flex-office operations platform.",
+      "url": "https://www.coworks.com",
+      "pricingUrl": "https://www.coworks.com/pricing",
+      "rate": {
+        "unit": "member_tier",
+        "planName": "Hybrid / Premium",
+        "annualMonthly": 149,
+        "monthlyRate": 199,
+        "freeTier": false,
+        "tiers": [
+          {
+            "maxMembers": 150,
+            "annualMonthly": 149,
+            "monthlyRate": 199
+          },
+          {
+            "maxMembers": 99999,
+            "annualMonthly": 249,
+            "monthlyRate": 299
+          }
+        ],
+        "note": "Hybrid up to 150 members: $149/mo annual ($199 monthly). Premium up to 250: $249/mo annual ($299 monthly).",
+        "sourceUrl": "https://www.coworks.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "operate",
+      "name": "Operate (essensys)",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Operate (essensys): Coworking and flex-office operations platform.",
+      "url": "https://essensys.tech",
+      "pricingUrl": "https://essensys.tech/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "yardi-kube",
+      "name": "Yardi Kube",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Yardi Kube: Coworking and flex-office operations platform.",
+      "url": "https://www.yardikube.com",
+      "pricingUrl": "https://www.yardikube.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "sat-deskworks",
+      "name": "Satellite Deskworks",
+      "cat": "space-ops",
+      "model": "commercial",
+      "desc": "Satellite Deskworks: Coworking and flex-office operations platform.",
+      "url": "https://www.satellitedeskworks.com",
+      "pricingUrl": "https://www.mydeskworks.com/pricing",
+      "rate": {
+        "unit": "location_plus_member",
+        "planName": "Pro (40 active included)",
+        "annualMonthly": 155,
+        "monthlyRate": 155,
+        "includedMembers": 40,
+        "extraMemberAnnual": 1.6,
+        "extraMemberMonthly": 1.6,
+        "freeTier": false,
+        "note": "Pro $155/loc/mo includes 40 active members, then $1.60/extra user. Starter $125/loc/mo includes up to 25 active members.",
+        "sourceUrl": "https://www.mydeskworks.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "deskworks",
+      "name": "Deskworks",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Deskworks: Coworking and flex-office operations platform.",
+      "url": "https://deskworks.com",
+      "pricingUrl": "https://deskworks.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "bisner",
+      "name": "Bisner",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Bisner: Coworking and flex-office operations platform.",
+      "url": "https://www.bisner.com",
+      "pricingUrl": "https://www.bisner.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "habu",
+      "name": "Habu",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Habu: Coworking and flex-office operations platform.",
+      "url": "https://www.habu.co",
+      "pricingUrl": "https://www.habu.co/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "digicuro",
+      "name": "DigiCuro",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "DigiCuro: Coworking and flex-office operations platform.",
+      "url": "https://www.digicuro.com",
+      "pricingUrl": "https://www.digicuro.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "coworked",
+      "name": "Officernd Hybrid",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Officernd Hybrid: Coworking and flex-office operations platform.",
+      "url": "https://www.officernd.com/hybrid-work-software/",
+      "pricingUrl": "https://www.officernd.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "desktime-cw",
+      "name": "DeskTime",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "DeskTime: Coworking and flex-office operations platform.",
+      "url": "https://desktime.com",
+      "pricingUrl": "https://desktime.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "upflex",
+      "name": "Upflex",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Upflex: Coworking and flex-office operations platform.",
+      "url": "https://upflex.com",
+      "pricingUrl": "https://upflex.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "deskpass",
+      "name": "Deskpass",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Deskpass: Coworking and flex-office operations platform.",
+      "url": "https://www.deskpass.com",
+      "pricingUrl": "https://www.deskpass.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "gable",
+      "name": "Gable",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Gable: Coworking and flex-office operations platform.",
+      "url": "https://www.gable.to",
+      "pricingUrl": "https://www.gable.to/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "postscan",
+      "name": "PostScan Mail",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "PostScan Mail: Coworking and flex-office operations platform.",
+      "url": "https://www.postscanmail.com",
+      "pricingUrl": "https://www.postscanmail.com/pricing.html",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "earthclass",
+      "name": "Earth Class Mail",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Earth Class Mail: Coworking and flex-office operations platform.",
+      "url": "https://www.earthclassmail.com",
+      "pricingUrl": "https://www.earthclassmail.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "sphere-cw",
+      "name": "SpaceIQ",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "SpaceIQ: Coworking and flex-office operations platform.",
+      "url": "https://spaceiq.com",
+      "pricingUrl": "https://spaceiq.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "office-space",
+      "name": "OfficeSpace",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "OfficeSpace: Coworking and flex-office operations platform.",
+      "url": "https://www.officespacesoftware.com",
+      "pricingUrl": "https://www.officespacesoftware.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "archibus",
+      "name": "Eptura",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Eptura: Coworking and flex-office operations platform.",
+      "url": "https://eptura.com",
+      "pricingUrl": "https://eptura.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "spacent",
+      "name": "Spacent",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Spacent: Coworking and flex-office operations platform.",
+      "url": "https://www.spacent.com",
+      "pricingUrl": "https://www.spacent.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "tactic-cw",
+      "name": "Tactic",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Tactic: Coworking and flex-office operations platform.",
+      "url": "https://www.gettactic.com",
+      "pricingUrl": "https://www.gettactic.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wayfinding",
+      "name": "Mappedin",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Mappedin: Coworking and flex-office operations platform.",
+      "url": "https://www.mappedin.com",
+      "pricingUrl": "https://www.mappedin.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "maze-map",
+      "name": "MazeMap",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "MazeMap: Coworking and flex-office operations platform.",
+      "url": "https://www.mazemap.com",
+      "pricingUrl": "https://www.mazemap.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "swipedon",
+      "name": "SwipedOn",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "SwipedOn: Coworking and flex-office operations platform.",
+      "url": "https://www.swipedon.com",
+      "pricingUrl": "https://www.swipedon.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "traction-guest",
+      "name": "Sign In App",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Sign In App: Coworking and flex-office operations platform.",
+      "url": "https://signinapp.com",
+      "pricingUrl": "https://signinapp.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "greetly",
+      "name": "Greetly",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Greetly: Coworking and flex-office operations platform.",
+      "url": "https://www.greetly.com",
+      "pricingUrl": "https://www.greetly.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "sine-cw",
+      "name": "Honeywell Sine",
+      "cat": "space-ops",
+      "model": "quote",
+      "desc": "Honeywell Sine: Coworking and flex-office operations platform.",
+      "url": "https://www.sine.co",
+      "pricingUrl": "https://www.sine.co/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "skedda",
+      "name": "Skedda",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "Skedda: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.skedda.com",
+      "pricingUrl": "https://www.skedda.com/pricing",
+      "rate": {
+        "unit": "per_location",
+        "planName": "Starter (15 spaces)",
+        "annualMonthly": 99,
+        "monthlyRate": 99,
+        "freeTier": false,
+        "note": "Billed annually per space tier: 15 spaces $99, 20 $149, 25 $199, 35 $249, 45 $349/mo. Visitor add-on $99/mo.",
+        "sourceUrl": "https://www.skedda.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "deskbird",
+      "name": "deskbird",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "deskbird: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.deskbird.com",
+      "pricingUrl": "https://www.deskbird.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Active user (25+ min)",
+        "annualMonthly": 3.75,
+        "monthlyRate": 3.75,
+        "freeTier": false,
+        "note": "Published from $3.75 per active user/month starting from 25 users for hybrid desk and room scheduling.",
+        "sourceUrl": "https://www.deskbird.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "robin",
+      "name": "Robin",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Robin: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://robinpowered.com",
+      "pricingUrl": "https://robinpowered.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "kadence",
+      "name": "Kadence",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Kadence: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://kadence.co",
+      "pricingUrl": "https://kadence.co/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "envoy",
+      "name": "Envoy",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "Envoy: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://envoy.com",
+      "pricingUrl": "https://envoy.com/pricing/",
+      "rate": {
+        "unit": "per_location",
+        "planName": "Visitors (annual)",
+        "annualMonthly": 362,
+        "monthlyRate": 362,
+        "freeTier": false,
+        "note": "Visitors $362/loc/mo billed annually. Desks/Rooms $5/resource/mo; Deliveries $250/loc/mo; Protect $2/user/mo.",
+        "sourceUrl": "https://envoy.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "joan",
+      "name": "Joan",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "Joan: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://getjoan.com",
+      "pricingUrl": "https://getjoan.com/pricing/",
+      "rate": {
+        "unit": "per_location",
+        "planName": "Device license base",
+        "annualMonthly": 51,
+        "monthlyRate": 51,
+        "freeTier": false,
+        "note": "Starts at $51/mo; each extra connected display device license is $10.99/mo.",
+        "sourceUrl": "https://getjoan.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "deskflex",
+      "name": "DeskFlex",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "DeskFlex: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.deskflex.com",
+      "pricingUrl": "https://www.deskflex.com/pricing/",
+      "rate": {
+        "unit": "per_location",
+        "planName": "Growth",
+        "annualMonthly": 50,
+        "monthlyRate": 50,
+        "freeTier": false,
+        "note": "Growth $50/mo for hybrid desk scheduling; Professional $75/mo with Entra and Okta SSO.",
+        "sourceUrl": "https://www.deskflex.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "ronspot",
+      "name": "Ronspot",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Ronspot: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://ronspotflexwork.com",
+      "pricingUrl": "https://ronspotflexwork.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "officely",
+      "name": "Officely",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "Officely: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.getofficely.com",
+      "pricingUrl": "https://www.getofficely.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "$500/mo minimum",
+        "annualMonthly": 500,
+        "monthlyRate": 500,
+        "freeTier": false,
+        "note": "$2/bookable space/mo billed annually ($2.50 monthly) with a $500/mo minimum commitment.",
+        "sourceUrl": "https://www.getofficely.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "gcal-room",
+      "name": "Appspace",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Appspace: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.appspace.com",
+      "pricingUrl": "https://www.appspace.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "eden-wp",
+      "name": "Eden Workplace",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Eden Workplace: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.edenworkplace.com",
+      "pricingUrl": "https://www.edenworkplace.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "smartway2",
+      "name": "Smartway2",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Smartway2: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.smartway2.com",
+      "pricingUrl": "https://www.smartway2.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "evoko",
+      "name": "Evoko",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Evoko: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://evoko.se",
+      "pricingUrl": "https://evoko.se/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "neat-pad",
+      "name": "Neat",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Neat: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://neat.no",
+      "pricingUrl": "https://neat.no/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "meeting-room-365",
+      "name": "Meeting Room 365",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "Meeting Room 365: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.meetingroom365.com",
+      "pricingUrl": "https://www.meetingroom365.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Room display",
+        "annualMonthly": 9,
+        "monthlyRate": 9,
+        "freeTier": false,
+        "note": "Meeting Room Display $9/mo, Room TV $9/mo, Desk Booking $19/mo, Visitor Kiosk $49/mo.",
+        "sourceUrl": "https://www.meetingroom365.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "room-manager",
+      "name": "Condeco",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Condeco: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.eptura.com",
+      "pricingUrl": "https://www.eptura.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "dibsido",
+      "name": "Dibsido",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Dibsido: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://dibsido.com",
+      "pricingUrl": "https://dibsido.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "flexwhere",
+      "name": "Flexwhere",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Flexwhere: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://flexwhere.com",
+      "pricingUrl": "https://flexwhere.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "deskme",
+      "name": "Deskeo",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Deskeo: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.deskeo.com",
+      "pricingUrl": "https://www.deskeo.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "wox-desk",
+      "name": "WorkInSync",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "WorkInSync: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.workinsync.io",
+      "pricingUrl": "https://www.workinsync.io/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "unspot",
+      "name": "Unspot",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Unspot: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://unspot.com",
+      "pricingUrl": "https://unspot.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "cal-com-host",
+      "name": "Cal.com",
+      "cat": "desk-rooms",
+      "model": "freemium",
+      "desc": "Cal.com: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://cal.com",
+      "pricingUrl": "https://cal.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Teams",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free forever for individuals; Teams $12/user/mo; Organizations $28/user/mo.",
+        "sourceUrl": "https://cal.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "calendly-cw",
+      "name": "Calendly",
+      "cat": "desk-rooms",
+      "model": "freemium",
+      "desc": "Calendly: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://calendly.com",
+      "pricingUrl": "https://calendly.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Standard",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free tier available; Standard $10/seat/mo; Teams $16/seat/mo; Enterprise starts at $15k/yr.",
+        "sourceUrl": "https://calendly.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "savvycal-cw",
+      "name": "SavvyCal",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "SavvyCal: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://savvycal.com",
+      "pricingUrl": "https://savvycal.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "freeTier": false,
+        "note": "Basic $10/user/mo billed annually ($12 monthly) for shared room and tour scheduling links.",
+        "sourceUrl": "https://savvycal.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "youcanbook-cw",
+      "name": "YouCanBookMe",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "YouCanBookMe: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://youcanbook.me",
+      "pricingUrl": "https://youcanbook.me/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "acuity-cw",
+      "name": "Acuity Scheduling",
+      "cat": "desk-rooms",
+      "model": "commercial",
+      "desc": "Acuity Scheduling: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://acuityscheduling.com",
+      "pricingUrl": "https://acuityscheduling.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 16,
+        "monthlyRate": 20,
+        "freeTier": false,
+        "note": "Starter $16/$20 mo, Standard $27/$34 mo, Premium $55/$69 mo (annual/monthly).",
+        "sourceUrl": "https://acuityscheduling.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "setmore-cw",
+      "name": "Setmore",
+      "cat": "desk-rooms",
+      "model": "freemium",
+      "desc": "Setmore: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.setmore.com",
+      "pricingUrl": "https://www.setmore.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Pro",
+        "annualMonthly": 5,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free up to 4 users; Pro $5/user/mo billed annually ($12 monthly) with unlimited staff.",
+        "sourceUrl": "https://www.setmore.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "zoho-book-cw",
+      "name": "Zoho Bookings",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Zoho Bookings: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.zoho.com/bookings/",
+      "pricingUrl": "https://www.zoho.com/bookings/pricing.html",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "tidyc-cw",
+      "name": "TidyCal",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "TidyCal: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://tidycal.com",
+      "pricingUrl": "https://tidycal.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "zoom-rooms",
+      "name": "Zoom Rooms",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Zoom Rooms: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://zoom.us/zoomrooms",
+      "pricingUrl": "https://zoom.us/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "teams-rooms",
+      "name": "Microsoft Teams",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Microsoft Teams: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://www.microsoft.com/en-us/microsoft-teams/microsoft-teams-rooms",
+      "pricingUrl": "https://www.microsoft.com/en-us/microsoft-teams/compare-microsoft-teams-options",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "g-workspace-cw",
+      "name": "Google Workspace",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Google Workspace: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://workspace.google.com",
+      "pricingUrl": "https://workspace.google.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "doodle-cw",
+      "name": "Doodle",
+      "cat": "desk-rooms",
+      "model": "quote",
+      "desc": "Doodle: Hot-desk, meeting room, and scheduling tool.",
+      "url": "https://doodle.com",
+      "pricingUrl": "https://doodle.com/en/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "kisi",
+      "name": "Kisi",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Kisi: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.getkisi.com",
+      "pricingUrl": "https://www.getkisi.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "salto-ks",
+      "name": "Salto KS",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Salto KS: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://saltoks.com",
+      "pricingUrl": "https://saltoks.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "brivo",
+      "name": "Brivo",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Brivo: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.brivo.com",
+      "pricingUrl": "https://www.brivo.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "openpath",
+      "name": "Avigilon Alta",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Avigilon Alta: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.avigilon.com/access-control",
+      "pricingUrl": "https://www.avigilon.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "pdk-access",
+      "name": "PDK",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "PDK: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.prodatakey.com",
+      "pricingUrl": "https://www.prodatakey.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "genea",
+      "name": "Genea",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Genea: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.getgenea.com",
+      "pricingUrl": "https://www.getgenea.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "verkada",
+      "name": "Verkada",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Verkada: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.verkada.com",
+      "pricingUrl": "https://www.verkada.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "unifi-access",
+      "name": "Ubiquiti UniFi",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Ubiquiti UniFi: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://ui.com",
+      "pricingUrl": "https://ui.com/door-access",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "ironwifi",
+      "name": "IronWifi",
+      "cat": "access-wifi",
+      "model": "commercial",
+      "desc": "IronWifi: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.ironwifi.com",
+      "pricingUrl": "https://www.ironwifi.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Guest WiFi minimum",
+        "annualMonthly": 65,
+        "monthlyRate": 65,
+        "freeTier": false,
+        "note": "Guest WiFi $13/AP/mo with $65/mo minimum; employee RADIUS WiFi from $6.50/user/mo.",
+        "sourceUrl": "https://www.ironwifi.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "purple-wifi",
+      "name": "Purple WiFi",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Purple WiFi: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://purple.ai",
+      "pricingUrl": "https://purple.ai/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "spotipo",
+      "name": "Spotipo",
+      "cat": "access-wifi",
+      "model": "commercial",
+      "desc": "Spotipo: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.spotipo.com",
+      "pricingUrl": "https://www.spotipo.com/pricing-latest",
+      "rate": {
+        "unit": "per_location",
+        "planName": "Starter captive portal",
+        "annualMonthly": 59,
+        "monthlyRate": 59,
+        "freeTier": false,
+        "note": "Starter $59/loc/mo for guest WiFi capture; Pro $79/loc/mo adds paid vouchers and higher capacity.",
+        "sourceUrl": "https://www.spotipo.com/pricing-latest",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "clouds-wifi",
+      "name": "Splash Access",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Splash Access: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.splashaccess.com",
+      "pricingUrl": "https://www.splashaccess.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "ezeep",
+      "name": "ezeep Blue",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "ezeep Blue: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.ezeep.com",
+      "pricingUrl": "https://www.ezeep.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "papercut",
+      "name": "PaperCut",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "PaperCut: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.papercut.com",
+      "pricingUrl": "https://www.papercut.com/products/mf/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "printix",
+      "name": "Printix",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Printix: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.printix.net",
+      "pricingUrl": "https://www.printix.net/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "printerlogic",
+      "name": "Vasion Print",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Vasion Print: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.printerlogic.com",
+      "pricingUrl": "https://www.printerlogic.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "gantner",
+      "name": "Gantner Lockers",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Gantner Lockers: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.gantner.com",
+      "pricingUrl": "https://www.gantner.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "yellowbox",
+      "name": "Yellowbox",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Yellowbox: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.yellowbox.co",
+      "pricingUrl": "https://www.yellowbox.co/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "snaile",
+      "name": "Snaile Lockers",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Snaile Lockers: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://snailelockers.com",
+      "pricingUrl": "https://snailelockers.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "parcel-pend",
+      "name": "Parcel Pending",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Parcel Pending: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.parcelpending.com",
+      "pricingUrl": "https://www.parcelpending.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "open-door",
+      "name": "Tapkey",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Tapkey: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.tapkey.com",
+      "pricingUrl": "https://www.tapkey.com/en/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "seam-api",
+      "name": "Seam",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Seam: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.seam.co",
+      "pricingUrl": "https://www.seam.co/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "meter-net",
+      "name": "Meter",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Meter: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.meter.com",
+      "pricingUrl": "https://www.meter.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "rhombus",
+      "name": "Rhombus",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Rhombus: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.rhombus.com",
+      "pricingUrl": "https://www.rhombus.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "swift-lanes",
+      "name": "Swiftlane",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Swiftlane: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.swiftlane.com",
+      "pricingUrl": "https://www.swiftlane.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "butterflymx",
+      "name": "ButterflyMX",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "ButterflyMX: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://butterflymx.com",
+      "pricingUrl": "https://butterflymx.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "kantech",
+      "name": "Kantech",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Kantech: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.kantech.com",
+      "pricingUrl": "https://www.kantech.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "dormakaba",
+      "name": "dormakaba",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "dormakaba: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.dormakaba.com",
+      "pricingUrl": "https://www.dormakaba.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "latch-cw",
+      "name": "Door.com (Latch)",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Door.com (Latch): Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.door.com",
+      "pricingUrl": "https://www.door.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "cloudkeys",
+      "name": "Acre Access",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Acre Access: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://acresecurity.com",
+      "pricingUrl": "https://acresecurity.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "smart-wifi",
+      "name": "Beambox",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "Beambox: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://beambox.com",
+      "pricingUrl": "https://beambox.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "ubiquiti-id",
+      "name": "UniFi Identity",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "UniFi Identity: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://ui.com/identity",
+      "pricingUrl": "https://ui.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "netgear-cw",
+      "name": "NETGEAR Insight",
+      "cat": "access-wifi",
+      "model": "quote",
+      "desc": "NETGEAR Insight: Smart access, guest Wi-Fi, print, or mail tool.",
+      "url": "https://www.netgear.com/business/services/insight/",
+      "pricingUrl": "https://www.netgear.com/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "stripe-billing",
+      "name": "Stripe Billing",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Stripe Billing: Member billing, contracts, CRM, or support tool.",
+      "url": "https://stripe.com/billing",
+      "pricingUrl": "https://stripe.com/billing/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "gocardless",
+      "name": "GoCardless",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "GoCardless: Member billing, contracts, CRM, or support tool.",
+      "url": "https://gocardless.com",
+      "pricingUrl": "https://gocardless.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "chargebee",
+      "name": "Chargebee",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Chargebee: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.chargebee.com",
+      "pricingUrl": "https://www.chargebee.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "recurly",
+      "name": "Recurly",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Recurly: Member billing, contracts, CRM, or support tool.",
+      "url": "https://recurly.com",
+      "pricingUrl": "https://recurly.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "paddle-cw",
+      "name": "Paddle",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Paddle: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.paddle.com",
+      "pricingUrl": "https://www.paddle.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "xero-cw",
+      "name": "Xero",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Xero: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.xero.com/us/",
+      "pricingUrl": "https://www.xero.com/us/pricing-plans/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Early (list USD)",
+        "annualMonthly": 27,
+        "monthlyRate": 27,
+        "freeTier": false,
+        "note": "Standard US list after intro promo: Early $27/mo, Growing $59/mo, Established $97/mo.",
+        "sourceUrl": "https://www.xero.com/us/pricing-plans/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "quickbooks-cw",
+      "name": "QuickBooks Online",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "QuickBooks Online: Member billing, contracts, CRM, or support tool.",
+      "url": "https://quickbooks.intuit.com",
+      "pricingUrl": "https://quickbooks.intuit.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "zoho-books-cw",
+      "name": "Zoho Books",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Zoho Books: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.zoho.com/books/",
+      "pricingUrl": "https://www.zoho.com/books/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "bill-com-cw",
+      "name": "BILL",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "BILL: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.bill.com",
+      "pricingUrl": "https://www.bill.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "docusign-cw",
+      "name": "Docusign",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Docusign: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.docusign.com",
+      "pricingUrl": "https://www.docusign.com/products-and-pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Personal (5 env/mo)",
+        "annualMonthly": 11,
+        "monthlyRate": 11,
+        "freeTier": false,
+        "note": "Personal $11/mo ($132/yr); Standard $30/user/mo annual; Business Pro $45/user/mo annual.",
+        "sourceUrl": "https://www.docusign.com/products-and-pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "pandadoc-cw",
+      "name": "PandaDoc",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "PandaDoc: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.pandadoc.com",
+      "pricingUrl": "https://www.pandadoc.com/pricing/",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Starter",
+        "annualMonthly": 19,
+        "monthlyRate": 35,
+        "freeTier": true,
+        "note": "Free up to 5 docs/mo; Starter $19/seat/mo annual ($35 mo); Business $49/seat/mo annual ($65 mo).",
+        "sourceUrl": "https://www.pandadoc.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "dropbox-sign",
+      "name": "Dropbox Sign",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Dropbox Sign: Member billing, contracts, CRM, or support tool.",
+      "url": "https://sign.dropbox.com",
+      "pricingUrl": "https://sign.dropbox.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "hubspot-cw",
+      "name": "HubSpot",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "HubSpot: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.hubspot.com",
+      "pricingUrl": "https://www.hubspot.com/pricing/marketing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "pipedrive-cw",
+      "name": "Pipedrive",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Pipedrive: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.pipedrive.com",
+      "pricingUrl": "https://www.pipedrive.com/en/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "activecamp-cw",
+      "name": "ActiveCampaign",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "ActiveCampaign: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.activecampaign.com",
+      "pricingUrl": "https://www.activecampaign.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "brevo-cw",
+      "name": "Brevo",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Brevo: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.brevo.com",
+      "pricingUrl": "https://www.brevo.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter (5k emails)",
+        "annualMonthly": 8.08,
+        "monthlyRate": 9,
+        "freeTier": true,
+        "note": "Starter $9/mo or $97/yr ($8.08/mo eff.); Standard $18/mo or $194/yr for member email automation.",
+        "sourceUrl": "https://www.brevo.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "mailchimp-cw",
+      "name": "Mailchimp",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Mailchimp: Member billing, contracts, CRM, or support tool.",
+      "url": "https://mailchimp.com",
+      "pricingUrl": "https://mailchimp.com/pricing/marketing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essentials",
+        "annualMonthly": 13,
+        "monthlyRate": 13,
+        "freeTier": true,
+        "note": "Free up to 250 contacts; Essentials from $13/mo; Standard from $20/mo; Premium from $350/mo.",
+        "sourceUrl": "https://mailchimp.com/pricing/marketing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "crisp-cw",
+      "name": "Crisp",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Crisp: Member billing, contracts, CRM, or support tool.",
+      "url": "https://crisp.chat",
+      "pricingUrl": "https://crisp.chat/en/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Mini (per workspace)",
+        "annualMonthly": 45,
+        "monthlyRate": 45,
+        "freeTier": true,
+        "note": "Workspace flat pricing: Mini $45/mo and Essentials $95/mo for front-desk member chat.",
+        "sourceUrl": "https://crisp.chat/en/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "intercom-cw",
+      "name": "Intercom",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Intercom: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.intercom.com",
+      "pricingUrl": "https://www.intercom.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "helpscout-cw",
+      "name": "Help Scout",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Help Scout: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.helpscout.com",
+      "pricingUrl": "https://www.helpscout.com/pricing/",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Standard",
+        "annualMonthly": 25,
+        "monthlyRate": 30,
+        "freeTier": false,
+        "note": "Standard $25/user/mo annual ($30 monthly); Plus $45/user/mo annual ($54 monthly).",
+        "sourceUrl": "https://www.helpscout.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "zendesk-cw",
+      "name": "Zendesk",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Zendesk: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.zendesk.com",
+      "pricingUrl": "https://www.zendesk.com/pricing/",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Support Team",
+        "annualMonthly": 19,
+        "monthlyRate": 19,
+        "freeTier": false,
+        "note": "Support Team $19/agent/mo annual; Suite Team $55/agent/mo; Suite Pro $115/agent/mo.",
+        "sourceUrl": "https://www.zendesk.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "slack-cw",
+      "name": "Slack",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Slack: Member billing, contracts, CRM, or support tool.",
+      "url": "https://slack.com",
+      "pricingUrl": "https://slack.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Pro",
+        "annualMonthly": 7.25,
+        "monthlyRate": 8.75,
+        "freeTier": true,
+        "note": "Free 90-day history; Pro $7.25/user/mo annual ($8.75 mo); Business+ $15 annual ($18 mo).",
+        "sourceUrl": "https://slack.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "discord-cw",
+      "name": "Discord",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Discord: Member billing, contracts, CRM, or support tool.",
+      "url": "https://discord.com",
+      "pricingUrl": "https://discord.com/nitro",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "circle-cw",
+      "name": "Circle",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Circle: Member billing, contracts, CRM, or support tool.",
+      "url": "https://circle.so",
+      "pricingUrl": "https://circle.so/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Professional",
+        "annualMonthly": 89,
+        "monthlyRate": 89,
+        "freeTier": false,
+        "note": "Professional $89/mo, Business $199/mo, Scale $419/mo for hosted member communities.",
+        "sourceUrl": "https://circle.so/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "mighty-cw",
+      "name": "Mighty Networks",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Mighty Networks: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.mightynetworks.com",
+      "pricingUrl": "https://www.onmighty.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 79,
+        "monthlyRate": 79,
+        "freeTier": false,
+        "note": "Starter $79/mo, Momentum $209/mo, Path to Pro $419/mo billed annually.",
+        "sourceUrl": "https://www.onmighty.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "notion-cw",
+      "name": "Notion",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Notion: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.notion.so",
+      "pricingUrl": "https://www.notion.so/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Plus",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free personal tier; Plus $10/seat/mo; Business $20/seat/mo; custom domain $8/$10/mo.",
+        "sourceUrl": "https://www.notion.so/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "airtable-cw",
+      "name": "Airtable",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Airtable: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.airtable.com",
+      "pricingUrl": "https://www.airtable.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Team",
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "freeTier": true,
+        "note": "Team $20/user/mo billed annually; Business $45/user/mo billed annually for ops bases.",
+        "sourceUrl": "https://www.airtable.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "linear-cw",
+      "name": "Linear",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Linear: Member billing, contracts, CRM, or support tool.",
+      "url": "https://linear.app",
+      "pricingUrl": "https://linear.app/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free unlimited members (2 teams, 250 issues); Basic $10/user/mo billed yearly.",
+        "sourceUrl": "https://linear.app/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "zapier-cw",
+      "name": "Zapier",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Zapier: Member billing, contracts, CRM, or support tool.",
+      "url": "https://zapier.com",
+      "pricingUrl": "https://zapier.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Professional (750 tasks)",
+        "annualMonthly": 19.99,
+        "monthlyRate": 19.99,
+        "freeTier": true,
+        "note": "Free 100 tasks/mo; Professional from $19.99/mo billed annually; Team from $69/mo.",
+        "sourceUrl": "https://zapier.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "make-cw",
+      "name": "Make",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Make: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.make.com",
+      "pricingUrl": "https://www.make.com/en/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "typeform-cw",
+      "name": "Typeform",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Typeform: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.typeform.com",
+      "pricingUrl": "https://www.typeform.com/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "tally-cw",
+      "name": "Tally",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Tally: Member billing, contracts, CRM, or support tool.",
+      "url": "https://tally.so",
+      "pricingUrl": "https://tally.so/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "openphone-cw",
+      "name": "Quo (OpenPhone)",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Quo (OpenPhone): Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.openphone.com",
+      "pricingUrl": "https://www.quo.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Starter",
+        "annualMonthly": 15,
+        "monthlyRate": 19,
+        "freeTier": false,
+        "note": "Rebranded Quo: Starter $15/user/mo annual ($19 mo), Business $23 ($33 mo), Scale $35 ($47 mo).",
+        "sourceUrl": "https://www.quo.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "ringcentral-cw",
+      "name": "RingCentral",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "RingCentral: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.ringcentral.com",
+      "pricingUrl": "https://www.ringcentral.com/office/plansandpricing.html",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "loom-cw",
+      "name": "Loom",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Loom: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.loom.com",
+      "pricingUrl": "https://www.loom.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Business",
+        "annualMonthly": 18,
+        "monthlyRate": 18,
+        "freeTier": true,
+        "note": "Starter $0 (25 videos); Business $18/user/mo; Business+AI $24/user/mo for space tours.",
+        "sourceUrl": "https://www.loom.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "eventbrite-cw",
+      "name": "Eventbrite",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Eventbrite: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.eventbrite.com",
+      "pricingUrl": "https://www.eventbrite.com/organizer/pricing/",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "luma-cw",
+      "name": "Luma",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Luma: Member billing, contracts, CRM, or support tool.",
+      "url": "https://lu.ma",
+      "pricingUrl": "https://lu.ma/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "plausible-cw",
+      "name": "Plausible",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "Plausible: Member billing, contracts, CRM, or support tool.",
+      "url": "https://plausible.io",
+      "pricingUrl": "https://plausible.io/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "posthog-cw",
+      "name": "PostHog",
+      "cat": "billing-crm",
+      "model": "quote",
+      "desc": "PostHog: Member billing, contracts, CRM, or support tool.",
+      "url": "https://posthog.com",
+      "pricingUrl": "https://posthog.com/pricing",
+      "rate": null,
+      "oss": null
+    },
+    {
+      "slug": "webflow-cw",
+      "name": "Webflow",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Webflow: Member billing, contracts, CRM, or support tool.",
+      "url": "https://webflow.com",
+      "pricingUrl": "https://webflow.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic site",
+        "annualMonthly": 15,
+        "monthlyRate": 15,
+        "freeTier": true,
+        "note": "Basic $15/mo billed yearly; CMS $25/mo billed yearly for marketing and tour pages.",
+        "sourceUrl": "https://webflow.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "framer-cw",
+      "name": "Framer",
+      "cat": "billing-crm",
+      "model": "freemium",
+      "desc": "Framer: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.framer.com",
+      "pricingUrl": "https://www.framer.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic site",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "freeTier": true,
+        "note": "Free Framer subdomain; Basic $10/mo yearly; Pro $30/mo yearly; extra editors $20/mo.",
+        "sourceUrl": "https://www.framer.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "ghost-cw",
+      "name": "Ghost",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Ghost: Member billing, contracts, CRM, or support tool.",
+      "url": "https://ghost.org",
+      "pricingUrl": "https://ghost.org/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 18,
+        "monthlyRate": 18,
+        "freeTier": false,
+        "note": "Starter $18/mo billed yearly; Publisher $29/mo (3 staff); Business $199/mo (15 staff).",
+        "sourceUrl": "https://ghost.org/pricing/",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "memberstack",
+      "name": "Memberstack",
+      "cat": "billing-crm",
+      "model": "commercial",
+      "desc": "Memberstack: Member billing, contracts, CRM, or support tool.",
+      "url": "https://www.memberstack.com",
+      "pricingUrl": "https://www.memberstack.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic (yearly)",
+        "annualMonthly": 25,
+        "monthlyRate": 29,
+        "freeTier": false,
+        "note": "Basic $25/mo billed yearly (+4% fee) or $29/mo monthly for gated member portals.",
+        "sourceUrl": "https://www.memberstack.com/pricing",
+        "verifiedDate": "2026-12-25"
+      },
+      "oss": null
+    },
+    {
+      "slug": "cal-com-oss",
+      "name": "Cal.com",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "Scheduling infrastructure for absolutely",
+      "url": "https://cal.com",
+      "pricingUrl": "https://github.com/calcom/cal.diy",
+      "rate": null,
+      "oss": {
+        "repo": "calcom/cal.diy",
+        "license": "MIT",
+        "stars": 51088,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "listmonk-oss",
+      "name": "listmonk",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single\u2026",
+      "url": "https://listmonk.app",
+      "pricingUrl": "https://github.com/knadh/listmonk",
+      "rate": null,
+      "oss": {
+        "repo": "knadh/listmonk",
+        "license": "AGPL-3.0",
+        "stars": 24844,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "krayin-crm-oss",
+      "name": "Krayin CRM",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales",
+      "url": "https://krayincrm.com",
+      "pricingUrl": "https://github.com/krayin/laravel-crm",
+      "rate": null,
+      "oss": {
+        "repo": "krayin/laravel-crm",
+        "license": "MIT",
+        "stars": 24424,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "docmost-oss",
+      "name": "Docmost",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source\u2026",
+      "url": "https://docmost.com",
+      "pricingUrl": "https://github.com/docmost/docmost",
+      "rate": null,
+      "oss": {
+        "repo": "docmost/docmost",
+        "license": "AGPL-3.0",
+        "stars": 22740,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "netbox-oss",
+      "name": "NetBox",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud\u2026",
+      "url": "https://netboxlabs.com",
+      "pricingUrl": "https://github.com/netbox-community/netbox",
+      "rate": null,
+      "oss": {
+        "repo": "netbox-community/netbox",
+        "license": "Apache-2.0",
+        "stars": 22208,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "plunk-oss",
+      "name": "Plunk",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "The Open-Source Email",
+      "url": "https://www.useplunk.com",
+      "pricingUrl": "https://github.com/useplunk/plunk",
+      "rate": null,
+      "oss": {
+        "repo": "useplunk/plunk",
+        "license": "AGPL-3.0",
+        "stars": 5689,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "easyappointments-oss",
+      "name": "Easy!Appointments",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": ":date: Easy!Appointments - Self Hosted Appointment",
+      "url": "https://easyappointments.org",
+      "pricingUrl": "https://github.com/alextselegidis/easyappointments",
+      "rate": null,
+      "oss": {
+        "repo": "alextselegidis/easyappointments",
+        "license": "GPL-3.0",
+        "stars": 4566,
+        "pushedAt": "2026-12-21",
+        "archived": false
+      }
+    },
+    {
+      "slug": "freeradius-oss",
+      "name": "FreeRADIUS",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "FreeRADIUS - A multi-protocol policy",
+      "url": "https://freeradius.org",
+      "pricingUrl": "https://github.com/FreeRADIUS/freeradius-server",
+      "rate": null,
+      "oss": {
+        "repo": "FreeRADIUS/freeradius-server",
+        "license": "GPL-2.0",
+        "stars": 2715,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "seatsurfing-oss",
+      "name": "Seatsurfing",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "Desk sharing, room reservation, free seating, and co-working for",
+      "url": "https://seatsurfing.io",
+      "pricingUrl": "https://github.com/seatsurfing/seatsurfing",
+      "rate": null,
+      "oss": {
+        "repo": "seatsurfing/seatsurfing",
+        "license": "GPL-3.0",
+        "stars": 324,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "classroombookings-oss",
+      "name": "Classroombookings",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "The open source hassle-free room booking system for",
+      "url": "https://github.com/classroombookings/classroombookings",
+      "pricingUrl": "https://github.com/classroombookings/classroombookings",
+      "rate": null,
+      "oss": {
+        "repo": "classroombookings/classroombookings",
+        "license": "AGPL-3.0",
+        "stars": 227,
+        "pushedAt": "2026-11-27",
+        "archived": false
+      }
+    },
+    {
+      "slug": "warp-oss",
+      "name": "Warp",
+      "cat": "oss-workspace",
+      "model": "oss",
+      "desc": "Workspace Autonomous Reservation Program - a system to help you efficiently manage hybrid (assigned,\u2026",
+      "url": "https://github.com/sebo-b/warp",
+      "pricingUrl": "https://github.com/sebo-b/warp",
+      "rate": null,
+      "oss": {
+        "repo": "sebo-b/warp",
+        "license": "MIT",
+        "stars": 173,
+        "pushedAt": "2026-10-29",
+        "archived": false
+      }
+    }
+  ]
+}

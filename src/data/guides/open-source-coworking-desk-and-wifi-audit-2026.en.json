@@ -1,0 +1,308 @@
+{
+  "slug": "open-source-coworking-desk-and-wifi-audit-2026",
+  "title": "Open-Source Coworking, Desk Booking & Wi-Fi Software Audit (2026)",
+  "subtitle": "Full SPDX license and activity audit of 19 GitHub repositories—11 cataloged clean-SPDX tools totaling 158,998 stars, 1 media-skipped clean-SPDX project (LibreBooking), and 7 excluded NOASSERTION or stale NONE repositories—plus practical self-hosting TCO trade-offs against verified 2026 SaaS rate cards.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing and licensing audit reference only. This guide is NOT commercial lease or real-estate legal advice, open-source legal counsel, fire or occupancy building-code certification, network-security compliance certification, or PCI-DSS sign-off. GitHub star counts, SPDX identifiers, and last-push dates reflect the 2026-12-25 verification snapshot.",
+  "sections": [
+    {
+      "heading": "Audit Scope: 19 GitHub Repositories Checked, 11 Cataloged",
+      "paragraphs": [
+        "Every open-source listing in the DeskWaxbill directory passes a strict procurement gate before appearing alongside paid coworking software. We require three verifiable signals on the 2026-12-25 snapshot: a standard SPDX open-source license identifier recognized automatically (not NOASSERTION or NONE), an active non-archived repository with recent commits, and a complete 1:1 local logo and preview asset capture so every catalog card renders uniformly.",
+        "Across 19 coworking, scheduling, Wi-Fi, CRM, wiki, email, and network-inventory repositories audited for this release (350,879 combined GitHub stars before exclusions), 11 surviving clean-SPDX repositories met every requirement and entered the 153-item catalog modeled at a $0 license fee. They account for 158,998 combined GitHub stars, all non-archived, with last pushes between 2026-10-29 and 2026-12-25.",
+        "Equally important for buyers is what did NOT enter the catalog—and why. One active clean-SPDX room-booking project, LibreBooking/librebooking (873 stars, GPL-3.0, last pushed 2026-12-25), passed every license and activity rule and was omitted solely because automated local media capture did not produce both logo and preview files. Another 7 repositories totaling 191,008 stars were excluded on licensing or maintenance grounds: 5 active repositories reporting NOASSERTION (190,232 stars) and 2 stale repositories reporting NONE with no license file at all (776 stars)."
+      ],
+      "bullets": [
+        "11 surviving clean-SPDX repos: 158,998 combined stars, all non-archived, modeled at $0 license inside DeskWaxbill's 153-item directory.",
+        "1 media-skipped clean-SPDX repo: LibreBooking/librebooking (873 stars, GPL-3.0) excluded purely for missing automated logo/preview pair.",
+        "7 license-excluded or stale repos: 5 NOASSERTION custom/mixed-license projects plus 2 unmaintained NONE-licensed room-booking projects."
+      ]
+    },
+    {
+      "heading": "All 11 Surviving Clean-SPDX Repositories (158,998 Stars)",
+      "paragraphs": [
+        "Popularity among the 11 surviving repositories is heavily concentrated at the top. Cal.com's open-source core (calcom/cal.diy) leads with 51,088 stars—32.1% of the entire clean-SPDX pool. Combined with knadh/listmonk (24,844), krayin/laravel-crm (24,424), docmost/docmost (22,740), and netbox-community/netbox (22,208), the top five repositories hold 145,304 stars, or 91.4% of the cataloged open-source total.",
+        "Notice the practical pattern behind those numbers. General-purpose infrastructure tools—scheduling, email lists, CRM, collaborative wikis, and network inventory—draw tens of thousands of stars and daily pushes. Narrow coworking-specific desk and room booking projects—seatsurfing/seatsurfing (324 stars), classroombookings/classroombookings (227 stars), and sebo-b/warp (173 stars)—have much smaller contributor bases, though seatsurfing still pushed code on 2026-12-25.",
+        "Star counts indicate broad community awareness rather than turnkey coworking billing readiness. Evaluate every entry against its specific functional role, update cadence, and security-maintenance capacity before rolling it into a revenue-generating space."
+      ],
+      "table": {
+        "headers": [
+          "GitHub Repository",
+          "Catalog Slug",
+          "Stars",
+          "SPDX License",
+          "Last Push"
+        ],
+        "rows": [
+          ["calcom/cal.diy", "cal-com-oss", "51,088", "MIT", "2026-12-25"],
+          ["knadh/listmonk", "listmonk-oss", "24,844", "AGPL-3.0", "2026-12-25"],
+          ["krayin/laravel-crm", "krayin-crm-oss", "24,424", "MIT", "2026-12-21"],
+          ["docmost/docmost", "docmost-oss", "22,740", "AGPL-3.0", "2026-12-24"],
+          ["netbox-community/netbox", "netbox-oss", "22,208", "Apache-2.0", "2026-12-24"],
+          ["useplunk/plunk", "plunk-oss", "5,689", "AGPL-3.0", "2026-12-25"],
+          ["alextselegidis/easyappointments", "easyappointments-oss", "4,566", "GPL-3.0", "2026-12-21"],
+          ["FreeRADIUS/freeradius-server", "freeradius-oss", "2,715", "GPL-2.0", "2026-12-24"],
+          ["seatsurfing/seatsurfing", "seatsurfing-oss", "324", "GPL-3.0", "2026-12-25"],
+          ["classroombookings/classroombookings", "classroombookings-oss", "227", "AGPL-3.0", "2026-11-27"],
+          ["sebo-b/warp", "warp-oss", "173", "MIT", "2026-10-29"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Distribution & Practical Commercial Notes",
+      "paragraphs": [
+        "All 11 cataloged repositories carry one of five recognized SPDX licenses: MIT, Apache-2.0, GPL-2.0, GPL-3.0, or AGPL-3.0. This overview is informational only—not legal advice—yet understanding the broad difference between permissive, copyleft, and network-copyleft licenses prevents expensive rewrites later if a coworking operator modifies code or builds a multi-site branded portal.",
+        "Permissive licenses dominate by star share: MIT accounts for 3 projects and 75,685 stars (47.6%), while Apache-2.0 adds netbox-community/netbox at 22,208 stars (14.0%). Together, permissive licenses represent 97,893 stars (61.6%). They generally allow commercial deployment, internal modification, and integration with private workflows provided required copyright notices and license texts remain intact; Apache-2.0 additionally includes patent-grant terms and notice requirements for modified files.",
+        "Network-copyleft AGPL-3.0 represents the largest group by repository count—4 projects totaling 53,500 stars (33.6%): listmonk, docmost, plunk, and classroombookings. Standard GPL-2.0 (FreeRADIUS, 2,715 stars, 1.7%) and GPL-3.0 (easyappointments and seatsurfing, 4,890 stars, 3.1%) focus source-sharing obligations on distributed derivative works. AGPL-3.0 extends that concept to networked software: if an operator modifies an AGPL-3.0 application and lets paying members interact with the customized version over a browser, counsel should review whether modified source code must be offered to those users. Operators running unmodified stock images strictly internally face far fewer surprises, yet a brief legal check before customizing member-facing portals is cheap insurance."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "License Family",
+          "Repo Count",
+          "Combined Stars",
+          "Share of 158,998"
+        ],
+        "rows": [
+          ["MIT", "Permissive", "3", "75,685", "47.6%"],
+          ["AGPL-3.0", "Network copyleft", "4", "53,500", "33.6%"],
+          ["Apache-2.0", "Permissive (with patent grant)", "1", "22,208", "14.0%"],
+          ["GPL-3.0", "Strong copyleft", "2", "4,890", "3.1%"],
+          ["GPL-2.0", "Copyleft", "1", "2,715", "1.7%"]
+        ]
+      }
+    },
+    {
+      "heading": "What These 11 Open-Source Tools Cover—and Where Big Gaps Remain",
+      "paragraphs": [
+        "Even combining every clean-SPDX repository in this audit does not recreate an all-in-one coworking platform such as Cobot, Optix, Coworks, Spacebring, Proximity, or Nexudus. Mapping the 11 projects by operational function makes both strengths and blind spots immediately visible.",
+        "Open source shines in scheduling, authentication policy, internal docs, email sending, lead tracking, and physical network documentation. calcom/cal.diy handles tour and meeting scheduling; alextselegidis/easyappointments handles self-hosted appointments; seatsurfing/seatsurfing targets desk sharing, room reservation, free seating, and coworking; classroombookings/classroombookings handles room bookings; and sebo-b/warp targets hybrid assigned and flexible desk reservations. In infrastructure and ops, FreeRADIUS/freeradius-server provides multi-protocol RADIUS policy authentication, netbox-community/netbox documents racks, switches, VLANs, and IP assignments across sites, docmost/docmost hosts collaborative SOP wikis, krayin/laravel-crm manages leads and sales deals, and knadh/listmonk plus useplunk/plunk cover newsletters and email delivery.",
+        "What stays absent across these 11 clean-SPDX projects? Automated recurring membership billing, credit-pack reconciliation, prorated office invoices, PCI-compliant card vaulting, legally formatted e-signature envelopes, double-entry accounting ledgers, turnkey physical door-lock integrations, and polished white-label iOS/Android member apps. Most pragmatic operators therefore adopt selective hybrid stacks rather than trying to replace their entire commercial core."
+      ],
+      "table": {
+        "headers": [
+          "Coworking Function",
+          "Clean-SPDX OSS Options",
+          "Commercial Gap Remaining",
+          "Coverage Verdict"
+        ],
+        "rows": [
+          [
+            "Desk & room reservation",
+            "seatsurfing, classroombookings, warp",
+            "Recurring fee metering, credit packs, branded mobile apps",
+            "Strong for internal/simple booking"
+          ],
+          [
+            "Tour & meeting scheduling",
+            "calcom/cal.diy, easyappointments",
+            "Membership-linked billing rules and invoice sync",
+            "Production-ready alternative"
+          ],
+          [
+            "Wi-Fi RADIUS & network docs",
+            "FreeRADIUS, NetBox",
+            "Captive portal UX, paid voucher checkout, guest SMS",
+            "Strong infra core; UX DIY"
+          ],
+          [
+            "Newsletters & member email",
+            "listmonk, plunk",
+            "External SMTP relay setup and deliverability tuning",
+            "High capability; DIY ops"
+          ],
+          [
+            "Internal wiki & CRM leads",
+            "docmost, krayin/laravel-crm",
+            "Native billing handoff, e-signatures, office contract flow",
+            "Solid companion tools"
+          ],
+          [
+            "Billing, accounting & e-sign",
+            "None in 11 clean-SPDX repos",
+            "Automated invoicing, Xero-class ledgers, signed PDFs, PCI",
+            "Use commercial SaaS"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Media-Skipped Clean-SPDX Repository: LibreBooking",
+      "paragraphs": [
+        "Transparency matters when publishing strict directory counts. One repository in our audit passed every license and activity requirement yet does not appear inside the 153-item DeskWaxbill catalog: LibreBooking/librebooking.",
+        "LibreBooking/librebooking holds 873 GitHub stars, carries a clean GPL-3.0 SPDX license, and pushed fresh commits on 2026-12-25. It was omitted from the catalog directory solely because the automated local media capture workflow did not produce both a local logo file and a local preview image. Because DeskWaxbill enforces strict 1:1 parity across all 153 catalog entries (153 local logos, 153 local previews, 153 manifest entries), keeping a card without verified local media would break that standard.",
+        "Operators researching self-hosted meeting-room or shared-resource scheduling should NOT lump LibreBooking together with license-excluded or abandoned projects. Its GPL-3.0 status and 2026-12-25 activity place it right alongside active room-booking peers like seatsurfing/seatsurfing (324 stars, GPL-3.0) and classroombookings/classroombookings (227 stars, AGPL-3.0) during independent technical evaluations."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Stars",
+          "SPDX License",
+          "Last Push",
+          "Reason Omitted from 153-Item Catalog"
+        ],
+        "rows": [
+          [
+            "LibreBooking/librebooking",
+            "873",
+            "GPL-3.0",
+            "2026-12-25",
+            "Automated local media capture did not produce both logo and preview; license & activity both passed"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "All 7 License-Excluded & Stale Repositories (191,008 Stars Audited Out)",
+      "paragraphs": [
+        "Several famous self-hosted tools frequently cited in coworking forums failed our clean-SPDX audit and were deliberately kept out of the 153-item catalog. Listing all 7 prevents confusion when readers ask why popular names like NocoDB, Chatwoot, Outline, Mattermost, or OpenWISP do not appear in DeskWaxbill's open-source filter.",
+        "Five excluded repositories—totaling 190,232 stars—remain very active (all pushed between 2026-12-23 and 2026-12-25), but GitHub reports their license as NOASSERTION rather than a single clean SPDX code. NOASSERTION typically arises from custom commercial add-on directories, mixed-license source trees, or custom terms layered on top of open-source cores. Exclusion does not mean those tools are unlawful to evaluate; it means an automated directory cannot label them clean standard open source at $0 unconditional terms without manual legal inspection.",
+        "The remaining two excluded repositories—julia-/room-booking-system (584 stars) and neokoenig/RoomBooking (192 stars)—are fundamentally different. Both show NONE for their license (no license file present) and have not seen commits since 2022-12-22 and 2018-04-09 respectively. Under default copyright law, deploying unlicensed code carries legal uncertainty, and running unmaintained booking software exposes member data and internal networks to unpatched vulnerabilities."
+      ],
+      "table": {
+        "headers": [
+          "GitHub Repository",
+          "Stars",
+          "Reported License",
+          "Last Push",
+          "Exclusion Reason"
+        ],
+        "rows": [
+          ["nocodb/nocodb", "65,830", "NOASSERTION", "2026-12-23", "Missing standard SPDX (NOASSERTION/custom)"],
+          ["chatwoot/chatwoot", "41,920", "NOASSERTION", "2026-12-25", "Missing standard SPDX (NOASSERTION/custom)"],
+          ["outline/outline", "41,684", "NOASSERTION", "2026-12-25", "Missing standard SPDX (NOASSERTION/custom)"],
+          ["mattermost/mattermost", "39,947", "NOASSERTION", "2026-12-25", "Missing standard SPDX (NOASSERTION/custom)"],
+          ["openwisp/openwisp-controller", "851", "NOASSERTION", "2026-12-23", "Missing standard SPDX (NOASSERTION/custom)"],
+          ["julia-/room-booking-system", "584", "NONE", "2022-12-22", "No license (NONE) and stale"],
+          ["neokoenig/RoomBooking", "192", "NONE", "2018-04-09", "No license (NONE) and stale"]
+        ]
+      }
+    },
+    {
+      "heading": "Self-Hosting TCO Trade-Offs vs Verified 2026 SaaS Benchmarks",
+      "paragraphs": [
+        "A $0 license tag never equals $0 total cost of ownership. Rather than inventing hypothetical cloud-server prices or guessing local systems-administrator hourly rates, the cleanest comparison pairs each clean-SPDX repository directly against verified 2026 SaaS rate cards from our dataset alongside the real operational cost categories self-hosting introduces.",
+        "Every self-hosted component transfers ongoing responsibility to your team across seven non-license categories: compute and uptime hosting bills, automated off-site backups and restore tests, DNS and TLS certificate maintenance, outbound SMTP relay and email-deliverability management, security patching and version upgrades, monitoring and after-hours incident response, and hardware or AP troubleshooting (especially acute for RADIUS authentication). For a single-site team without an engineer on payroll, paying a small fixed SaaS fee—such as Brevo Starter at $9/mo or $97/yr ($8.08/mo effective), Framer Basic at $10/mo yearly, or Notion Plus at $10/seat/mo—often beats dedicating staff hours to server upkeep.",
+        "Where self-hosting math improves sharply is per-seat or per-AP scaling across larger teams and multi-site footprints. Running docmost for 15 staff avoids multiplying Notion Plus ($10/seat/mo) or Business ($20/seat/mo) across every occasional contributor; running FreeRADIUS across multiple floors avoids scaling IronWifi's $13/AP/mo guest fee or $6.50/user/mo employee RADIUS fee (or Spotipo Pro at $79/loc/mo)—provided someone knowledgeable owns RADIUS certificates and AP debugging. Meanwhile, netbox-community/netbox has no direct coworking SaaS equivalent in our 42 modeled pricing cards; it competes against messy spreadsheets rather than replacing booking subscriptions."
+      ],
+      "table": {
+        "headers": [
+          "Clean-SPDX OSS Repo(s)",
+          "Verified 2026 SaaS Benchmark(s)",
+          "Key Self-Hosting Cost Drivers (Qualitative)",
+          "When OSS Usually Makes Sense"
+        ],
+        "rows": [
+          [
+            "calcom/cal.diy (MIT)",
+            "Cal.com Teams $12/user/mo (Org $28); Calendly $10/$16/seat/mo; SavvyCal $10/$12/user/mo",
+            "Hosting, database backups, TLS, calendar OAuth upkeep, upgrade testing",
+            "Many staff seats or custom embedded booking flows with dev support"
+          ],
+          [
+            "listmonk, plunk (AGPL-3.0)",
+            "Brevo $0 / $9 ($97/yr) / $18 ($194/yr); Mailchimp $0 / $13 / $20 / $350",
+            "External SMTP relay fees, SPF/DKIM/DMARC setup, bounce & reputation care",
+            "Large contact lists nearing Mailchimp's $350/mo Premium band"
+          ],
+          [
+            "docmost (AGPL-3.0)",
+            "Notion Plus $10/seat/mo; Business $20/seat/mo (+$8/$10 custom domain)",
+            "Storage backups, SSO wiring, upgrade windows, access audits",
+            "Growing multi-site SOP libraries with dozens of light readers"
+          ],
+          [
+            "FreeRADIUS (GPL-2.0)",
+            "IronWifi $13/AP/mo ($65 min) & $6.50/user/mo RADIUS; Spotipo $59/$79/loc/mo",
+            "EAP cert lifecycle, AP config debugging, failover redundancy, security patches",
+            "Multi-site IT teams already running VLANs, firewalls, and RADIUS"
+          ],
+          [
+            "seatsurfing, classroombookings, easyappointments, warp",
+            "Skedda $99–$349/mo; deskbird from $3.75/user/mo; DeskFlex $50/$75/mo; Meeting Room 365 $9/$19/$49",
+            "Hosting, SSO setup, floorplan upkeep, upgrade patching, no vendor SLA",
+            "Internal flex-desk pilots or education/nonprofit spaces without billing"
+          ],
+          [
+            "krayin/laravel-crm (MIT)",
+            "Airtable Team $20/user/mo (Bus. $45); Help Scout $25/$45; Zendesk $19/$55/$115",
+            "PHP/database hosting, queue workers, backups, custom API connectors",
+            "Teams comfortable maintaining Laravel stacks for lead tracking"
+          ],
+          [
+            "netbox-community/netbox (Apache-2.0)",
+            "No direct coworking SaaS twin in 42 modeled pricing cards",
+            "Database hosting, periodic version upgrades, inventory data discipline",
+            "Multi-site operators managing racks, switches, IPs, and cabling"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Decision Guide: Hybrid Stacks Over All-or-Nothing Self-Hosting",
+      "paragraphs": [
+        "Most successful coworking operators avoid religious debates between pure SaaS and pure self-hosting. Instead, they keep mission-critical money, tax, and compliance workflows on managed platforms—such as Cobot, Coworks, Optix, Nexudus, Xero, Docusign, or PandaDoc—while selectively adopting clean-SPDX open-source components only where an in-house technical owner exists and SaaS seat or contact fees climb sharply.",
+        "Before deploying any open-source repository listed above, run a four-question gate: Who patches security vulnerabilities while the site manager is on vacation? Where are verified off-site backups stored and last restored? Does the license (especially AGPL-3.0) match how we expose customized pages to paying members? And which verified SaaS subscription will this deployment actually retire? If there is no clear written answer to all four, stay on managed SaaS until team capacity grows."
+      ],
+      "bullets": [
+        "Single-site team with no engineer: stay on hosted SaaS (for example, Spotipo $59/loc/mo or IronWifi $65/mo min, Brevo $8.08/mo eff. Starter, Notion Plus $10/seat/mo, and core billing platform). Revisit OSS only after seat count or list size makes SaaS bills painful.",
+        "Multi-site operator with part-time or full-time IT: pair commercial billing, accounting, and e-signatures with FreeRADIUS (if staff already manage APs and certs), NetBox for multi-site rack/IP inventory, and Docmost for internal SOPs.",
+        "High-volume newsletter operator: evaluate listmonk or plunk alongside an external SMTP provider once Mailchimp contact tiers push spending toward the $350/mo Premium band.",
+        "Re-audit excluded repositories annually: NOASSERTION projects like nocodb, chatwoot, outline, mattermost, and openwisp-controller are active and worth reviewing only with qualified legal review of their specific licensing terms."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many open-source repositories were audited, and why are only 11 in the DeskWaxbill catalog?",
+      "a": "We audited 19 GitHub repositories (350,879 combined stars). Exactly 11 active, non-archived repositories with clean standard SPDX licenses and complete 1:1 local logo and preview captures entered the 153-item catalog (158,998 combined stars). One clean-SPDX active repo (LibreBooking/librebooking, 873 stars, GPL-3.0) was skipped strictly for missing local media pairs, and 7 repos (191,008 stars) were excluded for NOASSERTION or NONE/stale status."
+    },
+    {
+      "q": "Why was LibreBooking excluded if it has a clean GPL-3.0 license and 2026-12-25 commits?",
+      "a": "LibreBooking/librebooking (873 stars, GPL-3.0, last push 2026-12-25) passed both license and activity checks. It was omitted from the 153-item catalog solely because automated local media capture did not produce both a logo and a preview image, and DeskWaxbill enforces strict 1:1 local media parity across every catalog card."
+    },
+    {
+      "q": "Why are popular tools like NocoDB, Chatwoot, Outline, and Mattermost marked NOASSERTION?",
+      "a": "GitHub reports NOASSERTION when a repository's licensing files do not match a single standard SPDX license identifier—typically because of custom enterprise folders, mixed licenses, or source-available terms. They remain active and are not necessarily unusable, but procurement teams should have legal counsel inspect exact repo terms before commercial deployment."
+    },
+    {
+      "q": "Can any of the 11 clean-SPDX repositories fully replace Cobot, Optix, Coworks, or Nexudus?",
+      "a": "No. Together they cover room/desk booking, tour scheduling, Wi-Fi RADIUS policy, network documentation, CRM leads, wikis, and email campaigns—but none provide turnkey recurring coworking membership billing, credit-pack reconciliation, accounting ledgers, e-signatures, or branded member mobile apps out of the box."
+    },
+    {
+      "q": "Does FreeRADIUS completely replace IronWifi or Spotipo?",
+      "a": "FreeRADIUS handles multi-protocol RADIUS policy authentication, which underpins employee Wi-Fi setups, but it does not ship a turnkey cloud captive-portal designer, paid day-pass voucher checkout, or vendor-hosted support desk like IronWifi ($13/AP/mo, $65/mo min; $6.50/user/mo RADIUS) or Spotipo ($59/$79/loc/mo)."
+    },
+    {
+      "q": "Why does this TCO comparison avoid quoting dollar estimates for self-hosting servers or admin hours?",
+      "a": "Cloud hosting regions, redundancy setups, SMTP relay volumes, and local engineering wages vary dramatically between operators. Rather than inventing fictional server prices, this guide pairs verified 2026 SaaS rate cards against explicit qualitative cost drivers so each operator can plug in its own real quotes."
+    },
+    {
+      "q": "What is the practical difference between MIT/Apache-2.0 and AGPL-3.0 for a coworking operator?",
+      "a": "As general non-legal guidance, MIT and Apache-2.0 permit commercial use and modification while preserving notices (with Apache-2.0 adding patent-grant terms). AGPL-3.0 is a network-copyleft license: modifying code and letting members interact with it over a network may trigger obligations to share those modifications. Review counsel guidance before customizing AGPL-3.0 portals for paying members."
+    }
+  ],
+  "sources": [
+    { "label": "calcom/cal.diy (MIT)", "url": "https://github.com/calcom/cal.diy" },
+    { "label": "knadh/listmonk (AGPL-3.0)", "url": "https://github.com/knadh/listmonk" },
+    { "label": "krayin/laravel-crm (MIT)", "url": "https://github.com/krayin/laravel-crm" },
+    { "label": "docmost/docmost (AGPL-3.0)", "url": "https://github.com/docmost/docmost" },
+    { "label": "netbox-community/netbox (Apache-2.0)", "url": "https://github.com/netbox-community/netbox" },
+    { "label": "useplunk/plunk (AGPL-3.0)", "url": "https://github.com/useplunk/plunk" },
+    { "label": "alextselegidis/easyappointments (GPL-3.0)", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "FreeRADIUS/freeradius-server (GPL-2.0)", "url": "https://github.com/FreeRADIUS/freeradius-server" },
+    { "label": "seatsurfing/seatsurfing (GPL-3.0)", "url": "https://github.com/seatsurfing/seatsurfing" },
+    { "label": "classroombookings/classroombookings (AGPL-3.0)", "url": "https://github.com/classroombookings/classroombookings" },
+    { "label": "sebo-b/warp (MIT)", "url": "https://github.com/sebo-b/warp" },
+    { "label": "Cal.com Pricing", "url": "https://cal.com/pricing" },
+    { "label": "IronWifi Pricing", "url": "https://www.ironwifi.com/pricing/" },
+    { "label": "Spotipo Pricing", "url": "https://www.spotipo.com/pricing-latest" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Mailchimp Marketing Pricing", "url": "https://mailchimp.com/pricing/marketing/" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" },
+    { "label": "Skedda Pricing", "url": "https://www.skedda.com/pricing" },
+    { "label": "deskbird Pricing", "url": "https://www.deskbird.com/pricing" },
+    { "label": "DeskFlex Pricing", "url": "https://www.deskflex.com/pricing/" },
+    { "label": "Meeting Room 365 Pricing", "url": "https://www.meetingroom365.com/pricing" }
+  ]
+}

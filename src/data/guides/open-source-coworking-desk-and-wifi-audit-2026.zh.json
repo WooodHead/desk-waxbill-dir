@@ -1,0 +1,308 @@
+{
+  "slug": "open-source-coworking-desk-and-wifi-audit-2026",
+  "title": "开源共享办公、工位预约与 Wi-Fi 软件审计报告（2026）",
+  "subtitle": "完整审计 19 个 GitHub 仓库的 SPDX 协议与维护状态——涵盖 11 个已入库清晰 SPDX 项目（合计 158,998 星）、1 个因自动截图缺失而跳过的清晰 SPDX 项目（LibreBooking）及 7 个因协议或停更被排除的仓库，并结合已核实 2026 商业定价讨论自建总成本取舍。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅供软件定价与开源协议信息参考，不构成商业租赁合同或不动产法律意见、专业开源法律咨询、消防或建筑容纳规范认证、网络安全合规认证，也不构成 PCI-DSS 支付安全签核。文中星标数、SPDX 标识与最近提交日期均取自 2026-12-25 核实快照。",
+  "sections": [
+    {
+      "heading": "审计范围：核查 19 个仓库，最终收录 11 个",
+      "paragraphs": [
+        "进入 DeskWaxbill 目录的每一款开源工具，都会先经过一套严格的筛选规则。截至 2026-12-25 快照，入选项目必须同时满足三个条件：第一，GitHub 显示可自动识别的标准 SPDX 开源协议（不接受 NOASSERTION 或 NONE）；第二，仓库处于活跃、未归档状态且近期仍有代码提交；第三，本地自动采集成功生成完整的 1:1 徽标与预览图文件，确保目录卡片展示完整统一。",
+        "本次审计共核查 19 个与共享办公、预约排期、无线认证、客户管理、内部文档、邮件发送及网络资产记录相关的 GitHub 仓库（筛选前合计 350,879 星）。其中 11 个清晰 SPDX 活跃仓库全部通过校验并进入 153 条总目录，按 $0 许可费建模，合计 158,998 星，均未归档，最近提交时间集中在 2026-10-29 至 2026-12-25。",
+        "对采购决策者来说，哪些仓库没有入库、以及为什么没入库，同样值得看清。一个活跃且协议清晰的会议室预约项目 LibreBooking/librebooking（873 星，GPL-3.0，最近提交 2026-12-25）通过了全部协议与活跃度校验，仅因自动本地媒体采集未能同时产出徽标与预览图而被跳过。另外 7 个仓库（合计 191,008 星）则因协议或停更原因被正式排除：5 个仍活跃但显示 NOASSERTION 的项目（190,232 星），以及 2 个无协议（NONE）且长期停更的房间预约项目（776 星）。"
+      ],
+      "bullets": [
+        "11 个已入库清晰 SPDX 仓库：合计 158,998 星，全部未归档，在 153 条总目录中按 $0 许可费建模。",
+        "1 个因媒体缺失跳过的清晰 SPDX 仓库：LibreBooking/librebooking（873 星，GPL-3.0），协议与活跃度均合格，仅缺本地成对图片。",
+        "7 个被排除仓库：5 个报告 NOASSERTION 的混合或自定义协议项目，以及 2 个无协议且多年停更的旧房间预约项目。"
+      ]
+    },
+    {
+      "heading": "11 个已入库清晰 SPDX 开源仓库全表（158,998 星）",
+      "paragraphs": [
+        "在这 11 个保留下来的仓库中，星标高度集中于头部通用工具。calcom/cal.diy 以 51,088 星居首，单独占 158,998 总星标的 32.1%。若把前五名——calcom/cal.diy（51,088）、knadh/listmonk（24,844）、krayin/laravel-crm（24,424）、docmost/docmost（22,740）和 netbox-community/netbox（22,208）——相加，合计达 145,304 星，占已入库开源星标总数的 91.4%。",
+        "这一分布反映出清晰的技术现实：排期预约、邮件群发、客户管理、协作知识库与网络资产管理等通用工具，拥有庞大的维护社群与高频提交节奏。相比之下，专门面向工位和会议室的垂直小项目——seatsurfing/seatsurfing（324 星）、classroombookings/classroombookings（227 星）和 sebo-b/warp（173 星）——贡献者规模小得多，不过 seatsurfing 在 2026-12-25 当天仍有最新提交。",
+        "需要提醒的是，星标数量只代表社区关注度，不代表可直接用于收费共享办公的完整账单系统。正式引入前，应逐项核对其实际功能边界、近期更新频率与自身运维能力。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "目录标识",
+          "星标数",
+          "SPDX 协议",
+          "最近提交"
+        ],
+        "rows": [
+          ["calcom/cal.diy", "cal-com-oss", "51,088", "MIT", "2026-12-25"],
+          ["knadh/listmonk", "listmonk-oss", "24,844", "AGPL-3.0", "2026-12-25"],
+          ["krayin/laravel-crm", "krayin-crm-oss", "24,424", "MIT", "2026-12-21"],
+          ["docmost/docmost", "docmost-oss", "22,740", "AGPL-3.0", "2026-12-24"],
+          ["netbox-community/netbox", "netbox-oss", "22,208", "Apache-2.0", "2026-12-24"],
+          ["useplunk/plunk", "plunk-oss", "5,689", "AGPL-3.0", "2026-12-25"],
+          ["alextselegidis/easyappointments", "easyappointments-oss", "4,566", "GPL-3.0", "2026-12-21"],
+          ["FreeRADIUS/freeradius-server", "freeradius-oss", "2,715", "GPL-2.0", "2026-12-24"],
+          ["seatsurfing/seatsurfing", "seatsurfing-oss", "324", "GPL-3.0", "2026-12-25"],
+          ["classroombookings/classroombookings", "classroombookings-oss", "227", "AGPL-3.0", "2026-11-27"],
+          ["sebo-b/warp", "warp-oss", "173", "MIT", "2026-10-29"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 开源协议分布与商业部署提醒",
+      "paragraphs": [
+        "11 个入库仓库全部属于五种标准 SPDX 协议之一：MIT、Apache-2.0、GPL-2.0、GPL-3.0 或 AGPL-3.0。以下说明仅供一般参考，不构成法律意见，但提前弄清宽松协议、强著佐权协议与网络强著佐权协议的大致差异，有助于避免日后修改代码或搭建会员收费门户时返工。",
+        "按星标占比看，宽松协议占多数：MIT 共 3 个仓库、合计 75,685 星（47.6%）；Apache-2.0 包含 netbox-community/netbox，共 22,208 星（14.0%）。两类宽松协议合计 97,893 星（61.6%）。只要保留原有版权声明和协议文本，通常允许商业使用、内部修改及与自有流程结合；Apache-2.0 另写明了专利授权条款及修改说明要求。",
+        "按仓库数量看，网络强著佐权协议 AGPL-3.0 最多，共 4 个仓库、合计 53,500 星（33.6%）：listmonk、docmost、plunk 和 classroombookings。传统 GPL-2.0（FreeRADIUS，2,715 星，1.7%）和 GPL-3.0（easyappointments 与 seatsurfing，合计 4,890 星，3.1%）主要在对外分发衍生软件时触发源码公开义务。AGPL-3.0 将类似规则延伸至网络服务场景：若运营方改动代码并让付费会员通过浏览器访问定制版本，建议提前请律师确认是否需向用户提供对应修改后的源码。如果仅在内部原样部署、不修改源码，合规风险通常低得多。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 协议",
+          "协议类型",
+          "仓库数",
+          "合计星标",
+          "占 158,998 比例"
+        ],
+        "rows": [
+          ["MIT", "宽松协议", "3", "75,685", "47.6%"],
+          ["AGPL-3.0", "网络强著佐权", "4", "53,500", "33.6%"],
+          ["Apache-2.0", "宽松协议（含专利条款）", "1", "22,208", "14.0%"],
+          ["GPL-3.0", "强著佐权", "2", "4,890", "3.1%"],
+          ["GPL-2.0", "强著佐权", "1", "2,715", "1.7%"]
+        ]
+      }
+    },
+    {
+      "heading": "功能覆盖盘点：哪些能用开源替代，哪些仍有明显空缺",
+      "paragraphs": [
+        "即便把本次审计通过的全部 11 个清晰 SPDX 仓库组合在一起，也无法拼出一套与 Cobot、Optix、Coworks、Spacebring、Proximity 或 Nexudus 同等完整的一体化共享办公平台。按实际运营环节对照，可以一目了然地看出优势与空白。",
+        "开源项目的长处集中在排期预约、无线认证策略、内部手册、邮件投递、线索跟踪与物理网络台账。calcom/cal.diy 适合参观与会议预约；alextselegidis/easyappointments 负责自建时段预约；seatsurfing/seatsurfing 面向共享工位、会议室与自由入座；classroombookings/classroombookings 专攻房间排期；sebo-b/warp 针对固定与弹性混合工位预约。基础设施与运营侧，FreeRADIUS/freeradius-server 承担多协议 RADIUS 认证策略；netbox-community/netbox 管理跨门店机柜、交换机、VLAN 与 IP 分配；docmost/docmost 提供团队协作手册；krayin/laravel-crm 管理客户线索与销售跟进；knadh/listmonk 与 useplunk/plunk 覆盖简报群发与邮件发送。",
+        "然而，11 个清晰 SPDX 项目依然缺席最核心的商业化环节：会员周期自动扣费、储值小时包核销、独立办公室按日折算开票、符合支付安全规范的银行卡托管、具备法律格式的电子签流转、复式记账账本、现成门锁硬件对接，以及精致的定制品牌手机客户端。因此，务实团队更倾向按模块混用，而不是试图用开源软件全盘替代商用核心。"
+      ],
+      "table": {
+        "headers": [
+          "共享办公环节",
+          "清晰 SPDX 开源可选项目",
+          "仍缺失的商用能力",
+          "替代可行性判断"
+        ],
+        "rows": [
+          [
+            "工位与会议室预约",
+            "seatsurfing、classroombookings、warp",
+            "周期计费、时长包抵扣、定制品牌手机端",
+            "适合内部或简单免费预约"
+          ],
+          [
+            "参观与日程预约",
+            "calcom/cal.diy、easyappointments",
+            "与会员套餐账单的自动联动规则",
+            "成熟可用替代方案"
+          ],
+          [
+            "Wi-Fi RADIUS 与网络台账",
+            "FreeRADIUS、NetBox",
+            "访客登录页设计、付费上网券收款、短信验证",
+            "底层能力强，界面需自行补齐"
+          ],
+          [
+            "简报群发与会员邮件",
+            "listmonk、plunk",
+            "外部 SMTP 通道配置与送达率维护",
+            "功能强，需自行维护发信"
+          ],
+          [
+            "内部手册与销售线索",
+            "docmost、krayin/laravel-crm",
+            "开票衔接、电子签与合同流程",
+            "适合作为配套辅助工具"
+          ],
+          [
+            "计费、记账与电子签",
+            "11 个入库仓库中暂无覆盖",
+            "自动开票、复式账本、签署留档与支付合规",
+            "建议继续采购商用 SaaS"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "因媒体缺失跳过的清晰 SPDX 项目：LibreBooking",
+      "paragraphs": [
+        "公开严谨的目录计数时，必须把“合规但未截图”与“协议不合格”严格区分开。本次审计中恰有一个仓库符合全部协议与活跃度要求，却未出现在 153 条总目录内，即 LibreBooking/librebooking。",
+        "LibreBooking/librebooking 拥有 873 星，采用标准 GPL-3.0 协议，且在 2026-12-25 仍有最新提交。它未能进入目录，唯一原因是本地自动媒体采集流程没有同时生成徽标与预览图文件。由于 DeskWaxbill 坚持 153 条目录的严格 1:1 本地媒体配对标准（153 个本地徽标、153 张本地预览图、153 条清单记录），缺少成对图片的项目暂时不予上架。",
+        "正在筛选自建会议室或共享资源预约工具的技术负责人，不应把 LibreBooking 与协议排除或多年停更仓库混为一谈。从协议清晰度和更新活跃度来看，它完全可以和 seatsurfing/seatsurfing（324 星，GPL-3.0）、classroombookings/classroombookings（227 星，AGPL-3.0）放在同一梯队独立评估。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "星标数",
+          "SPDX 协议",
+          "最近提交",
+          "未进入 153 条目录的唯一原因"
+        ],
+        "rows": [
+          [
+            "LibreBooking/librebooking",
+            "873",
+            "GPL-3.0",
+            "2026-12-25",
+            "自动本地媒体采集未同时产出徽标与预览图；协议与活跃度均已通过"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7 个因协议或停更被排除的仓库（191,008 星）",
+      "paragraphs": [
+        "共享办公社区里经常被提及的几款知名自建工具，未能通过本目录的清晰 SPDX 校验，因此被明确排除在 153 条目录之外。把全部 7 个排除项完整列出，可以避免读者疑惑为什么 NocoDB、Chatwoot、Outline、Mattermost 或 OpenWISP 没有出现在开源筛选结果里。",
+        "前 5 个被排除仓库合计 190,232 星，均处于高度活跃状态（最近提交都在 2026-12-23 至 2026-12-25 之间），但 GitHub 将其协议标记为 NOASSERTION 而非单一标准 SPDX 标识。出现 NOASSERTION 通常是因为仓库包含自定义商业目录、混合授权条款或在开源核心之上叠加了限制说明。排除并不等于这些工具不能查看或使用，而是自动化采购目录不能在缺乏人工法律审查的情况下，将它们直接标为无条件 $0 标准开源。",
+        "另外两个被排除仓库——julia-/room-booking-system（584 星）和 neokoenig/RoomBooking（192 星）——则属于完全不同的风险类型。两者的协议栏均显示 NONE（未附带任何开源授权文件），最近提交时间分别停留在 2022-12-22 与 2018-04-09。在默认著作权规则下，商用部署无授权代码面临法律不确定性，且长期不维护的预约程序容易留下未修补的安全漏洞。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "星标数",
+          "报告协议",
+          "最近提交",
+          "排除原因"
+        ],
+        "rows": [
+          ["nocodb/nocodb", "65,830", "NOASSERTION", "2026-12-23", "缺乏标准 SPDX（NOASSERTION / 自定义）"],
+          ["chatwoot/chatwoot", "41,920", "NOASSERTION", "2026-12-25", "缺乏标准 SPDX（NOASSERTION / 自定义）"],
+          ["outline/outline", "41,684", "NOASSERTION", "2026-12-25", "缺乏标准 SPDX（NOASSERTION / 自定义）"],
+          ["mattermost/mattermost", "39,947", "NOASSERTION", "2026-12-25", "缺乏标准 SPDX（NOASSERTION / 自定义）"],
+          ["openwisp/openwisp-controller", "851", "NOASSERTION", "2026-12-23", "缺乏标准 SPDX（NOASSERTION / 自定义）"],
+          ["julia-/room-booking-system", "584", "NONE", "2022-12-22", "无授权协议（NONE）且长期停更"],
+          ["neokoenig/RoomBooking", "192", "NONE", "2018-04-09", "无授权协议（NONE）且长期停更"]
+        ]
+      }
+    },
+    {
+      "heading": "自建总成本取舍：对照 2026 已核实 SaaS 定价基准",
+      "paragraphs": [
+        "$0 许可费并不等于 $0 总成本。为了避免拍脑袋编造云服务器月租或运维工程师时薪，本节直接把清晰 SPDX 仓库与 2026 年已核实的 SaaS 公开价格逐项对照，并列出自建部署必然产生的非许可成本项，方便你代入所在地区的真实报价进行核算。",
+        "每一套自建应用都会把持续运维工作转交给自己团队，主要涵盖七类真实开支：计算资源与在线时长托管费、异地自动备份与恢复演练、域名与 HTTPS 证书续签、外部 SMTP 发信通道与送达率维护、安全补丁与版本升级测试、监控报警与非工作时间故障处置，以及现场无线设备调试（对 RADIUS 认证尤为明显）。对于没有专职技术员工的单店团队，花一笔固定的小额月费——例如 Brevo Starter（$9/月或年付 $97/年，折合 $8.08/月）、Framer Basic（年付 $10/月）或 Notion Plus（$10/席位/月）——通常比让店长挤时间修服务器更划算。",
+        "当席位规模、联系人总数或无线接入点数显著放大时，自建的成本优势才会逐步显现。比如 15 人以上团队用 docmost 承载操作手册，可以免去为每位偶尔查阅的员工支付 Notion Plus（$10/席位/月）或 Business（$20/席位/月）；跨门店团队自己维护 FreeRADIUS，可以省下 IronWifi 的 $13/AP/月或 $6.50/用户/月 RADIUS 费（以及 Spotipo Pro 的 $79/门店/月），前提是团队里真有熟悉证书和网络排查的人手。此外，netbox-community/netbox 在 42 家已建价商用工具中没有直接对标产品，它替代的是凌乱的机柜与 IP 表格，而不是会议室订阅费。"
+      ],
+      "table": {
+        "headers": [
+          "清晰 SPDX 开源项目",
+          "2026 已核实 SaaS 价格基准",
+          "自建隐性成本项（定性说明）",
+          "什么时候更适合自建"
+        ],
+        "rows": [
+          [
+            "calcom/cal.diy（MIT）",
+            "Cal.com Teams $12/用户/月（Org $28）；Calendly $10/$16/席位/月；SavvyCal $10/$12/用户/月",
+            "托管资源、数据库备份、HTTPS 证书、日历授权维护与版本升级",
+            "员工席位多，或有开发人手需深度嵌入官网预约流程"
+          ],
+          [
+            "listmonk、plunk（AGPL-3.0）",
+            "Brevo $0 / $9（$97/年）/ $18（$194/年）；Mailchimp $0 / $13 / $20 / $350",
+            "外部 SMTP 发信费、SPF/DKIM/DMARC 配置与退信声誉维护",
+            "联系人规模较大，接近 Mailchimp $350/月 Premium 档时"
+          ],
+          [
+            "docmost（AGPL-3.0）",
+            "Notion Plus $10/席位/月；Business $20/席位/月（自定义域名另 $8/$10）",
+            "文件存储备份、单点登录配置、升级维护与权限检查",
+            "多门店手册库，且存在大量低频只读员工账号"
+          ],
+          [
+            "FreeRADIUS（GPL-2.0）",
+            "IronWifi $13/AP/月（保底 $65）及 RADIUS $6.50/用户/月；Spotipo $59/$79/门店/月",
+            "EAP 证书轮换、AP 兼容性排错、高可用冗余与安全更新",
+            "多门店已配专职 IT 且自行维护防火墙与 VLAN"
+          ],
+          [
+            "seatsurfing、classroombookings、easyappointments、warp",
+            "Skedda $99–$349/月；deskbird $3.75/用户/月起；DeskFlex $50/$75/月；Meeting Room 365 $9/$19/$49",
+            "主机运维、登录集成、平面图维护、补丁升级与无原厂 SLA",
+            "无需计费收款的内部弹性工位试点或校园非营利空间"
+          ],
+          [
+            "krayin/laravel-crm（MIT）",
+            "Airtable Team $20/用户/月（Bus. $45）；Help Scout $25/$45；Zendesk $19/$55/$115",
+            "PHP 与数据库托管、队列进程维护、备份与接口对接",
+            "团队本身熟悉 Laravel 技术栈且仅需管理销售线索"
+          ],
+          [
+            "netbox-community/netbox（Apache-2.0）",
+            "42 家已建价商用清单中无直接同名替代产品",
+            "数据库托管、周期版本升级与人工资产数据维护",
+            "多门店需要统一记录机柜、交换机、IP 与布线关系"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "选型建议：用混合方案替代“非此即彼”",
+      "paragraphs": [
+        "多数成熟共享办公品牌并不会在“全部商用 SaaS”与“全部开源自建”之间走极端。更稳妥的做法，是把直接关系现金流、税务核对与合规留痕的环节留在托管平台上——例如 Cobot、Coworks、Optix、Nexudus、Xero、Docusign 或 PandaDoc；仅在团队确实配备技术负责人、且 SaaS 席位或联系人费用显著攀升的模块，局部引入清晰 SPDX 开源软件。",
+        "在把任何开源仓库部署到正式环境前，先逐一回答四个问题：店长或工程师休假期间由谁打安全补丁？异地备份放在哪里、最近一次恢复测试是什么时候？所选协议（尤其是 AGPL-3.0）是否符合你向付费会员开放定制页面的方式？这套部署实际能停掉哪一笔已核实的 SaaS 月费？只要其中有任何一题写不出明确答案，就先继续使用托管 SaaS，等团队规模扩大后再重新评估。"
+      ],
+      "bullets": [
+        "无专职技术的单店运营团队：优先采用托管 SaaS（如 Spotipo $59/门店/月或 IronWifi $65/月保底、Brevo Starter 年付折合 $8.08/月、Notion Plus $10/席位/月，外加核心计费平台）。",
+        "配备兼职或专职 IT 的多门店团队：保留商用计费、财务与电子签，局部引入 FreeRADIUS（需熟悉证书与 AP 维护）、NetBox 记录跨门店机柜与 IP、Docmost 管理内部操作手册。",
+        "邮件订阅规模较大的内容型品牌：当 Mailchimp 联系人增长把费用推向 $350/月起的 Premium 档时，再评估自建 listmonk 或 plunk 配合外部发信服务。",
+        "每年复查一次排除清单：nocodb、chatwoot、outline、mattermost 和 openwisp-controller 均为活跃项目，若未来确有刚需，请在专业律师核查具体授权条款后再做决定。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "本次一共审计了多少个开源仓库？为什么只有 11 个进入 DeskWaxbill 目录？",
+      "a": "本次共审计 19 个 GitHub 仓库（合计 350,879 星）。其中 11 个未归档、采用标准清晰 SPDX 协议且成功采集 1:1 本地徽标与预览图的项目进入 153 条总目录（合计 158,998 星）。另有 1 个协议清晰项目 LibreBooking 因缺本地成对图片跳过，7 个项目（191,008 星）因 NOASSERTION 或 NONE/停更原因排除。"
+    },
+    {
+      "q": "LibreBooking 既然是 GPL-3.0 且 2026-12-25 仍有提交，为何没有入库？",
+      "a": "LibreBooking/librebooking（873 星，GPL-3.0，最近提交 2026-12-25）已通过协议与活跃度审核。未进入 153 条目录的唯一原因，是自动本地媒体采集未同时产出徽标与预览图文件，而目录要求每条记录都满足严格的 1:1 本地媒体配对标准。"
+    },
+    {
+      "q": "为什么 NocoDB、Chatwoot、Outline 和 Mattermost 等知名项目被标为 NOASSERTION？",
+      "a": "当仓库内的授权文件无法匹配为单一标准 SPDX 标识时（通常因为包含商业扩展目录、混合协议或自定义补充条款），GitHub 会返回 NOASSERTION。这不代表它们绝对不能使用，而是提示采购团队应在正式商用前由律师核查具体授权条款。"
+    },
+    {
+      "q": "这 11 个清晰 SPDX 开源项目能完全替代 Cobot、Optix、Coworks 或 Nexudus 吗？",
+      "a": "不能。它们合计覆盖工位会议室预约、日程安排、RADIUS 认证策略、网络资产台账、销售线索、团队知识库和邮件群发，但都不自带完整的共享办公周期会员扣费、时长包核销、复式财务账本、电子签流转或定制品牌手机客户端。"
+    },
+    {
+      "q": "FreeRADIUS 能直接替代 IronWifi 或 Spotipo 吗？",
+      "a": "FreeRADIUS 擅长多协议 RADIUS 策略认证，可承担员工无线认证底层工作；但它不自带可视化的云端访客登录页、付费日票上网券收款流程或厂商托管客服，这些正是 IronWifi（$13/AP/月、$65/月保底；员工 RADIUS $6.50/用户/月起）和 Spotipo（$59/$79/门店/月）的收费内容。"
+    },
+    {
+      "q": "为什么本文在讨论自建总成本时没有给出云服务器或人工月费数字？",
+      "a": "不同地区的云主机定价、容灾需求、发信量以及运维工程师薪酬差异极大。为了避免编造虚构的服务器单价，本文直接列示 2026 年已核实的 SaaS 官方价目与定性的自建成本构成，方便各运营方填入自身真实采购报价。"
+    },
+    {
+      "q": "MIT/Apache-2.0 与 AGPL-3.0 对共享办公运营方有哪些实际区别？",
+      "a": "作为非法律参考：MIT 与 Apache-2.0 属于宽松协议，保留版权声明即可商用和修改（Apache-2.0 另写明专利授权条款）。AGPL-3.0 属于网络强著佐权协议，若修改源码并通过网络向付费会员提供服务，可能涉及向用户公开修改源码的义务；定制改造前建议咨询专业律师。"
+    }
+  ],
+  "sources": [
+    { "label": "calcom/cal.diy (MIT)", "url": "https://github.com/calcom/cal.diy" },
+    { "label": "knadh/listmonk (AGPL-3.0)", "url": "https://github.com/knadh/listmonk" },
+    { "label": "krayin/laravel-crm (MIT)", "url": "https://github.com/krayin/laravel-crm" },
+    { "label": "docmost/docmost (AGPL-3.0)", "url": "https://github.com/docmost/docmost" },
+    { "label": "netbox-community/netbox (Apache-2.0)", "url": "https://github.com/netbox-community/netbox" },
+    { "label": "useplunk/plunk (AGPL-3.0)", "url": "https://github.com/useplunk/plunk" },
+    { "label": "alextselegidis/easyappointments (GPL-3.0)", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "FreeRADIUS/freeradius-server (GPL-2.0)", "url": "https://github.com/FreeRADIUS/freeradius-server" },
+    { "label": "seatsurfing/seatsurfing (GPL-3.0)", "url": "https://github.com/seatsurfing/seatsurfing" },
+    { "label": "classroombookings/classroombookings (AGPL-3.0)", "url": "https://github.com/classroombookings/classroombookings" },
+    { "label": "sebo-b/warp (MIT)", "url": "https://github.com/sebo-b/warp" },
+    { "label": "Cal.com Pricing", "url": "https://cal.com/pricing" },
+    { "label": "IronWifi Pricing", "url": "https://www.ironwifi.com/pricing/" },
+    { "label": "Spotipo Pricing", "url": "https://www.spotipo.com/pricing-latest" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Mailchimp Marketing Pricing", "url": "https://mailchimp.com/pricing/marketing/" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" },
+    { "label": "Skedda Pricing", "url": "https://www.skedda.com/pricing" },
+    { "label": "deskbird Pricing", "url": "https://www.deskbird.com/pricing" },
+    { "label": "DeskFlex Pricing", "url": "https://www.deskflex.com/pricing/" },
+    { "label": "Meeting Room 365 Pricing", "url": "https://www.meetingroom365.com/pricing" }
+  ]
+}

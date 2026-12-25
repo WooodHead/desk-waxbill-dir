@@ -1,0 +1,432 @@
+{
+  "slug": "coworking-billing-contracts-and-ops-stack-2026",
+  "title": "共享办公计费、合同与运营配套软件价格指南（2026）",
+  "subtitle": "拆解核心场地管理平台之外的真实月费账单——访客 Wi-Fi 认证页、电子签署、财务做账、前台客服、会员邮件、内部协同与社区网站，并附 50 人单店、150 人成长店及 3 门店团队月度预算表。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅供软件定价信息参考，不构成商业租赁合同或不动产法律意见、消防或建筑容纳规范认证、网络安全合规认证，也不构成 PCI-DSS 支付安全签核。文中美元价目均取自 2026-12-25 核实的官方公开页面，厂商可能随时调整价格。",
+  "sections": [
+    {
+      "heading": "为什么配套软件账单常常逼近核心场地平台",
+      "paragraphs": [
+        "多数共享办公运营方做年度预算时，习惯先盯住核心场地管理系统这一项费用。在 DeskWaxbill 收录的 153 条已核实 1:1 目录条目中（含 42 家已建价模型的商业与免费增值美元厂商、11 个按 $0 许可建模的清晰 SPDX 开源项目，以及 100 款仅询价产品），核心空间运营占 33 条，工位与会议室预约占 33 条；但占比最高的是计费、合同、客户管理与运营辅助类，共有 43 条，访客 Wi-Fi 与接入管理另有 33 条。",
+        "这一比例直接反映共享办公的真实日常开销。仅询价的头部套件如 OfficeRnD、Archie、Robin 和 Kadence，以及公开标价的核心平台如 Cobot（10 名会员起 $81/月）、Satellite Deskworks（Starter $125/门店/月，Pro $155/门店/月）、Coworks（150 人以内年付 $149/月或月付 $199/月）、Spacebring（Business $169/月，最低 6 个月）、Optix（含 50 名活跃用户，年付 $197/月或月付 $229/月）、Proximity（$209 至 $679+/门店/月）与 Nexudus（75 名活跃用户内 $239/门店/月），主要负责会员台账、会议室预约与周期开票。除此之外，访客 Wi-Fi 登录页、会员协议签署、复式记账、前台对话工单、邮件通讯、团队沟通、电话号码、流程自动化以及对外官网，通常都要单独付款。",
+        "如果这些配套订阅分散在不同员工的信用卡里，财务团队往往会低估实际软件支出。按本文后半段三组年付模型计算：50 人精简门店的配套软件月费为 $195.08（占与 Optix 合计总支出的 49.8%）；150 人成长门店使用 Coworks Hybrid 时，配套月费达 $559.74（占合计总支出的 79.0%）；拥有 3 家门店的运营团队配合 Nexudus 基础版时，配套月费高达 $1,617.00（占合计总支出的 65.1%）。"
+      ],
+      "bullets": [
+        "目录构成（2026-12-25）：153 条已核实条目分布在核心空间运营（33）、工位与会议室（33）、接入与 Wi-Fi（33）、计费合同与运营（43）和开源工作空间（11）。",
+        "标价缺口：153 条产品中有 100 条仅提供询价，因此 42 家已公开美元价目表的商业与免费增值产品，是初期预算最可靠的参考基准。",
+        "常见续费陷阱：不少配套软件在月付模式下涨价明显，或一旦跨过无线接入点保底数量、免费合同份数及联系人上限，月费就会突然跳升。"
+      ]
+    },
+    {
+      "heading": "访客 Wi-Fi 认证页与 RADIUS 身份验证费用",
+      "paragraphs": [
+        "稳定好用的网络直接影响会员续费，但仅靠路由器共用密码既容易让日票访客频繁询问前台，也不便于在退租后及时回收旧权限。托管式访客认证页与云端 RADIUS 服务能让中小团队在不聘请专职网络工程师的情况下，完成基础访客登录与员工分权管理。",
+        "在 2026 年已核实的公开美元价目表中，有两家接入与 Wi-Fi 厂商给出了无需询价的清晰公开价目：IronWifi 与 Spotipo。两者计费单位完全不同，门店密度高低会直接改变谁更划算。IronWifi 的访客 Wi-Fi 按无线接入点（AP）计费，单价 $13/AP/月，同时设有 $65/月的最低消费门槛；员工 RADIUS 无线认证另按人数计费，起步价 $6.50/用户/月。Spotipo 则按门店计费，Starter 为 $59/门店/月（用于访客认证收集信息），Pro 为 $79/门店/月（增加付费上网券与更高容量）。",
+        "签约前不妨先把 AP 数量算清楚。单店部署 1 到 5 个 AP 时，都会触发 IronWifi 的 $65/月保底价，比 Spotipo Starter（$59/门店/月）每月贵 $6。增加到 6 个 AP 时，IronWifi 月费升至 $78，与 Spotipo Pro（$79/门店/月）几乎持平。如果单个大平层门店部署 10 个 AP，IronWifi 月费达到 $130，而 Spotipo Pro 依然维持 $79/门店/月。反过来，若 3 家门店每家只装 5 个 AP（共 15 个 AP）且不需要付费上网券，IronWifi 访客方案总计 $195/月，比 Spotipo Pro 的 3 店合计 $237/月节省 $42/月（全年节省 $504）。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "计费单位",
+          "2026 公开美元档位",
+          "数量换算与选型说明"
+        ],
+        "rows": [
+          [
+            "IronWifi",
+            "按 AP / 按用户（含保底）",
+            "访客 Wi-Fi $13/AP/月（$65/月起）；员工 RADIUS $6.50/用户/月起",
+            "1–5 个 AP 均按 $65/月保底；6 个 AP 为 $78/月；10 个 AP 为 $130/月；15 个 AP 为 $195/月"
+          ],
+          [
+            "Spotipo",
+            "按门店",
+            "Starter $59/门店/月；Pro $79/门店/月",
+            "Starter 支持访客登录收集；Pro 增加付费上网券与更高容量；3 门店合计 $177/$237/月"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "会员协议、电子签署与财务记账软件",
+      "paragraphs": [
+        "无论是独立办公室、固定工位还是虚拟地址客户，入驻前通常都要签署会员服务协议或场地使用文件。电子签署软件能加快流转并留存签署记录，但必须强调：软件内置模板与发送功能只是办公工具，绝不构成商业租赁合同或不动产法律意见。正式启用 Docusign 或 PandaDoc 之前，应由当地执业律师起草或审阅底稿协议。",
+        "对比 Docusign 与 PandaDoc，核心差异在于偏固定信封签署还是偏提案型销售文档。Docusign 公开价目为：Personal $11/月（年付合计 $132/年）、Standard $30/用户/月（年付）、Business Pro $45/用户/月（年付）。PandaDoc 提供免费档（每月上限 5 份文档），Starter 年付 $19/席位/月（月付 $35/席位/月），Business 年付 $49/席位/月（月付 $65/席位/月）。需要重点留意 PandaDoc Starter 的年付月付差价：保持月付每席位每月多付 $16，比年付高出 84.2%。如果是 2 名社区经理同时使用 Starter，年付每月 $38，月付则跳涨至 $70。",
+        "财务记账软件方面，Xero 给出了美国区新客优惠期结束后的三档标准公开月费：Early $27/月、Growing $59/月、Established $97/月。直接按优惠后标准价做全年预算，能避免第四个月或第七个月突然出现账单涨幅。单店且单据量较少的团队通常从 Early 或 Growing 起步；跨门店汇总账目、处理多币种收款或需要更丰富报表的运营商，更适合按 Established（$97/月）预留软件预算，会计师顾问与外部税务申报费用需另行计算。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "功能类别",
+          "年付 / 标准公开价（美元）",
+          "月付差价与额度限制"
+        ],
+        "rows": [
+          [
+            "Docusign",
+            "电子签署",
+            "Personal $11/月（$132/年）；Standard $30/用户/月；Business Pro $45/用户/月",
+            "单人低频发件适合 Personal；多人销售团队通常升级至 Standard 或 Business Pro"
+          ],
+          [
+            "PandaDoc",
+            "协议文档与电子签",
+            "免费版 $0；Starter $19/席位/月；Business $49/席位/月",
+            "免费版每月限 5 份文档；改为月付分别涨至 $35 与 $65"
+          ],
+          [
+            "Xero",
+            "财务记账",
+            "Early $27/月；Growing $59/月；Established $97/月",
+            "为美国区优惠期结束后的标准公开价，不含外部会计或报税服务费"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "前台客服、在线对话与会员邮件自动化",
+      "paragraphs": [
+        "门店会员突破 50 人之后，前台收到的高频咨询会迅速增加：会议室投屏故障、快递签收通知、访客 Wi-Fi 登录失败、发票明细疑问与日票退款申请，会同时从邮件、网页对话和电话涌进来。此时选型核心在于：采用按整个工作区一口价计费的工具，还是按客服坐席计费的工具。这两类收费模式在多门店阶段会拉开巨大成本差距。",
+        "Crisp 采用整站一口价方案：Mini 为 $45/月，Essentials 为 $95/月，轮班前台人员无需逐个增购付费席位。Help Scout 按用户计费：Standard 年付 $25/用户/月（月付 $30），Plus 年付 $45/用户/月（月付 $54）。Zendesk 在高阶档位单价增长最快：Support Team 年付 $19/坐席/月，Suite Team 升至 $55/坐席/月，Suite Pro 达到 $115/坐席/月。以 4 名多门店客服坐席为例，Zendesk Suite Team 每月需 $220；若工作流程不需要复杂工单功能，改用 Crisp Essentials（$95/月一口价），每月可节省 $125，全年节省 $1,500。",
+        "在会员简报、活动邀约与潜在客户跟进邮件领域，Brevo 与 Mailchimp 的涨价曲线同样值得比较。Brevo 设有免费档，Starter 为 $9/月或年付 $97/年（折合 $8.08/月），Standard 为 $18/月或年付 $194/年（按 12 个月折算约 $16.17/月），适合自动化欢迎邮件与活动提醒。Mailchimp 免费档最高支持 250 个联系人，Essentials 起价 $13/月，Standard 起价 $20/月，Premium 起价高达 $350/月。运营商需要定期清理陈旧的参观登记邮箱，防止联系人数量不断累加，一旦跨进更高档位甚至触及 Premium，单月邮件开支将比 $20/月起步价多出 $330。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "主要用途",
+          "计费方式",
+          "2026 公开美元档位"
+        ],
+        "rows": [
+          [
+            "Crisp",
+            "前台会员在线对话",
+            "工作区一口价",
+            "Mini $45/月；Essentials $95/月"
+          ],
+          [
+            "Help Scout",
+            "共享收件箱与工单",
+            "按用户",
+            "Standard 年付 $25/用户/月（月付 $30）；Plus 年付 $45/用户/月（月付 $54）"
+          ],
+          [
+            "Zendesk",
+            "多渠道客服支持",
+            "按坐席",
+            "Support Team $19/坐席/月；Suite Team $55/坐席/月；Suite Pro $115/坐席/月（均年付）"
+          ],
+          [
+            "Brevo",
+            "会员邮件与自动化",
+            "按套餐档位",
+            "免费版 $0；Starter $9/月或 $97/年（折合 $8.08/月）；Standard $18/月或 $194/年"
+          ],
+          [
+            "Mailchimp",
+            "简报群发与活动邮件",
+            "按起步档位",
+            "免费（上限 250 联系人）；Essentials $13/月起；Standard $20/月起；Premium $350/月起"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "团队协作、自动化、共享电话与空间导览视频",
+      "paragraphs": [
+        "前台接待之外，共享办公团队普遍依赖一组通用效率工具，用于协调保洁排班、设施报修、操作手册、供应商台账、参观来电与异步看房视频。单个工具看似只要 $10 至 $23/人/月，但叠加到 3 至 6 名员工后，每月合计费用很容易突破 $400 至 $650。",
+        "2026 年已核实价目呈现出三个明显规律。第一，免费档能帮助初创小店推迟支出：Slack 免费版保留 90 天消息记录，Notion 提供个人免费版，Linear 免费版允许无限成员（限 2 个团队、250 个任务），Zapier 免费版每月提供 100 次自动执行，Loom Starter 免费提供 25 条视频。第二，付费扩席位会带来阶梯增费：3 名员工从 Slack 免费版升级到 Pro（年付 $7.25/用户/月，月付 $8.75），年付每月增加 $21.75（月付 $26.25）；3 名运营主管使用 Airtable Business（年付 $45/用户/月），单此一项即达 $135/月。第三，留意更名与附加项：OpenPhone 已更名为 Quo（Starter 年付 $15/用户/月、月付 $19；Business 年付 $23、月付 $33；Scale 年付 $35、月付 $47）；Notion 在 Plus（$10/席位/月）或 Business（$20/席位/月）之外，绑定自定义域名需另付 $8/月（年付）或 $10/月（月付）。",
+        "关于自动化工具 Zapier，建议在开店前 60 天先用免费档观察真实任务消耗。如果核心场地软件已直接衔接 Xero 和 Slack，每月 100 次任务可能已够用。等到需要将 Webflow 或 Framer 表单线索自动同步至 PandaDoc、更新 Airtable 工位台账并触发 Brevo 入驻欢迎信时，升级 Zapier Professional（年付 $19.99/月起）或 Team（$69/月起），往往比安排前台人工重复录入更省时间。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "内部运营职责",
+          "免费档 / 起步限制",
+          "2026 付费美元档位"
+        ],
+        "rows": [
+          [
+            "Slack",
+            "团队与会员沟通",
+            "免费版保留 90 天历史记录",
+            "Pro 年付 $7.25/用户/月（月付 $8.75）；Business+ 年付 $15（月付 $18）"
+          ],
+          [
+            "Notion",
+            "操作手册与会员指南",
+            "提供个人免费档",
+            "Plus $10/席位/月；Business $20/席位/月；自定义域名 $8/$10/月"
+          ],
+          [
+            "Airtable",
+            "运营与供应商台账",
+            "团队运营库需付费档",
+            "Team 年付 $20/用户/月；Business 年付 $45/用户/月"
+          ],
+          [
+            "Linear",
+            "设施报修与事务跟踪",
+            "免费：无限成员（2 团队、250 任务）",
+            "Basic 年付 $10/用户/月"
+          ],
+          [
+            "Zapier",
+            "跨工具自动同步",
+            "免费：100 次任务/月",
+            "Professional 年付 $19.99/月起；Team $69/月起"
+          ],
+          [
+            "Quo (OpenPhone)",
+            "前台共享电话号码",
+            "未建模免费档",
+            "Starter 年付 $15/用户/月（月付 $19）；Business $23（$33）；Scale $35（$47）"
+          ],
+          [
+            "Loom",
+            "异步空间参观视频",
+            "Starter $0（25 条视频）",
+            "Business $18/用户/月；Business+AI $24/用户/月"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "会员社区、内容专栏与品牌官网费用",
+      "paragraphs": [
+        "每个共享办公品牌都需要公开网站承接本地搜索和预约参观，不少运营商还会搭建独立会员社区或福利专页。这也是重复采购最容易吞噬利润的区域：有些团队已经在核心平台里购买了定制品牌移动端（例如 Spacebring 收费首店 $107 加每增一店 $81，Optix 收费年付 $85/月或月付 $99/月），却又同时订阅 Circle 或 Mighty Networks 做会员互动。",
+        "公开营销官网方面，Framer 和 Webflow 的费用结构十分清晰。Framer 提供免费子域名，Basic 年付 $10/月，Pro 年付 $30/月，但额外编辑席位按 $20/月/人另计。Webflow 的 Basic 为年付 $15/月，CMS 为年付 $25/月；只要站点需要批量发布区域介绍页、会议室详情或活动列表，CMS 档通常很快就能回本。部分团队会在营销站外叠加 Memberstack 搭建登录专页，其 Basic 档为年付 $25/月（另收 4% 手续费）或月付 $29/月，切记提前核算这 4% 交易抽成，避免把大额独立办公室租金放进该计费流程。",
+        "若运营策略偏向内容或社群驱动，Ghost、Circle 与 Mighty Networks 代表三种选择。Ghost 适合发布会员期刊与深度博客：Starter 年付 $18/月，Publisher $29/月（3 名成员），Business $199/月（15 名成员）。Mighty Networks 年付价为 Starter $79/月、Momentum $209/月、Path to Pro $419/月。Circle 入门价略高，为 Professional $89/月、Business $199/月、Scale $419/月。建议只选一个会员线上聚集地，如果 Slack 频道或核心平台动态流已满足日常交流，就无需再多付一份独立社区年费。"
+      ],
+      "table": {
+        "headers": [
+          "厂商",
+          "主要用途",
+          "2026 公开美元档位",
+          "关键费用或重叠提醒"
+        ],
+        "rows": [
+          [
+            "Framer",
+            "营销官网与预约页",
+            "免费子域名；Basic $10/月；Pro $30/月（均年付）",
+            "额外编辑席位需另付 $20/月/人"
+          ],
+          [
+            "Webflow",
+            "营销官网与内容库",
+            "Basic $15/月；CMS $25/月（均年付）",
+            "维护多门店页、博客或会议室集合通常需 CMS 档"
+          ],
+          [
+            "Memberstack",
+            "会员登录专页",
+            "Basic 年付 $25/月（+4% 手续费）或月付 $29/月",
+            "4% 手续费不适合用来结算大额办公室账单"
+          ],
+          [
+            "Ghost",
+            "内容专栏与会员简报",
+            "Starter $18/月；Publisher $29/月（3 人）；Business $199/月（15 人）",
+            "适合内容获客与通讯订阅，不含会议室预约功能"
+          ],
+          [
+            "Mighty Networks",
+            "独立会员社区",
+            "Starter $79/月；Momentum $209/月；Path to Pro $419/月（均年付）",
+            "留意避免与核心平台自带互动功能重复购买"
+          ],
+          [
+            "Circle",
+            "独立会员社区",
+            "Professional $89/月；Business $199/月；Scale $419/月",
+            "从 Professional 升至 Business 每月增加 $110"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "三类运营团队月度总预算：50 人、150 人与 3 门店模型",
+      "paragraphs": [
+        "为了直观呈现配套软件在整体预算中的真实占比，下表全部采用 2026 年已核实的公开美元年付价（注明起步价或折算月费处均源自官方价目），并将核心场地平台单独列为独立行。你可以随时把核心平台替换成其他已核实方案——例如 150 人规模下对比 Coworks Hybrid（$149/月）、Optix（$197 + 100 × $1.72 = $369.00/月，月付则为 $229 + 100 × $2 = $429.00/月）或 Satellite Deskworks Pro（$155 + 110 × $1.60 = $331.00/月），配套软件小计保持不变，便于横向测算。",
+        "这组数据呈现出三条非常现实的结论。第一，50 人精简单店（2 名员工）的配套软件月费为 $195.08（年化 $2,340.96），加上 Optix 年付基础价 $197.00/月，总计 $392.08/月（合 $7.84/会员/月，年化 $4,704.96）。近一半软件支出落在核心场地平台之外。若把 Spotipo Starter（$59/月）换成触发保底的 IronWifi 访客方案（$65/月），配套月费微增 $6 至 $201.08。",
+        "第二，150 人成长单店（3 名员工）的配套软件月费为 $559.74（年化 $6,716.88），加上 Coworks Hybrid 年付 $149.00/月，总计 $708.74/月（合 $4.72/会员/月，年化 $8,504.88）。即使增加了 Circle、Airtable、Help Scout 与 Loom，人均软件成本仍从 $7.84 降至 $4.72，因为固定工具开销被三倍会员基数摊薄。但要注意月付惯性：仅 PandaDoc Starter（2 席：$70 对比 $38）、Help Scout Standard（3 席：$90 对比 $75）、Slack Pro（3 席：$26.25 对比 $21.75）和 Quo Business（2 席：$66 对比 $46）这四项保持月付，就会凭空多花 $71.50/月（全年多付 $858）。",
+        "第三，3 门店运营商（6 名员工）的配套软件月费为 $1,617.00（年化 $19,404.00），叠加 Nexudus 基础版 3 店与多店附加包（3 × $239 + $150 = $867.00/月，每店基础版覆盖 75 名活跃用户），总计 $2,484.00/月（合 $828.00/门店/月，年化 $29,808.00）。若核心平台改选 Nexudus Pro（3 × $349 + $150），仅核心平台就需 $1,197.00/月。配套侧有三项关键变量：将 4 个 Zendesk Suite Team 坐席（$220/月）改为 Crisp Essentials 一口价（$95/月），可省 $125/月（年省 $1,500）；3 家门店共 15 个 AP 改用 IronWifi 访客方案（$195/月）替代 3 店 Spotipo Pro（$237/月），可省 $42/月（年省 $504）；反之，若联系人膨胀迫使 Mailchimp 从 Standard（$20/月）跨入 Premium（$350/月），配套月费会陡增 $330 至 $1,947.00，总月费升至 $2,814.00。"
+      ],
+      "table": {
+        "headers": [
+          "预算分项",
+          "50 人单店（2 员工）",
+          "150 人单店（3 员工）",
+          "3 门店团队（6 员工）"
+        ],
+        "rows": [
+          [
+            "访客 Wi-Fi 认证页",
+            "Spotipo Starter（1 店）：$59.00",
+            "IronWifi（6 AP × $13）：$78.00",
+            "Spotipo Pro（3 店 × $79）：$237.00"
+          ],
+          [
+            "会员协议电子签",
+            "Docusign Personal（1 席）：$11.00",
+            "PandaDoc Starter（2 × $19）：$38.00",
+            "Docusign Business Pro（3 × $45）：$135.00"
+          ],
+          [
+            "财务记账（美国标准价）",
+            "Xero Early：$27.00",
+            "Xero Growing：$59.00",
+            "Xero Established：$97.00"
+          ],
+          [
+            "前台对话与客服",
+            "Crisp Mini（一口价）：$45.00",
+            "Help Scout Std（3 × $25）：$75.00",
+            "Zendesk Suite Team（4 × $55）：$220.00"
+          ],
+          [
+            "邮件与会员简报",
+            "Brevo Starter（$97/年折算）：$8.08",
+            "Mailchimp Standard（起）：$20.00",
+            "Mailchimp Standard（起）：$20.00"
+          ],
+          [
+            "内部团队沟通",
+            "Slack 免费版（90 天）：$0.00",
+            "Slack Pro（3 × $7.25）：$21.75",
+            "Slack Business+（6 × $15）：$90.00"
+          ],
+          [
+            "手册与知识库",
+            "Notion Plus（2 × $10）：$20.00",
+            "Notion Plus（3 × $10）：$30.00",
+            "Notion Business（6 × $20）：$120.00"
+          ],
+          [
+            "台账与报修跟踪",
+            "暂不使用：$0.00",
+            "Airtable Team（2 × $20）：$40.00；Linear 免费版：$0.00",
+            "Airtable Bus.（3 × $45）：$135.00；Linear Basic（6 × $10）：$60.00"
+          ],
+          [
+            "自动化连接",
+            "Zapier 免费版（100 次）：$0.00",
+            "Zapier Pro（起）：$19.99",
+            "Zapier Team（起）：$69.00"
+          ],
+          [
+            "共享前台电话",
+            "Quo Starter（1 × $15）：$15.00",
+            "Quo Business（2 × $23）：$46.00",
+            "Quo Business（6 × $23）：$138.00"
+          ],
+          [
+            "参观导览视频",
+            "Loom Starter（25 条）：$0.00",
+            "Loom Business（1 × $18）：$18.00",
+            "Loom Business+AI（3 × $24）：$72.00"
+          ],
+          [
+            "品牌官网与社区",
+            "Framer Basic：$10.00",
+            "Webflow CMS：$25.00；Circle Pro：$89.00",
+            "Webflow CMS：$25.00；Circle Bus.：$199.00"
+          ],
+          [
+            "配套软件小计 / 月",
+            "$195.08（$3.90/会员）",
+            "$559.74（$3.73/会员）",
+            "$1,617.00（$539.00/门店）"
+          ],
+          [
+            "核心场地平台参考 / 月",
+            "Optix（含 50 人，年付）：$197.00",
+            "Coworks Hybrid（<=150，年付）：$149.00",
+            "Nexudus 基础版（3×$239+$150）：$867.00"
+          ],
+          [
+            "合计总月费（年化）",
+            "$392.08（$4,704.96/年）",
+            "$708.74（$8,504.88/年）",
+            "$2,484.00（$29,808.00/年）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "年度续费自查清单：砍掉重复订阅与隐藏涨价点",
+      "paragraphs": [
+        "建议每年把配套软件和水电、保洁合同放在一起逐项复盘。续费前直接查看管理后台过去 90 天的真实活跃席位数、实际发送的签署份数、邮件联系人总数与在线 AP 数量，不要照搬开业初期的估算数字。",
+        "先砍掉功能重叠。核心场地平台通常已包含会员通讯录、基础公告和简单消息功能；只有当活动售票或会员续费率能明确覆盖费用时，才保留 Circle（$89–$419/月）或 Mighty Networks（$79–$419/月）。接着排查已经离职的兼职前台或实习生是否仍占着 Docusign、PandaDoc、Help Scout、Zendesk、Airtable 和 Quo 的付费席位；对于轮班频繁的前台岗，换成一口价工具 Crisp（$45/$95/月）能直接省去反复增减席位的麻烦。",
+        "最后务必核清软件之外的专业边界。购买 Xero、Docusign、IronWifi 或 Spotipo 并不等于获得 PCI-DSS 支付安全签核、网络安全合规认证、消防与建筑容纳规范审批，或合规的商业租赁协议文本。外部执业律师、持证电工或弱电安装商以及注册会计师的费用，必须在 SaaS 软件预算之外独立列支。"
+      ],
+      "bullets": [
+        "先比对 AP 数与门店数再签 Wi-Fi 年约：3 店各 5 个 AP（共 15 个）选 IronWifi 访客方案更省（$195 对比 Spotipo Pro $237/月）；单店 10 个 AP 以上大平层选 Spotipo Pro 更省（$79 对比 $130/月）。",
+        "稳定使用满 60 天再切换年付：PandaDoc Starter（年付 $19 对比月付 $35）和 Quo Business（$23 对比 $33）的月付溢价最高，确认长期使用后应尽早转年付。",
+        "每季度清理 Mailchimp 中长期无互动的参观登记邮箱，避免联系人增长推高月费或触及 $350/月起的 Premium 档。",
+        "若已有 Webflow CMS（$25/月）或 Framer Basic（$10/月），先确认是否真的需要给 Notion 加购自定义域名（$8/$10/月）。",
+        "不要把大额独立办公室租金经由 Memberstack Basic（另收 4% 手续费）收款，常规银行转账或核心平台与 Xero 的直连开票成本更低。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "核心场地管理平台之外，配套软件通常还要多花多少钱？",
+      "a": "按本文核实的 2026 年公开美元年付价测算：50 人精简单店配套月费为 $195.08（占与 Optix 合计 $392.08/月的 49.8%）；150 人成长单店为 $559.74（占与 Coworks Hybrid 合计 $708.74/月的 79.0%）；3 门店运营团队为 $1,617.00（占与 Nexudus 基础版合计 $2,484.00/月的 65.1%）。"
+    },
+    {
+      "q": "共享办公访客 Wi-Fi 在什么情况下选 IronWifi 比 Spotipo 更便宜？",
+      "a": "IronWifi 访客方案为 $13/AP/月（保底 $65/月），Spotipo 按门店收取 Starter $59/门店/月或 Pro $79/门店/月（含付费上网券）。1–5 个 AP 的单店选 Spotipo Starter 更便宜；单个大平层装 10 个 AP 选 Spotipo Pro 更省（$79 对比 $130/月）。若 3 家门店各装 5 个 AP（共 15 个）且无需付费上网券，IronWifi 月费为 $195，比 Spotipo Pro 的 $237 省 $42/月（年省 $504）。"
+    },
+    {
+      "q": "小型共享办公签会员协议应选 Docusign 还是 PandaDoc？",
+      "a": "若仅 1 名管理员低频发件，Docusign Personal 为 $11/月（$132/年），PandaDoc 免费档每月限 5 份文档。若 2 名及以上员工共用模板，PandaDoc Starter 年付为 $19/席位/月（2 人 $38/月），低于 Docusign Standard 年付的 $30/用户/月（2 人 $60/月）。切勿长期停留在 PandaDoc Starter 月付（$35/席位/月），该档比年付贵 84.2%。"
+    },
+    {
+      "q": "为什么多门店前台团队应关注一口价对话工具？",
+      "a": "按坐席计费的客服系统在轮班兼职较多时总价上升很快。例如 4 名坐席使用 Zendesk Suite Team 年付价为 $220/月，而 Crisp Essentials 整个工作区一口价仅 $95/月；在不需要复杂客服套件的前提下，每月可节省 $125（全年 $1,500）。"
+    },
+    {
+      "q": "Xero 的 $27、$59 和 $97 月费是新客促销价还是标准公开价？",
+      "a": "这三档均为美国区新客促销期结束后的标准公开价：Early $27/月、Growing $59/月、Established $97/月。直接按标准价编制预算，可以防止优惠期结束后账单突然上涨。"
+    },
+    {
+      "q": "2026 年目录中的 OpenPhone 现在叫什么、如何收费？",
+      "a": "OpenPhone 已更名为 Quo。2026 年已核实公开价格为：Starter 年付 $15/用户/月（月付 $19）、Business 年付 $23/用户/月（月付 $33）、Scale 年付 $35/用户/月（月付 $47）。"
+    },
+    {
+      "q": "付费电子签、记账和 Wi-Fi 软件能替代法律或安全合规认证吗？",
+      "a": "不能。上述软件仅处理文档流转、账目记录与网络认证登录，不构成商业租赁合同或不动产法律意见、消防或建筑容纳规范认证、网络安全合规认证，也不构成 PCI-DSS 支付安全签核。"
+    }
+  ],
+  "sources": [
+    { "label": "IronWifi Pricing", "url": "https://www.ironwifi.com/pricing/" },
+    { "label": "Spotipo Pricing", "url": "https://www.spotipo.com/pricing-latest" },
+    { "label": "Docusign Products and Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "PandaDoc Pricing", "url": "https://www.pandadoc.com/pricing/" },
+    { "label": "Xero US Pricing Plans", "url": "https://www.xero.com/us/pricing-plans/" },
+    { "label": "Zendesk Pricing", "url": "https://www.zendesk.com/pricing/" },
+    { "label": "Help Scout Pricing", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Crisp Pricing", "url": "https://crisp.chat/en/pricing/" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Mailchimp Marketing Pricing", "url": "https://mailchimp.com/pricing/marketing/" },
+    { "label": "Slack Pricing", "url": "https://slack.com/pricing" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" },
+    { "label": "Airtable Pricing", "url": "https://www.airtable.com/pricing" },
+    { "label": "Linear Pricing", "url": "https://linear.app/pricing" },
+    { "label": "Zapier Pricing", "url": "https://zapier.com/pricing" },
+    { "label": "Quo (OpenPhone) Pricing", "url": "https://www.quo.com/pricing" },
+    { "label": "Loom Pricing", "url": "https://www.loom.com/pricing" },
+    { "label": "Circle Pricing", "url": "https://circle.so/pricing" },
+    { "label": "Mighty Networks Pricing", "url": "https://www.onmighty.com/pricing" },
+    { "label": "Ghost Pricing", "url": "https://ghost.org/pricing/" },
+    { "label": "Memberstack Pricing", "url": "https://www.memberstack.com/pricing" },
+    { "label": "Webflow Pricing", "url": "https://webflow.com/pricing" },
+    { "label": "Framer Pricing", "url": "https://www.framer.com/pricing" },
+    { "label": "Optix Pricing", "url": "https://www.optixapp.com/pricing/" },
+    { "label": "Coworks Pricing", "url": "https://www.coworks.com/pricing" },
+    { "label": "Nexudus Pricing", "url": "https://www.nexudus.com/pricing" }
+  ]
+}

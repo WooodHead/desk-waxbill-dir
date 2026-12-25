@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "desk-waxbill-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "desk-waxbill-dir-dev",
+      "routes": [
+        {
+          "pattern": "deskwaxbill-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "64b9ac2dc434a63671f4c0177c8118f0"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "desk-waxbill-dir-db-dev",
+          "database_id": "d3de39ec-e0f0-4a44-be05-ed6657ec874a"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "desk-waxbill-dir",
+      "routes": [
+        {
+          "pattern": "deskwaxbill.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "57 22 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "64b9ac2dc434a63671f4c0177c8118f0"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "desk-waxbill-dir-db",
+          "database_id": "6c9946d6-3f93-4b97-aed6-976b65a056ad"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

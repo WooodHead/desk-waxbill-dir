@@ -1,0 +1,223 @@
+{
+  "slug": "coworking-space-management-pricing-2026",
+  "title": "Coworking Space Management Software Pricing 2026: Member-Band vs Location-Plus-Member vs Flat-Site Fees",
+  "subtitle": "A verified USD rate-card comparison of Cobot, Spacebring, Optix, Nexudus, Proximity, Coworks, Satellite Deskworks, OfficeRnD, and Archie, with worked monthly budgets for 40 to 300 members across 1 to 3 locations.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. This guide is NOT commercial lease or real-estate legal advice, fire or occupancy building-code certification, network-security compliance certification, or PCI-DSS sign-off. Verify live quotes, taxes, and contract terms directly with each vendor before signing.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Three Published Fee Models in 2026",
+      "paragraphs": [
+        "Across DeskWaxbill's 153 verified workspace software entries audited on 2026-12-25, exactly 42 commercial and freemium vendors publish USD rate cards, 11 clean-SPDX open-source repositories carry $0 software licenses totaling 158,998 GitHub stars, and 100 platforms remain quote-only. Within the 33-item coworking space-operations category, seven platforms publish concrete USD pricing rules while major benchmarks such as OfficeRnD and Archie require custom sales quotes.",
+        "Comparing these seven rate cards by entry price alone produces severe budgeting errors. A $149/month band plan, a $155/month base-plus-member plan, and a $239/month per-location tier scale differently as soon as member headcount crosses 50, 75, 150, or 250 active users or when an operator opens a second or third site. Three distinct billing units govern the 2026 market: member-band tiers, location-plus-member metering, and flat-site or location-capped subscriptions with add-on packs.",
+        "Under the verbatim rate cards captured on 2026-12-25, single-location operators with 40 active members see published entry options between $149/month annual (Coworks Hybrid) and $239/month (Nexudus up to 75 users), while Cobot starts at $81/month for 10 paying members on a member slider. At 150 active members in one location, published totals span from $149/month annual (Coworks Hybrid) up to $369/month annual or $429/month monthly (Optix before branded app). At 300 active members in one site, Satellite Deskworks Pro ($571/month), Proximity ($559/month base), and Optix ($627/month annual, $729/month monthly) converge into a much tighter band, while operators should request fresh quotes for Cobot slider steps, Coworks above 250 members, Nexudus Pro tiers, and Spacebring's active-user pack baseline."
+      ],
+      "bullets": [
+        "Member-band tiers (Proximity, Coworks): Predictable plateaus inside each bracket, paired with sharp step jumps when you add one member past a ceiling such as 40, 85, 150, or 250.",
+        "Location-plus-member metering (Optix, Satellite Deskworks): Smooth per-member variable cost above a small base allowance (50 active users on Optix, 40 active members on Satellite Deskworks Pro), making churn immediately visible on your software bill.",
+        "Flat-site and slider/pack plans (Cobot, Spacebring, Nexudus): Base location pricing bundled with defined member ceilings or 50-user expansion blocks, plus separate fees for branded mobile apps or multi-site management.",
+        "Quote-only platforms (OfficeRnD, Archie): Live pricing pages exist without a published USD rate table, so operators should benchmark custom quotes against the seven modeled rate cards below."
+      ],
+      "table": {
+        "headers": ["Platform", "Billing Model", "Base Monthly (Annual / Monthly)", "Included Allowance & Published Unit Caps", "Key Published Add-Ons & Notes"],
+        "rows": [
+          ["Cobot", "Flat tier / member slider", "$81 / $81", "Starts at $81/mo for 10 paying members", "Slider scales on paying members; white-label member app included"],
+          ["Spacebring", "Per location + packs", "$169 / $169", "Business $169/mo (6-mo minimum)", "Extra loc $96/mo; +50 active users $81/mo; white-label app $107 first loc + $81 addl"],
+          ["Optix", "Location + active user", "$197 / $229", "Includes 50 active users", "Extra active user $1.72 ann / $2 mo; extra loc $111 / $129; branded app $85 / $99"],
+          ["Nexudus", "Per location (capped)", "$239 / $239", "$239/loc/mo up to 75 active users", "Pro starts at $349/loc/mo; multi-site add-on $150/mo for up to 5 locations"],
+          ["Proximity", "Member-band per location", "$209 / $209", "<=40 $209, 41-85 $259, 86-150 $329, 151-250 $449, 251-350 $559, >350 $679+", "Access-only add-on $99/loc/mo; billed USD/loc/mo"],
+          ["Coworks", "Member-band tier", "$149 / $199", "Hybrid up to 150 members; Premium up to 250 ($249 ann / $299 mo)", "Annual billing saves $50/mo on both Hybrid and Premium tiers"],
+          ["Satellite Deskworks", "Location + active member", "$155 / $155", "Starter $125/loc/mo (25 mem); Pro $155/loc/mo (40 mem)", "Pro extra active users $1.60/user/mo"],
+          ["OfficeRnD", "Quote-only", "Custom quote", "No public USD rate table captured", "Verify Flex and Hybrid plans directly via vendor quote"],
+          ["Archie", "Quote-only", "Custom quote", "No public USD rate table captured", "Verify workspace management scope directly via vendor quote"]
+        ]
+      }
+    },
+    {
+      "heading": "Single-Location Cost Scenarios: 40, 50, 100, 150, 200, and 300 Members",
+      "paragraphs": [
+        "Most independent coworking spaces start in one building and grow from 40 to 300 active members over several years. Running exact math across six headcount checkpoints exposes how each fee formula behaves across the full small-to-midsize lifecycle. All figures below apply verbatim published rate cards without assuming unverified discounts, enterprise rebates, or promotional coupons.",
+        "On Optix, a single location pays $197/month annual ($229/month monthly) for up to 50 active users. Each additional active user adds $1.72/month on annual billing or $2/month on monthly billing. At 100 active users, 50 overage users add $86.00 annual ($100.00 monthly) for a total of $283.00/month annual ($329.00/month monthly). At 300 active users, 250 overage users push the core subscription to $627.00/month annual or $729.00/month monthly before any branded mobile app fee.",
+        "Satellite Deskworks Pro applies a slightly lower base ($155/loc/mo) with 40 active members included and $1.60 per extra active user. Because its per-user overage rate is $0.12 below Optix annual ($0.40 below Optix monthly) and its base is $42 below Optix annual ($74 below Optix monthly), Satellite Deskworks Pro beats Optix at every checkpoint from 40 through 300 members in a single site. For smaller hubs under 25 active members, Satellite Deskworks Starter ($125/loc/mo) lowers the floor further.",
+        "Member-band plans create completely different dynamics. Proximity jumps $50/month when member count moves from 40 ($209) to 41 ($259), $70/month from 85 to 86 ($329), $120/month from 150 to 151 ($449), $110/month from 250 to 251 ($559), and at least $120/month beyond 350 ($679+). At exactly 150 or 300 members, Proximity sits near the top of its bracket, yielding low effective per-member cost ($2.19/member at 150, $1.86/member at 300). At 151 members, however, that single extra sign-up triggers a $120/month jump ($449 total). Coworks compresses its published schedule into two wider bands: Hybrid covers up to 150 members for $149/month annual ($199 monthly), and Premium covers up to 250 members for $249/month annual ($299 monthly). Above 250 members, operators must request a custom quote.",
+        "For Nexudus, the verified $239/loc/mo plan covers up to 75 active users, so 40 and 50 members fit cleanly at $239/month. At 100, 150, 200, or 300 active users in one building, operators outgrow that 75-user cap; published Pro pricing starts at $349/loc/mo, and exact user limits above 75 should be confirmed during sales review. Likewise, Cobot lists $81/month as the starting step for 10 paying members on its slider without publishing intermediate dollar checkpoints in our verified sheet, and Spacebring lists Business at $169/month (6-month minimum) plus $81/month per +50 active users block without specifying the included base active-user allowance in our rate-card summary. Both are flagged explicitly in the table below rather than guessed."
+      ],
+      "table": {
+        "headers": ["Platform & Billing Basis", "40 Members", "50 Members", "100 Members", "150 Members", "200 Members", "300 Members"],
+        "rows": [
+          ["Optix Core (Annual)", "$197.00", "$197.00", "$283.00", "$369.00", "$455.00", "$627.00"],
+          ["Optix Core (Monthly)", "$229.00", "$229.00", "$329.00", "$429.00", "$529.00", "$729.00"],
+          ["Optix + Branded App (Annual)", "$282.00", "$282.00", "$368.00", "$454.00", "$540.00", "$712.00"],
+          ["Satellite Deskworks Pro", "$155.00", "$171.00", "$251.00", "$331.00", "$411.00", "$571.00"],
+          ["Proximity Base (1 Loc)", "$209.00", "$259.00", "$329.00", "$329.00", "$449.00", "$559.00"],
+          ["Proximity + Access-Only", "$308.00", "$358.00", "$428.00", "$428.00", "$548.00", "$658.00"],
+          ["Coworks (Annual)", "$149.00 (Hybrid)", "$149.00 (Hybrid)", "$149.00 (Hybrid)", "$149.00 (Hybrid)", "$249.00 (Premium)", "Quote (>250 mem)"],
+          ["Coworks (Monthly)", "$199.00 (Hybrid)", "$199.00 (Hybrid)", "$199.00 (Hybrid)", "$199.00 (Hybrid)", "$299.00 (Premium)", "Quote (>250 mem)"],
+          ["Nexudus (1 Loc)", "$239.00", "$239.00", "Pro from $349 [1]", "Pro from $349 [1]", "Pro from $349 [1]", "Pro from $349 [1]"],
+          ["Spacebring Base (no app) [2]", "$169 + packs", "$169 + packs", "$169 + packs", "$169 + packs", "$169 + packs", "$169 + packs"],
+          ["Cobot (slider) [3]", "Check slider", "Check slider", "Check slider", "Check slider", "Check slider", "Check slider"]
+        ]
+      },
+      "bullets": [
+        "[1] Nexudus: $239/loc/mo caps at 75 active users; Pro starts at $349/loc/mo, and exact user caps above 75 require live confirmation on Nexudus's pricing page.",
+        "[2] Spacebring: Business is $169/mo (6-mo min) with extra +50 active user blocks billed at $81/mo each; confirm base active-user count before assigning 0, 1, 2, or 3 expansion blocks.",
+        "[3] Cobot: Verified rate card confirms $81/mo starting at 10 paying members with white-label member app included; request exact slider steps for 40 to 300 paying members before budgeting.",
+        "Crossover insight: Between 50 and 150 members, Coworks Hybrid ($149/mo annual) posts the lowest published fixed band, while at 300 members Satellite Deskworks Pro ($571) and Proximity base ($559) undercut Optix Core annual ($627) by $56 to $68/month."
+      ]
+    },
+    {
+      "heading": "Multi-Location Expansion: Modeling 1, 2, and 3 Sites",
+      "paragraphs": [
+        "Adding a second or third building fundamentally changes vendor rankings. A single-location comparison can flip completely once location multipliers take effect, because some platforms charge a reduced incremental fee for extra sites while others repeat the full location base fee or member-band tier for every address.",
+        "Consider an operator growing from 100 total members in 1 site to 150 total members split evenly across 2 sites (75 each), and then 300 total members split evenly across 3 sites (100 each). On Optix, our verbatim rate card lists extra locations at $111/month annual ($129/month monthly) on top of the base plan ($197 annual / $229 monthly including 50 active users), plus $1.72 ($2 monthly) per extra active user beyond 50. Under that published account-pool formula, 2 locations with 150 total users cost $480.00/month annual ($558.00 monthly), and 3 locations with 300 total users cost $849.00/month annual ($987.00 monthly). Operators should verify with Optix whether each additional location requires its own branded app fee or shares the single $85/$99/month branded app subscription.",
+        "Satellite Deskworks Pro charges $155/loc/mo with 40 active members included at each site, plus $1.60 per extra active user at that site. When a site holds at least 40 members, splitting 300 total members evenly across 3 locations (100 per site) yields $251.00 per site, or $753.00/month total — $96/month lower than Optix annual ($849.00) because Satellite Deskworks includes 120 cumulative active members across 3 sites (3 x 40) rather than 50.",
+        "Proximity charges its member-band tiers per location (USD/loc/mo). Splitting 150 total members across 2 sites of 75 members puts each site into the 41-85 bracket ($259 each, or $518/month base — $189/month more than keeping all 150 members under one roof at $329!). Splitting 300 total members across 3 sites of 100 members places every site in the 86-150 tier ($329 each, or $987/month base — $428/month more than one 300-member building at $559!). Adding the optional $99/loc/mo access-only add-on lifts 3 locations to $1,284/month.",
+        "On Nexudus, keeping each building at or under 75 active users qualifies each site for the $239/loc/mo base rate ($478/month for 2 sites, $717/month for 3 sites), with the optional multi-site add-on priced at $150/month for up to 5 locations ($628/month for 2 sites, $867/month for 3 sites). Once any single location crosses 75 active users (such as 100 members per site in a 300-member, 3-site portfolio), Nexudus moves above its $239 entry tier toward Pro starting at $349/loc/mo. Spacebring keeps expansion location fees comparatively low at $96/month per additional location ($169 for 1 site, $265 for 2 sites, $361 for 3 sites before extra +50 active-user packs at $81/month each and white-label app fees of $107 first location + $81 per additional location)."
+      ],
+      "table": {
+        "headers": ["Scenario (Sites / Member Split)", "Optix (Ann / Mo) [1]", "Satellite Deskworks Pro", "Proximity (Base / +Access)", "Nexudus (Base / +Multi-Site) [2]", "Spacebring Base (Excl. Packs) [3]"],
+        "rows": [
+          ["1 site: 100 members", "$283.00 / $329.00", "$251.00", "$329 / $428", "Pro from $349 / quote", "$169 base"],
+          ["2 sites: 100 total (50 / 50)", "$394.00 / $458.00", "$342.00", "$518 / $716", "$478 / $628", "$265 base"],
+          ["2 sites: 150 total (75 / 75)", "$480.00 / $558.00", "$422.00", "$518 / $716", "$478 / $628", "$265 base"],
+          ["3 sites: 150 total (50 / 50 / 50)", "$505.00 / $587.00", "$513.00", "$777 / $1,074", "$717 / $867", "$361 base"],
+          ["2 sites: 200 total (100 / 100)", "$566.00 / $658.00", "$502.00", "$658 / $856", "Pro from $698 / quote", "$265 base"],
+          ["3 sites: 200 total (67 / 67 / 66)", "$677.00 / $787.00", "$593.00", "$777 / $1,074", "$717 / $867", "$361 base"],
+          ["2 sites: 300 total (150 / 150)", "$738.00 / $858.00", "$662.00", "$658 / $856", "Pro from $698 / quote", "$265 base"],
+          ["3 sites: 300 total (100 / 100 / 100)", "$849.00 / $987.00", "$753.00", "$987 / $1,284", "Pro from $1,047 / quote", "$361 base"]
+        ]
+      },
+      "bullets": [
+        "[1] Optix multi-site calculation applies the verbatim base rate ($197 ann / $229 mo including 50 active users), extra location fee ($111 ann / $129 mo per additional site), and extra active users beyond 50 ($1.72 ann / $2 mo). Note that DeskWaxbill's simplified interactive estimator multiplies the base rate by location count, which produces a more conservative upper figure; always confirm pool treatment in writing.",
+        "[2] Nexudus $239/loc/mo applies only when each site has <=75 active users. Adding the $150/mo multi-site add-on covers up to 5 locations. Rows with 100 or 150 users per site illustrate Pro entry floors ($349/loc/mo).",
+        "[3] Spacebring totals show location base fees only ($169 + $96 per extra site). Each +50 active users block adds $81/mo, so adding 1, 2, or 3 blocks lifts 1-site totals to $250, $331, or $412/mo, 2-site totals to $346, $427, or $508/mo, and 3-site totals to $442, $523, or $604/mo.",
+        "Note on Coworks: Verified rate cards publish $149/$199 Hybrid (up to 150 members) and $249/$299 Premium (up to 250 members) without detailing separate extra-location multipliers, so confirm multi-building billing directly with Coworks before committing."
+      ]
+    },
+    {
+      "heading": "White-Label Mobile Apps, Building-Access Add-Ons, and Annual Discounts",
+      "paragraphs": [
+        "Many coworking spaces underestimate recurring add-ons that sit outside the headline subscription. Branded mobile apps, dedicated building-entry integrations, multi-site dashboards, and minimum contract lengths regularly add $85 to $300+ per month to an operator's effective invoice.",
+        "White-label app policies split sharply across the seven modeled vendors. Cobot includes its white-label member app inside its paying-member slider starting at $81/month for 10 members. Spacebring charges $107/month for the first location plus $81/month for each additional location — meaning 1 location with white-label app starts at $276/month before user blocks, 2 locations hit $453/month, and 3 locations hit $630/month. Optix lists its branded app separately at $85/month annual or $99/month monthly.",
+        "Commitment terms also diverge. Spacebring specifies a 6-month minimum on its Business $169/month plan, whereas Optix and Coworks publish explicit month-to-month versus annual discounts. Locking into annual billing saves substantial cash flow on Optix (14.0% on base, extra users, and extra locations; 14.1% on the branded app) and even more on Coworks Hybrid (25.1%, saving $600/year). For a brand-new coworking launch that has not yet verified member retention, paying an extra $32 to $50/month for monthly flexibility during the first two quarters can protect working capital until occupancy stabilizes."
+      ],
+      "table": {
+        "headers": ["Vendor", "Add-On / Expansion Item", "First Site or Base Rate", "Additional Site / Unit Rate", "Notes & Contract Condition"],
+        "rows": [
+          ["Cobot", "White-label member app", "Included", "Included", "Bundled inside slider starting at $81/mo (10 paying members)"],
+          ["Spacebring", "White-label mobile app", "$107.00 / mo", "+$81.00 / extra loc / mo", "1 loc $107, 2 locs $188, 3 locs $269/mo on top of Business"],
+          ["Spacebring", "+50 active users pack", "$81.00 / mo per block", "+$81.00 / mo per block", "1 block +$81, 2 blocks +$162, 3 blocks +$243; Business has 6-mo min"],
+          ["Optix", "Branded mobile app", "$85.00 ann / $99.00 mo", "Confirm per-site rule", "Saves $14/mo ($168/yr) on annual billing"],
+          ["Optix", "Extra location", "$111.00 ann / $129.00 mo", "Per extra site", "Saves $18/mo ($216/yr) per extra site on annual billing"],
+          ["Proximity", "Access-only add-on", "$99.00 / loc / mo", "$99.00 / loc / mo", "Adds $198/mo for 2 sites, $297/mo for 3 sites"],
+          ["Nexudus", "Multi-site add-on", "$150.00 / mo flat", "Covers up to 5 locations", "Separate from $239/loc/mo base (<=75 users) or Pro from $349/loc/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Annual vs Monthly Billing Savings: Optix and Coworks Compared",
+      "paragraphs": [
+        "Only two of the seven modeled coworking operations platforms publish distinct annual and monthly unit rates in our verified 2026 rate-card sheet: Optix and Coworks. Checking the exact monthly and 12-month savings helps operators decide whether upfront annual prepayments justify the reduced flexibility.",
+        "On Coworks Hybrid (up to 150 members), annual billing lowers the rate from $199/month to $149/month — a $50/month reduction totaling $600/year (25.1%). Coworks Premium (up to 250 members) saves the same $50/month ($600/year), or 16.7% off the $299/month monthly price. On Optix, every published line item offers approximately a 14% annual discount: $384/year saved on the base plan, $3.36/year per extra active user (meaning 100 extra users at 150 total save $336/year on overages alone), $216/year per extra location, and $168/year on the branded app. For a 2-location, 150-user Optix operator with a branded app, annual billing saves $384 + $336 + $216 + $168 = $1,104/year."
+      ],
+      "table": {
+        "headers": ["Vendor Line Item", "Annual Rate (/mo)", "Monthly Rate (/mo)", "Monthly Savings", "12-Month Savings (% Off Monthly)"],
+        "rows": [
+          ["Optix Base (incl. 50 active users)", "$197.00", "$229.00", "$32.00", "$384.00 (14.0%)"],
+          ["Optix Extra Active User", "$1.72", "$2.00", "$0.28", "$3.36 (14.0%)"],
+          ["Optix Extra Location", "$111.00", "$129.00", "$18.00", "$216.00 (14.0%)"],
+          ["Optix Branded App", "$85.00", "$99.00", "$14.00", "$168.00 (14.1%)"],
+          ["Coworks Hybrid (<=150 members)", "$149.00", "$199.00", "$50.00", "$600.00 (25.1%)"],
+          ["Coworks Premium (<=250 members)", "$249.00", "$299.00", "$50.00", "$600.00 (16.7%)"]
+        ]
+      }
+    },
+    {
+      "heading": "Quote-Only Benchmarks and Adjacent Software Costs in a Real Budget",
+      "paragraphs": [
+        "Nearly two-thirds of DeskWaxbill's 153 audited entries (100 tools) are quote-only, including widely recognized coworking platforms OfficeRnD (both OfficeRnD Flex and OfficeRnD Hybrid) and Archie. Custom quotes do not automatically mean higher prices than published rate cards, especially for multi-site portfolios negotiating annual multi-year terms. However, starting vendor calls without a modeled baseline weakens negotiation leverage. Using the seven published rate cards above gives operators clear per-site and per-member cost ceilings before requesting quotes from OfficeRnD or Archie.",
+        "Equally important, core coworking management software almost never covers the entire monthly software bill. Guest Wi-Fi management, accounting, e-signature lease drafts, front-desk support chat, workflow automation, and member communities frequently live in standalone subscriptions. Based on verified 2026 USD rate cards in DeskWaxbill, operators regularly budget for guest Wi-Fi (Spotipo or IronWifi), accounting (Xero), digital contracts (Docusign or PandaDoc), support messaging (Crisp, Help Scout, or Zendesk), automation (Zapier), and optional self-hosted open-source tools bearing clean SPDX licenses."
+      ],
+      "table": {
+        "headers": ["Tool / Open-Source Repo", "Category / License", "2026 Verified USD Rate or Stars", "Typical Operator Role", "Notes / Last Push Date"],
+        "rows": [
+          ["IronWifi", "Access & Wi-Fi (Commercial)", "$13/AP/mo ($65/mo min); RADIUS $6.50/user/mo", "Managed guest & staff Wi-Fi", "5 APs meet the $65/mo minimum"],
+          ["Spotipo", "Access & Wi-Fi (Commercial)", "Starter $59/loc/mo; Pro $79/loc/mo", "Guest Wi-Fi capture & vouchers", "Pro adds paid vouchers & capacity"],
+          ["Xero", "Billing & CRM (Commercial)", "Early $27, Growing $59, Established $97/mo", "Space bookkeeping & invoicing", "Standard US list after intro promo"],
+          ["Docusign", "Contracts (Commercial)", "Personal $11; Standard $30/user; Bus Pro $45/user", "Membership agreement signatures", "Annualized billing rates"],
+          ["PandaDoc", "Contracts (Freemium)", "Free 5 docs/mo; Starter $19 ann ($35 mo); Bus $49 ($65)", "Proposal & office agreement sending", "Billed per seat/month"],
+          ["Crisp", "Support Chat (Freemium)", "Mini $45/mo; Essentials $95/mo flat", "Front-desk member chat widget", "Workspace flat pricing"],
+          ["Help Scout", "Support Inbox (Commercial)", "Standard $25 ann ($30 mo); Plus $45 ($54)", "Shared member helpdesk inbox", "Per user/month"],
+          ["Zapier", "Automation (Freemium)", "Free 100 tasks; Pro from $19.99/mo; Team from $69/mo", "Billing & CRM glue workflows", "Annualized Pro & Team entry rates"],
+          ["krayin/laravel-crm", "OSS CRM (MIT)", "24,424 GitHub stars ($0 license)", "Self-hosted lead & sales CRM", "Last push 2026-12-21; host/ops extra"],
+          ["knadh/listmonk", "OSS Email (AGPL-3.0)", "24,844 GitHub stars ($0 license)", "Member newsletter & broadcasts", "Last push 2026-12-25; host/ops extra"],
+          ["docmost/docmost", "OSS Docs (AGPL-3.0)", "22,740 GitHub stars ($0 license)", "Member handbook & wiki", "Last push 2026-12-24; host/ops extra"],
+          ["FreeRADIUS/freeradius-server", "OSS Wi-Fi Auth (GPL-2.0)", "2,715 GitHub stars ($0 license)", "Self-hosted RADIUS authentication", "Last push 2026-12-24; requires IT ops"]
+        ]
+      }
+    },
+    {
+      "heading": "Procurement Checklist and Methodology",
+      "paragraphs": [
+        "Before choosing between a member-band plan, a location-plus-member plan, or a flat-site plan, standardize your comparison around four operational realities. First, ask every vendor how it defines an active user: do occasional day-pass buyers, archived members, virtual-mail customers, or free community guests count toward paid tiers? On Optix ($1.72/$2.00 per extra user), Satellite Deskworks ($1.60 per extra user), and Nexudus (75-user cap on the $239 plan), counting inactive accounts can inflate monthly spend sharply.",
+        "Second, evaluate physical expansion 18 to 24 months ahead. Opening a second site with 45 members in Proximity ($259/site = $518/mo) behaves very differently from Optix ($197 + $111 extra loc + 40 extra users x $1.72 = $376.80/mo annual). Third, confirm whether white-label mobile apps, payment-processor surcharges, hardware readers, and onboarding migration carry separate one-time or recurring fees. Fourth, never confuse software pricing with regulatory compliance: commercial lease drafting, fire-code occupancy caps, Wi-Fi network security reviews, and PCI-DSS obligations remain the operator's own responsibility with qualified professionals.",
+        "Methodology and data hygiene: Every price, unit definition, star count, push date, and URL in this guide derives verbatim from DeskWaxbill's 2026-12-25 audit of 153 verified items (33 space-ops, 33 desk-rooms, 33 access-wifi, 43 billing-crm, and 11 clean-SPDX open-source repositories). Seven open-source repositories were excluded from the catalog for missing standard SPDX licenses (NOASSERTION or NONE) or staleness, and LibreBooking/librebooking (873 stars, GPL-3.0, last push 2026-12-25) was omitted from the directory solely because automated media capture did not produce both local logo and preview assets. No unverified vendor estimates, hidden discounts, or unofficial reseller quotes are included."
+      ],
+      "bullets": [
+        "Confirm active-user billing rules in writing: day-pass buyers, virtual-office clients, staff accounts, and alumni records.",
+        "Verify whether multi-location discounts share one member pool (account-wide) or reset per address.",
+        "Check white-label app fees separately: Cobot includes it; Spacebring charges $107 + $81/extra loc; Optix charges $85 ann / $99 mo.",
+        "Ask about payment gateway compatibility, merchant account fees, and PCI-DSS responsibilities — software subscriptions are not compliance sign-offs.",
+        "Test migration off-ramps: Spacebring carries a 6-month minimum on Business; annual Optix and Coworks plans trade commitment for 14.0% to 25.1% savings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which coworking management platform is cheapest for 100 to 150 active members in one location?",
+      "a": "Among published 2026 USD rate cards, Coworks Hybrid offers the lowest fixed fee for 100 to 150 members at $149/month billed annually ($199/month billed monthly). Next is Satellite Deskworks Pro at $251/month for 100 members and $331/month for 150 members, followed by Optix annual at $283/month (100 members) and $369/month (150 members) without the branded app, and Proximity at $329/month (86-150 member band, excluding its $99 access-only add-on). Confirm Cobot slider tiers and Spacebring's active-user base allowance directly before finalizing."
+    },
+    {
+      "q": "How do member-band plans like Proximity compare with per-member overages like Optix and Satellite Deskworks?",
+      "a": "Member-band plans stay flat inside wide brackets, which rewards spaces operating near the top of a bracket (for instance, 150 members on Proximity costs $329/month, or $2.19/member). However, crossing a bracket threshold causes a sudden step jump — moving from 150 to 151 members on Proximity adds $120/month immediately ($449 total). Location-plus-member tools (Optix at $1.72 ann / $2.00 mo above 50 users; Satellite Deskworks Pro at $1.60 above 40 users) adjust smoothly up or down by single members with no step cliffs."
+    },
+    {
+      "q": "What changes when expanding from 1 location to 2 or 3 locations?",
+      "a": "Per-location fee multipliers dominate multi-site budgets. On Proximity, splitting 300 members evenly across 3 sites (100 each) puts all 3 sites into the $329/loc/mo bracket ($987/mo total base), compared with $559/mo for 300 members in 1 building. On Satellite Deskworks Pro, 3 sites of 100 members each cost $753/mo total because every site receives 40 included members. On Spacebring, each extra location adds $96/mo (plus $81/mo if adding white-label app coverage and $81/mo per +50 active users block). On Nexudus, the multi-site add-on costs $150/mo flat for up to 5 locations."
+    },
+    {
+      "q": "Do published coworking prices include a white-label mobile app?",
+      "a": "Not always. Cobot explicitly includes its white-label member app inside its slider starting at $81/month for 10 paying members. Spacebring charges $107/month for the first location plus $81/month for each additional location. Optix charges $85/month billed annually ($99/month billed monthly) for its branded app. Confirm white-label inclusion and app-store maintenance rules with Proximity, Coworks, Nexudus, Satellite Deskworks, OfficeRnD, and Archie during demos."
+    },
+    {
+      "q": "Why do OfficeRnD and Archie not appear in the worked USD cost tables?",
+      "a": "On our 2026-12-25 audit date, OfficeRnD (officernd.com/pricing/) and Archie (archieapp.co/pricing/) maintained live pricing pages without a publicly posted USD rate table. Rather than inventing estimates, DeskWaxbill lists them alongside 98 other quote-only tools so operators can benchmark custom quotes against verified published rates from Optix, Proximity, Coworks, Satellite Deskworks, Spacebring, Nexudus, and Cobot."
+    },
+    {
+      "q": "How much can operators save by choosing annual billing instead of monthly billing?",
+      "a": "Where vendors publish both cycles verbatim, annual billing cuts costs meaningfully. Coworks saves $50/month ($600/year) on both Hybrid ($149 vs $199, 25.1% off) and Premium ($249 vs $299, 16.7% off). Optix saves approximately 14% across every published item: $32/month on the base plan ($384/year), $0.28 per extra active user ($3.36/year each), $18/month per extra location ($216/year), and $14/month on the branded app ($168/year). Spacebring lists a 6-month minimum on its $169/month Business plan."
+    },
+    {
+      "q": "What companion software costs sit outside a coworking management subscription?",
+      "a": "Common separate bills verified in our 2026 sheet include guest Wi-Fi (Spotipo $59/$79/loc/mo or IronWifi $13/AP/mo with $65/mo min), accounting (Xero Early $27, Growing $59, Established $97/mo), contract signatures (Docusign Personal $11 / Standard $30 / Business Pro $45 per user/mo, or PandaDoc Free/Starter $19 ann/Business $49 ann), support chat or helpdesk (Crisp Mini $45 / Essentials $95 flat, Help Scout $25/$45 per user), and Zapier automation (Free 100 tasks or Pro from $19.99/mo)."
+    },
+    {
+      "q": "Can free open-source repositories replace commercial coworking software?",
+      "a": "Clean-SPDX open-source tools carry $0 license fees and cover important supporting jobs — such as krayin/laravel-crm (24,424 stars, MIT) for CRM, knadh/listmonk (24,844 stars, AGPL-3.0) for member newsletters, docmost/docmost (22,740 stars, AGPL-3.0) for manuals, and FreeRADIUS/freeradius-server (2,715 stars, GPL-2.0) for RADIUS authentication. However, they do not replace an integrated commercial billing, booking, and member-app suite without substantial internal engineering, hosting, security maintenance, and PCI-DSS compliance effort."
+    }
+  ],
+  "sources": [
+    { "label": "Cobot Official Pricing", "url": "https://www.cobot.me/en/pricing" },
+    { "label": "Spacebring Official Pricing", "url": "https://www.spacebring.com/pricing" },
+    { "label": "Optix Official Pricing", "url": "https://www.optixapp.com/pricing/" },
+    { "label": "Nexudus Official Pricing", "url": "https://www.nexudus.com/pricing" },
+    { "label": "Proximity Official Pricing", "url": "https://www.proximity.space/pricing/" },
+    { "label": "Coworks Official Pricing", "url": "https://www.coworks.com/pricing" },
+    { "label": "Satellite Deskworks Official Pricing", "url": "https://www.mydeskworks.com/pricing" },
+    { "label": "OfficeRnD Official Pricing (Quote-Only)", "url": "https://www.officernd.com/pricing/" },
+    { "label": "Archie Official Pricing (Quote-Only)", "url": "https://archieapp.co/pricing/" },
+    { "label": "IronWifi Official Pricing", "url": "https://www.ironwifi.com/pricing/" },
+    { "label": "Spotipo Official Pricing", "url": "https://www.spotipo.com/pricing-latest" },
+    { "label": "Xero US Official Pricing", "url": "https://www.xero.com/us/pricing-plans/" }
+  ]
+}

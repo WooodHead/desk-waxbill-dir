@@ -1,0 +1,432 @@
+{
+  "slug": "coworking-billing-contracts-and-ops-stack-2026",
+  "title": "Coworking Billing, Contracts & Operations Software Stack Pricing (2026)",
+  "subtitle": "Published 2026 USD rates for companion tools outside core coworking software—guest Wi-Fi portals, e-signatures, accounting, front-desk support, email, internal ops, and member communities—plus modeled budgets for 50-member, 150-member, and 3-site teams.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. This guide is NOT commercial lease or real-estate legal advice, fire or occupancy building-code certification, network-security compliance certification, or PCI-DSS sign-off. Rates reflect publicly posted USD vendor rate cards verified on 2026-12-25 and may change without notice.",
+  "sections": [
+    {
+      "heading": "Why Companion Software Often Rivals Your Core Platform Bill",
+      "paragraphs": [
+        "Most coworking operators anchor software budgets around a single line item: the core space-management platform. Across the 153 verified 1:1 entries tracked in the DeskWaxbill directory (42 modeled commercial and freemium USD vendors, 11 clean-SPDX open-source projects modeled at $0 license, and 100 quote-only products), core space operations account for 33 listings and desk or meeting room tools account for another 33. The largest single category, however, is billing, contracts, CRM, and operator utilities with 43 listings, alongside 33 access and guest Wi-Fi entries.",
+        "That distribution reflects how flex-office spaces actually run. Quote-only enterprise suites such as OfficeRnD, Archie, Robin, and Kadence—and published core platforms such as Cobot ($81/mo starting for 10 members), Satellite Deskworks ($125/loc/mo Starter or $155/loc/mo Pro), Coworks ($149/mo annual or $199 monthly up to 150 members), Spacebring ($169/mo Business, 6-mo min), Optix ($197/mo annual or $229 monthly including 50 active users), Proximity ($209 to $679+/loc/mo), and Nexudus ($239/loc/mo up to 75 users)—focus on memberships, room bookings, and recurring invoicing. Outside those boundaries, operators routinely pay separate monthly invoices for guest Wi-Fi captive portals, membership e-signatures, double-entry accounting, front-desk chat and ticketing, newsletters, internal team chat, phone numbers, automation, and public websites.",
+        "When those companion bills stay scattered across corporate credit cards, finance teams underestimate true software spend. In the three modeled annual-billing scenarios later in this guide, companion tools represent $195.08/mo (49.8% of combined spend) for a lean 50-member site, $559.74/mo (79.0% of combined spend) for a 150-member growth site using Coworks Hybrid, and $1,617.00/mo (65.1% of combined spend) for a 3-site operator running Nexudus base plans."
+      ],
+      "bullets": [
+        "Catalog snapshot (2026-12-25): 153 total items across space-ops (33), desk-rooms (33), access-wifi (33), billing-crm (43), and oss-workspace (11).",
+        "Pricing transparency gap: 100 of 153 cataloged products remain quote-only, making published USD rate cards across the 42 modeled commercial and freemium vendors the safest baseline for early budgeting.",
+        "Billing trap to watch: several companion tools double effective monthly cost when operators stay on month-to-month billing, cross an access-point minimum, or exceed a free document or contact cap."
+      ]
+    },
+    {
+      "heading": "Guest Wi-Fi Captive Portals & RADIUS Authentication Costs",
+      "paragraphs": [
+        "Reliable connectivity drives member renewals, yet basic router guest passwords create onboarding friction and weak audit trails when day-pass buyers arrive or former members keep connecting. Managed captive portal and cloud RADIUS providers bridge that gap without hiring a full-time network engineer.",
+        "Two access-wifi vendors in our verified 2026 USD rate-card dataset publish clear pricing without a sales call: IronWifi and Spotipo. Their billing units differ in a way that flips the winner depending on site density. IronWifi prices Guest WiFi per access point ($13/AP/mo) with a $65/mo minimum floor, and prices employee RADIUS WiFi separately starting from $6.50/user/mo. Spotipo prices per location instead—$59/loc/mo on Starter for guest WiFi capture and $79/loc/mo on Pro for paid vouchers and higher capacity.",
+        "Do the access-point arithmetic before signing an annual term. Any deployment with 1 to 5 APs pays IronWifi's $65/mo minimum, which equals $6/mo more than Spotipo Starter ($59/loc/mo) at a single small site. At 6 APs, IronWifi rises to $78/mo—virtually tied with Spotipo Pro ($79/loc/mo). By 10 APs in one large floorplan, IronWifi reaches $130/mo while Spotipo Pro stays at $79/loc/mo. Conversely, a 3-site operator running 5 APs per site (15 APs total) pays $195/mo on IronWifi Guest WiFi versus $237/mo on Spotipo Pro across 3 locations—a $42/mo ($504/yr) savings for IronWifi if vouchers are not required."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Pricing Model",
+          "Published 2026 USD Tiers",
+          "Operational Note & Unit Math"
+        ],
+        "rows": [
+          [
+            "IronWifi",
+            "Per AP / per user (flat min)",
+            "Guest WiFi $13/AP/mo ($65/mo min); employee RADIUS from $6.50/user/mo",
+            "1–5 APs hit $65/mo floor; 6 APs = $78/mo; 10 APs = $130/mo; 15 APs = $195/mo"
+          ],
+          [
+            "Spotipo",
+            "Per location",
+            "Starter $59/loc/mo; Pro $79/loc/mo",
+            "Starter covers guest capture; Pro adds paid vouchers and higher capacity; 3 locations = $177/$237/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Membership Agreements, E-Signatures & Accounting Systems",
+      "paragraphs": [
+        "Every private office, dedicated desk, and virtual-office buyer signs a membership or license agreement before receiving keys or invoice terms. Software-based e-signature tools speed turnaround and store signed PDFs, but operators should remember that software templates and envelope routing are strictly workflow tools—never commercial lease or real-estate legal advice. Have qualified local counsel draft or review underlying office agreements before loading them into Docusign or PandaDoc.",
+        "Comparing Docusign and PandaDoc reveals an important choice between fixed envelope platforms and proposal-style sales documents. Docusign lists Personal at $11/mo ($132/yr), Standard at $30/user/mo billed annually, and Business Pro at $45/user/mo billed annually. PandaDoc offers a free tier capped at 5 docs/mo, then charges $19/seat/mo annual ($35 monthly) on Starter and $49/seat/mo annual ($65 monthly) on Business. Notice the annual-versus-monthly spread on PandaDoc Starter: staying monthly costs $16 more per seat every month, an 84.2% markup compared with annual billing. For 2 sales or community managers on Starter, annual billing costs $38/mo versus $70/mo month-to-month.",
+        "On the accounting side, Xero publishes three standard US list plans after introductory promotions expire: Early at $27/mo, Growing at $59/mo, and Established at $97/mo. Budgeting off post-promo list rates prevents renewal shock in month four or seven. Single-site operators with modest invoice volume often start on Early or Growing, while multi-site operators reconciling entity-level books, multi-currency payouts, or richer reporting typically budget Established ($97/mo) as a baseline—independent of CPA advisory fees or external tax filings."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Category",
+          "Annual / Base List (USD)",
+          "Monthly / Spread / Cap Details"
+        ],
+        "rows": [
+          [
+            "Docusign",
+            "E-signatures",
+            "Personal $11/mo ($132/yr); Standard $30/user/mo; Business Pro $45/user/mo",
+            "Single-sender Personal suits low volume; multi-user sales teams step up to Standard or Business Pro"
+          ],
+          [
+            "PandaDoc",
+            "Agreements & e-sign",
+            "Free $0; Starter $19/seat/mo; Business $49/seat/mo",
+            "Free capped at 5 docs/mo; monthly billing jumps to $35 (Starter) and $65 (Business)"
+          ],
+          [
+            "Xero",
+            "Accounting",
+            "Early $27/mo; Growing $59/mo; Established $97/mo",
+            "Standard US list rates after introductory promotion; separate from accountant or tax-prep fees"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Front-Desk Support, Member Chat & Email Automation",
+      "paragraphs": [
+        "Once a space passes 50 members, front-desk questions multiply: conference-room AV resets, parcel arrivals, Wi-Fi login issues, invoice clarifications, and day-pass refunds arrive across email, web chat, and phone. Operators pick between workspace-flat chat suites and per-agent helpdesks. That choice creates one of the biggest cost levers in a multi-site budget.",
+        "Crisp stands out for flat workspace pricing: Mini runs $45/mo and Essentials runs $95/mo for front-desk member chat, avoiding per-seat escalation as part-time receptionists rotate through shifts. Help Scout charges per user: Standard is $25/user/mo annual ($30 monthly) and Plus is $45/user/mo annual ($54 monthly). Zendesk scales fastest across agent tiers: Support Team starts at $19/agent/mo annual, Suite Team jumps to $55/agent/mo annual, and Suite Pro hits $115/agent/mo annual. For a 4-agent multi-site support desk, Zendesk Suite Team costs $220/mo—meaning switching to Crisp Essentials ($95/mo flat) saves $125/mo, or $1,500/yr, when advanced ticketing features are unnecessary.",
+        "For newsletters, event invitations, and trial-tour follow-ups, Brevo and Mailchimp represent two distinct price curves. Brevo offers a free tier, Starter at $9/mo or $97/yr ($8.08/mo effective), and Standard at $18/mo or $194/yr ($16.17/mo effective calculated over 12 months) for member email automation. Mailchimp offers Free up to 250 contacts, Essentials from $13/mo, Standard from $20/mo, and Premium from $350/mo. Watch the contact-list cliff: a space that imports years of event attendees and tour leads can silently cross free limits or push toward higher bands, where a jump from Standard ($20/mo) to Premium ($350/mo) adds $330/mo to the marketing bill."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Primary Use",
+          "Pricing Basis",
+          "Published 2026 USD Tiers"
+        ],
+        "rows": [
+          [
+            "Crisp",
+            "Front-desk member chat",
+            "Flat workspace",
+            "Mini $45/mo; Essentials $95/mo"
+          ],
+          [
+            "Help Scout",
+            "Shared inbox & helpdesk",
+            "Per user",
+            "Standard $25/user/mo annual ($30 mo); Plus $45/user/mo annual ($54 mo)"
+          ],
+          [
+            "Zendesk",
+            "Multi-channel support",
+            "Per agent",
+            "Support Team $19/agent/mo; Suite Team $55/agent/mo; Suite Pro $115/agent/mo (annual)"
+          ],
+          [
+            "Brevo",
+            "Member email & automation",
+            "Flat plan tiers",
+            "Free $0; Starter $9/mo or $97/yr ($8.08/mo eff.); Standard $18/mo or $194/yr"
+          ],
+          [
+            "Mailchimp",
+            "Newsletters & campaigns",
+            "Flat starting tiers",
+            "Free (up to 250 contacts); Essentials from $13/mo; Standard from $20/mo; Premium from $350/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Internal Team Ops, Automation, Phone Lines & Video Walkthroughs",
+      "paragraphs": [
+        "Behind the reception desk, coworking staff rely on a surprisingly predictable cluster of horizontal SaaS tools to coordinate cleaning schedules, maintenance tickets, SOP manuals, CRM side-tables, incoming tour calls, and asynchronous video tours. Individually, $10 to $23 per seat looks modest; summed across 3 to 6 staff members, internal ops tools easily surpass $400 to $650 per month.",
+        "Three patterns stand out in our verified 2026 rate cards. First, generous free tiers defer spend for small teams: Slack Free retains 90-day message history, Notion provides a free personal tier, Linear Free allows unlimited members across 2 teams and 250 issues, Zapier Free includes 100 tasks/mo, and Loom Starter costs $0 for up to 25 videos. Second, seat expansion triggers step-changes: moving 3 staff members from Slack Free to Pro ($7.25/user/mo annual, $8.75 monthly) adds $21.75/mo annually ($26.25 monthly); adding Airtable Business ($45/user/mo annual) for 3 ops leads costs $135/mo before any automations run. Third, watch product rebrands and add-ons: OpenPhone has rebranded to Quo (Starter $15/user/mo annual or $19 monthly, Business $23/$33, Scale $35/$47), and Notion charges $8/mo annual or $10/mo monthly extra for custom domains on top of Plus ($10/seat/mo) or Business ($20/seat/mo).",
+        "Be deliberate about Zapier before buying an expensive middleware tier. If your core space-management tool connects natively to Xero and Slack, 100 free tasks/mo may suffice during launch. Once you sync leads from Webflow or Framer into PandaDoc, update Airtable occupancy trackers, and trigger Brevo onboarding emails, upgrading to Zapier Professional (from $19.99/mo billed annually) or Team (from $69/mo) becomes cheaper than manual data re-entry at reception."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Operations Role",
+          "Free Tier / Entry Limit",
+          "Paid 2026 USD Tiers"
+        ],
+        "rows": [
+          [
+            "Slack",
+            "Team & member chat",
+            "Free: 90-day history",
+            "Pro $7.25/user/mo annual ($8.75 mo); Business+ $15 annual ($18 mo)"
+          ],
+          [
+            "Notion",
+            "SOPs, wiki & handbooks",
+            "Free personal tier",
+            "Plus $10/seat/mo; Business $20/seat/mo; custom domain $8/$10/mo"
+          ],
+          [
+            "Airtable",
+            "Ops & vendor databases",
+            "Paid tiers for ops bases",
+            "Team $20/user/mo annual; Business $45/user/mo annual"
+          ],
+          [
+            "Linear",
+            "Maintenance & ops issues",
+            "Free: unlimited members (2 teams, 250 issues)",
+            "Basic $10/user/mo billed yearly"
+          ],
+          [
+            "Zapier",
+            "Workflow automation",
+            "Free: 100 tasks/mo",
+            "Professional from $19.99/mo billed annually; Team from $69/mo"
+          ],
+          [
+            "Quo (OpenPhone)",
+            "Shared front-desk phone",
+            "No free tier modeled",
+            "Starter $15/user/mo annual ($19 mo); Business $23 ($33 mo); Scale $35 ($47 mo)"
+          ],
+          [
+            "Loom",
+            "Async space tour videos",
+            "Starter $0 (25 videos)",
+            "Business $18/user/mo; Business+AI $24/user/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hosted Member Communities, Content Hubs & Marketing Sites",
+      "paragraphs": [
+        "Every coworking brand needs a public site for local SEO and tour bookings, and many invest in a hosted member community or gated perk portal. This is also where tool overlap drains budgets fastest: operators frequently pay for a white-label mobile app inside their core platform (for instance, Spacebring charges $107 first location plus $81 each additional location, and Optix charges $85/mo annual or $99/mo monthly for a branded app) while simultaneously subscribing to Circle or Mighty Networks for member discussions.",
+        "For marketing websites, Framer and Webflow keep baseline hosting predictable. Framer offers a free Framer subdomain, Basic at $10/mo billed yearly, and Pro at $30/mo billed yearly, though extra editors cost $20/mo each. Webflow lists Basic at $15/mo billed yearly and CMS at $25/mo billed yearly—the CMS plan usually pays for itself quickly once you maintain separate neighborhood landing pages, meeting-room guides, or event listings. Operators who want gated content or member directories on top of a marketing site sometimes pair Webflow with Memberstack Basic ($25/mo billed yearly plus a 4% fee, or $29/mo monthly)—note that 4% transaction fee before routing high-value private-office retainers through it.",
+        "For content-led brands and community-first operators, Ghost, Circle, and Mighty Networks anchor three distinct positions. Ghost Starter costs $18/mo billed yearly, Publisher costs $29/mo (3 staff), and Business costs $199/mo (15 staff) for editorial member digests and blogs. Mighty Networks lists Starter at $79/mo, Momentum at $209/mo, and Path to Pro at $419/mo billed annually. Circle sits slightly above Mighty Networks at entry: Professional $89/mo, Business $199/mo, and Scale $419/mo. Pick one community home—not both—and check whether a Slack community plus your core platform feed already covers member networking."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Primary Use",
+          "Published 2026 USD Tiers",
+          "Key Fee or Scaling Caveat"
+        ],
+        "rows": [
+          [
+            "Framer",
+            "Marketing & tour site",
+            "Free subdomain; Basic $10/mo; Pro $30/mo (yearly)",
+            "Extra editors billed at $20/mo each"
+          ],
+          [
+            "Webflow",
+            "Marketing & CMS site",
+            "Basic $15/mo; CMS $25/mo (yearly)",
+            "CMS tier needed for dynamic room, blog, or location collections"
+          ],
+          [
+            "Memberstack",
+            "Gated member portal",
+            "Basic $25/mo yearly (+4% fee) or $29/mo monthly",
+            "4% transaction fee makes it unsuitable for large office invoices"
+          ],
+          [
+            "Ghost",
+            "Editorial hub & digest",
+            "Starter $18/mo; Publisher $29/mo (3 staff); Business $199/mo (15 staff)",
+            "Strong for newsletter-led brands; not a room-booking engine"
+          ],
+          [
+            "Mighty Networks",
+            "Hosted community",
+            "Starter $79/mo; Momentum $209/mo; Path to Pro $419/mo (annual)",
+            "Avoid duplicating with core white-label community feeds"
+          ],
+          [
+            "Circle",
+            "Hosted community",
+            "Professional $89/mo; Business $199/mo; Scale $419/mo",
+            "Jumping Professional to Business adds $110/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Realistic Total-Stack Monthly Budgets: 50-Member, 150-Member & 3-Site Teams",
+      "paragraphs": [
+        "To show how companion bills compound alongside core space-management subscriptions, the matrix below models three common operator profiles on annual billing using only published 2026 USD vendor rates. Core platform lines are separated from companion subtotals so operators can swap core vendors (for example, comparing Coworks Hybrid $149/mo against Optix at 150 users—$197 + 100 × $1.72 = $369.00/mo annual, or $229 + 100 × $2 = $429.00/mo monthly—or Satellite Deskworks Pro at $155 + 110 × $1.60 = $331.00/mo) without skewing companion math.",
+        "Three practical takeaways jump off the page. First, a 50-member lean site (2 staff seats) spends $195.08/mo on companion tools ($2,340.96/yr) alongside $197.00/mo for Optix annual, totaling $392.08/mo ($7.84/member/mo, or $4,704.96/yr). Nearly half of total software cost sits outside the core space platform. Swapping Spotipo Starter ($59/mo) for IronWifi Guest WiFi at the $65/mo minimum adds $6/mo ($201.08/mo companion).",
+        "Second, a 150-member growth site (3 staff seats) spends $559.74/mo on companion tools ($6,716.88/yr) alongside $149.00/mo on Coworks Hybrid annual, totaling $708.74/mo ($4.72/member/mo, or $8,504.88/yr). Notice that per-member cost drops sharply from $7.84 to $4.72 even after adding Circle, Airtable, Help Scout, and Loom, because fixed workspace bills spread across triple the membership. Watch monthly-billing drift here: paying monthly instead of annual on just four line items—PandaDoc Starter (2 seats: $70 vs $38), Help Scout Standard (3 seats: $90 vs $75), Slack Pro (3 seats: $26.25 vs $21.75), and Quo Business (2 seats: $66 vs $46)—adds $71.50/mo ($858/yr) with zero extra features.",
+        "Third, a 3-site operator (6 staff seats across 3 locations) spends $1,617.00/mo on companion tools ($19,404/yr) plus $867.00/mo on Nexudus base plans (3 × $239/loc/mo + $150/mo multi-site add-on, covering up to 75 active users per base site), totaling $2,484.00/mo ($828.00/site/mo, or $29,808/yr). Upgrading Nexudus from base to Pro (3 × $349 + $150) moves the core line alone to $1,197.00/mo. On the companion side, three rapid checks materially alter that bill: replacing 4 Zendesk Suite Team seats ($220/mo) with Crisp Essentials ($95/mo flat) saves $125/mo ($1,500/yr); choosing IronWifi for 15 APs ($195/mo) over Spotipo Pro for 3 locations ($237/mo) saves $42/mo ($504/yr); and crossing into Mailchimp Premium (from $350/mo) instead of Standard ($20/mo) adds a $330/mo cliff, lifting companion spend to $1,947.00/mo and combined spend to $2,814.00/mo."
+      ],
+      "table": {
+        "headers": [
+          "Budget Line Item",
+          "50-Member Site (2 Staff)",
+          "150-Member Site (3 Staff)",
+          "3-Site Operator (6 Staff)"
+        ],
+        "rows": [
+          [
+            "Guest Wi-Fi portal",
+            "Spotipo Starter (1 loc): $59.00",
+            "IronWifi (6 APs × $13): $78.00",
+            "Spotipo Pro (3 loc × $79): $237.00"
+          ],
+          [
+            "Membership e-signatures",
+            "Docusign Personal (1 seat): $11.00",
+            "PandaDoc Starter (2 × $19): $38.00",
+            "Docusign Business Pro (3 × $45): $135.00"
+          ],
+          [
+            "Accounting (US list)",
+            "Xero Early: $27.00",
+            "Xero Growing: $59.00",
+            "Xero Established: $97.00"
+          ],
+          [
+            "Front-desk chat / support",
+            "Crisp Mini (flat): $45.00",
+            "Help Scout Std (3 × $25): $75.00",
+            "Zendesk Suite Team (4 × $55): $220.00"
+          ],
+          [
+            "Email & newsletters",
+            "Brevo Starter ($97/yr eff.): $8.08",
+            "Mailchimp Standard (from): $20.00",
+            "Mailchimp Standard (from): $20.00"
+          ],
+          [
+            "Internal team chat",
+            "Slack Free (90-day): $0.00",
+            "Slack Pro (3 × $7.25): $21.75",
+            "Slack Business+ (6 × $15): $90.00"
+          ],
+          [
+            "SOP wiki & handbooks",
+            "Notion Plus (2 × $10): $20.00",
+            "Notion Plus (3 × $10): $30.00",
+            "Notion Business (6 × $20): $120.00"
+          ],
+          [
+            "Ops database & tracking",
+            "Not used: $0.00",
+            "Airtable Team (2 × $20): $40.00; Linear Free: $0.00",
+            "Airtable Bus. (3 × $45): $135.00; Linear Basic (6 × $10): $60.00"
+          ],
+          [
+            "Workflow automation",
+            "Zapier Free (100 tasks): $0.00",
+            "Zapier Pro (from): $19.99",
+            "Zapier Team (from): $69.00"
+          ],
+          [
+            "Shared phone line",
+            "Quo Starter (1 × $15): $15.00",
+            "Quo Business (2 × $23): $46.00",
+            "Quo Business (6 × $23): $138.00"
+          ],
+          [
+            "Tour videos",
+            "Loom Starter (25 vids): $0.00",
+            "Loom Business (1 × $18): $18.00",
+            "Loom Business+AI (3 × $24): $72.00"
+          ],
+          [
+            "Website & community",
+            "Framer Basic: $10.00",
+            "Webflow CMS: $25.00; Circle Pro: $89.00",
+            "Webflow CMS: $25.00; Circle Bus.: $199.00"
+          ],
+          [
+            "Companion subtotal / mo",
+            "$195.08 ($3.90/member)",
+            "$559.74 ($3.73/member)",
+            "$1,617.00 ($539.00/site)"
+          ],
+          [
+            "Core platform benchmark / mo",
+            "Optix (50 incl., annual): $197.00",
+            "Coworks Hybrid (<=150, ann.): $149.00",
+            "Nexudus Base (3×$239+$150): $867.00"
+          ],
+          [
+            "Combined total / mo (yr)",
+            "$392.08 ($4,704.96/yr)",
+            "$708.74 ($8,504.88/yr)",
+            "$2,484.00 ($29,808.00/yr)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Annual Renewal Checklist: Eliminating Overlap & Hidden Cliffs",
+      "paragraphs": [
+        "Treat companion software as an annual line-by-line audit alongside utilities and janitorial contracts. Before renewing any subscription, pull the past 90 days of active seats, sent envelopes, contact counts, and AP counts from admin dashboards rather than trusting initial launch estimates.",
+        "Start by cutting duplicate surfaces. A core space-management app often covers member directories, simple announcements, and basic support messaging. Keep paid communities like Circle ($89–$419/mo) or Mighty Networks ($79–$419/mo) only when member retention or event ticket sales clearly justify the standalone fee. Second, audit every seat assigned to former reception interns or part-time hosts across Docusign, PandaDoc, Help Scout, Zendesk, Airtable, and Quo—moving rotating staff onto flat-fee tools like Crisp ($45/$95/mo) eliminates monthly seat cleanup altogether.",
+        "Finally, verify compliance boundaries that software invoices never cover. Paying for Xero, Docusign, IronWifi, or Spotipo does not automatically deliver PCI-DSS sign-off, network-security compliance certification, fire/occupancy building-code approval, or legally reviewed commercial leases. Budget external legal counsel, licensed electricians or network installers, and certified accountants separately from your SaaS spreadsheet."
+      ],
+      "bullets": [
+        "Audit AP count vs site count before locking Wi-Fi contracts: IronWifi wins at 5 APs per site across 3 sites ($195/mo vs Spotipo Pro $237/mo); Spotipo Pro wins on single dense floors with 10+ APs ($79/mo vs $130/mo).",
+        "Move off monthly billing only after 60 days of verified usage: PandaDoc Starter ($19 annual vs $35 monthly) and Quo Business ($23 vs $33) punish month-to-month inertia hardest.",
+        "Prune stale tour leads from Mailchimp quarterly to avoid crossing into higher contact bands or the $350/mo Premium tier unexpectedly.",
+        "Confirm whether Notion needs a paid custom domain ($8/$10/mo) when you already pay for Webflow CMS ($25/mo) or Framer Basic ($10/mo).",
+        "Never route large private-office retainers through Memberstack Basic (+4% transaction fee) when standard bank/ACH invoicing inside your core platform or Xero costs far less in fees."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much do companion tools add on top of a core coworking software subscription?",
+      "a": "In our three modeled annual-billing stacks using verified 2026 USD rate cards, companion tools add $195.08/mo for a lean 50-member site (49.8% of the $392.08/mo combined total with Optix), $559.74/mo for a 150-member growth site (79.0% of the $708.74/mo combined total with Coworks Hybrid), and $1,617.00/mo for a 3-site operator (65.1% of the $2,484.00/mo combined total with Nexudus base plans)."
+    },
+    {
+      "q": "When is IronWifi cheaper than Spotipo for coworking guest Wi-Fi?",
+      "a": "IronWifi charges $13/AP/mo with a $65/mo minimum, while Spotipo charges $59/loc/mo (Starter) or $79/loc/mo (Pro with paid vouchers). Spotipo Starter beats IronWifi at a single small site (1–5 APs), and Spotipo Pro wins on a single large floor with 10 APs ($79/mo vs $130/mo). Across 3 sites with 5 APs each (15 APs total), IronWifi Guest WiFi drops to $195/mo versus $237/mo for Spotipo Pro—saving $42/mo ($504/yr) when paid vouchers are not needed."
+    },
+    {
+      "q": "Should a small coworking space start with Docusign or PandaDoc for membership agreements?",
+      "a": "If one manager sends low-volume agreements, Docusign Personal costs $11/mo ($132/yr), while PandaDoc offers a free tier limited to 5 docs/mo. Once two or more staff need shared templates, PandaDoc Starter billed annually costs $19/seat/mo ($38/mo for 2 seats) versus Docusign Standard at $30/user/mo annual ($60/mo for 2 seats). Avoid staying on PandaDoc Starter monthly ($35/seat/mo), which adds 84.2% per seat."
+    },
+    {
+      "q": "Why does flat workspace chat pricing matter for multi-site reception teams?",
+      "a": "Per-agent helpdesks multiply quickly when part-time hosts and site managers each require logins. For example, 4 agents on Zendesk Suite Team ($55/agent/mo annual) cost $220/mo, whereas Crisp Essentials costs a flat $95/mo across the workspace—saving $125/mo ($1,500/yr) if you do not need Zendesk's deeper suite tooling."
+    },
+    {
+      "q": "Are Xero's $27, $59, and $97 monthly rates introductory promos or standard US list prices?",
+      "a": "They are standard US list prices after introductory promotions expire: Early $27/mo, Growing $59/mo, and Established $97/mo. Budgeting on standard post-promo list pricing avoids mid-year surprises when promotional discounts end."
+    },
+    {
+      "q": "What happened to OpenPhone in the 2026 coworking software catalog?",
+      "a": "OpenPhone rebranded to Quo. Verified 2026 published tiers are Starter at $15/user/mo annual ($19 monthly), Business at $23/user/mo annual ($33 monthly), and Scale at $35/user/mo annual ($47 monthly)."
+    },
+    {
+      "q": "Do paid e-signature, accounting, or Wi-Fi tools replace legal or security compliance sign-off?",
+      "a": "No. Software subscriptions handle workflow automation, document storage, bookkeeping, and guest Wi-Fi portals only. They do not constitute commercial lease or real-estate legal advice, fire or occupancy building-code certification, network-security compliance certification, or PCI-DSS sign-off."
+    }
+  ],
+  "sources": [
+    { "label": "IronWifi Pricing", "url": "https://www.ironwifi.com/pricing/" },
+    { "label": "Spotipo Pricing", "url": "https://www.spotipo.com/pricing-latest" },
+    { "label": "Docusign Products and Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "PandaDoc Pricing", "url": "https://www.pandadoc.com/pricing/" },
+    { "label": "Xero US Pricing Plans", "url": "https://www.xero.com/us/pricing-plans/" },
+    { "label": "Zendesk Pricing", "url": "https://www.zendesk.com/pricing/" },
+    { "label": "Help Scout Pricing", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Crisp Pricing", "url": "https://crisp.chat/en/pricing/" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Mailchimp Marketing Pricing", "url": "https://mailchimp.com/pricing/marketing/" },
+    { "label": "Slack Pricing", "url": "https://slack.com/pricing" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" },
+    { "label": "Airtable Pricing", "url": "https://www.airtable.com/pricing" },
+    { "label": "Linear Pricing", "url": "https://linear.app/pricing" },
+    { "label": "Zapier Pricing", "url": "https://zapier.com/pricing" },
+    { "label": "Quo (OpenPhone) Pricing", "url": "https://www.quo.com/pricing" },
+    { "label": "Loom Pricing", "url": "https://www.loom.com/pricing" },
+    { "label": "Circle Pricing", "url": "https://circle.so/pricing" },
+    { "label": "Mighty Networks Pricing", "url": "https://www.onmighty.com/pricing" },
+    { "label": "Ghost Pricing", "url": "https://ghost.org/pricing/" },
+    { "label": "Memberstack Pricing", "url": "https://www.memberstack.com/pricing" },
+    { "label": "Webflow Pricing", "url": "https://webflow.com/pricing" },
+    { "label": "Framer Pricing", "url": "https://www.framer.com/pricing" },
+    { "label": "Optix Pricing", "url": "https://www.optixapp.com/pricing/" },
+    { "label": "Coworks Pricing", "url": "https://www.coworks.com/pricing" },
+    { "label": "Nexudus Pricing", "url": "https://www.nexudus.com/pricing" }
+  ]
+}

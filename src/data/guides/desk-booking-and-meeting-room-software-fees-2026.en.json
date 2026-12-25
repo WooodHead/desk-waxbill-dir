@@ -1,0 +1,216 @@
+{
+  "slug": "desk-booking-and-meeting-room-software-fees-2026",
+  "title": "Desk Booking & Meeting Room Software Fees 2026: Per-Space, Per-User, Display Device & Scheduling-Link Pricing",
+  "subtitle": "Comparing published 2026 USD rate cards across Skedda, deskbird, Envoy, Joan, DeskFlex, Officely, Meeting Room 365, Cal.com, Calendly, Acuity Scheduling, SavvyCal, Setmore, quote-only Robin and Kadence, and clean-SPDX open-source tools.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. This guide is NOT commercial lease or real-estate legal advice, fire or occupancy building-code certification, network-security compliance certification, or PCI-DSS sign-off. Always verify live quotes, device requirements, and contract terms directly with each vendor.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Four Billing Units Behind Desk and Room Software",
+      "paragraphs": [
+        "Workplace managers searching for hot-desk, conference room, or tour-scheduling software frequently compare headline prices that do not measure the same thing. A $9/month room-screen license, a $3.75/user/month hybrid scheduling seat, a $99/month 15-space tier, and a $500/month minimum commitment produce dramatically different annual bills depending on the ratio of people to bookable desks and rooms.",
+        "Within DeskWaxbill's 153-item catalog verified on 2026-12-25, the 33-tool desk-rooms category splits cleanly across four published billing units plus quote-only enterprise suites such as Robin and Kadence. Twelve modeled commercial and freemium platforms publish clear USD pricing rules: Skedda, Officely, Envoy, deskbird, Joan, Meeting Room 365, DeskFlex, Cal.com, Calendly, Acuity Scheduling, SavvyCal, and Setmore. This guide maps every verbatim rate card onto identical space counts, employee counts, display counts, and team-size scenarios so buyers can compare apples to apples.",
+        "Two mathematical surprises jump out immediately from the 2026 rate cards. First, Officely's $2/bookable space/month annual rate ($2.50 monthly) carries a $500/month minimum commitment, so smaller offices do not cross break-even until 250 bookable spaces on annual billing (or 200 on monthly billing). Second, for a hybrid organization of 300 active users sharing 150 bookable resources, per-user pricing on deskbird ($3.75 x 300 = $1,125.00/month) actually surpasses Envoy Visitors plus Desks/Rooms combined ($362 + 150 x $5 = $1,112.00/month) — even before evaluating Envoy's other modules."
+      ],
+      "bullets": [
+        "Per-space and per-resource billing (Skedda, Officely, Envoy Desks/Rooms): Best when many part-time staff share a compact inventory of bookable desks, booths, or conference rooms.",
+        "Per-active-user billing (deskbird, Envoy Protect): Predictable when employee headcount is low relative to spare rooms, but scales linearly with payroll or active users.",
+        "Per-display-device and modular signage (Joan, Meeting Room 365): Ideal when the core requirement is tablet or e-paper door displays, lobby TVs, or visitor kiosks without replacing a full workplace suite.",
+        "Scheduling-link seats and flat tiers (Cal.com, Calendly, Acuity Scheduling, SavvyCal, Setmore): Purpose-built for external space tours, sales calls, and appointment bookings rather than floor-plan desk maps."
+      ],
+      "table": {
+        "headers": ["Platform", "Primary Billing Unit", "Published USD Entry Rate", "Tiers & Key Published Add-Ons", "Billing Notes & Scope"],
+        "rows": [
+          ["Skedda", "Per space tier (annual)", "$99/mo (15 spaces)", "20: $149, 25: $199, 35: $249, 45: $349/mo; Visitor add-on $99/mo", "Billed annually per published space tier"],
+          ["deskbird", "Per active user", "$3.75/user/mo", "Starts from 25 active users", "Hybrid desk and room scheduling"],
+          ["Envoy", "Modular (loc + resource + user)", "$362/loc/mo (Visitors)", "Desks/Rooms $5/resource/mo; Deliveries $250/loc/mo; Protect $2/user/mo", "Visitors billed annually per location"],
+          ["Joan", "Base + extra display license", "$51/mo start", "Each extra connected display device license $10.99/mo", "Hardware-paired room display licensing"],
+          ["DeskFlex", "Flat tier (per location)", "$50/mo (Growth)", "Professional $75/mo with Entra and Okta SSO", "Verify capacity bounds directly at checkout"],
+          ["Officely", "Per bookable space w/ floor", "$500/mo minimum", "$2/space/mo annual ($2.50 monthly)", "Minimum clears at 250 spaces ann / 200 spaces mo"],
+          ["Meeting Room 365", "Per device / module", "$9/mo (Display)", "Room Display $9, Room TV $9, Desk Booking $19, Visitor Kiosk $49/mo", "Mix-and-match room signage & booking modules"],
+          ["Cal.com", "Per user (freemium)", "$0 individual / $12 Teams", "Organizations $28/user/mo", "Open-source sibling calcom/cal.diy (MIT)"],
+          ["Calendly", "Per seat (freemium)", "$0 free / $10 Standard", "Teams $16/seat/mo; Enterprise starts at $15k/yr", "Widely used for tour & client booking links"],
+          ["Acuity Scheduling", "Flat tier", "$16 ann / $20 mo", "Standard $27/$34; Premium $55/$69 mo (annual/monthly)", "Flat plan rather than per-seat multiplier"],
+          ["SavvyCal", "Per user", "$10 ann / $12 mo", "Basic $10/user/mo annual ($12 monthly)", "Shared room and tour scheduling links"],
+          ["Setmore", "Per user (freemium)", "$0 (up to 4) / $5 Pro ann", "Pro $5/user/mo annual ($12 monthly) w/ unlimited staff", "Free tier covers up to 4 users"],
+          ["Robin", "Quote-only", "Custom quote", "No public USD rate table captured", "Enterprise desk & room suite benchmark"],
+          ["Kadence", "Quote-only", "Custom quote", "No public USD rate table captured", "Enterprise hybrid coordination benchmark"]
+        ]
+      }
+    },
+    {
+      "heading": "Per-Space and Per-Resource Economics: Skedda, Officely, and Envoy Desks/Rooms",
+      "paragraphs": [
+        "When space inventory is strictly capped — say 15 meeting rooms in a coworking hub or 35 reservable desks on a single floor — paying per bookable resource insulates the budget against growing member lists or occasional visitors. Skedda, Officely, and Envoy's Desks/Rooms module all anchor pricing on bookable spaces, yet their curves diverge sharply from 15 up to 300 spaces.",
+        "Skedda publishes five annual space tiers: 15 spaces at $99/month ($6.60/space/month), 20 spaces at $149/month ($7.45/space), 25 spaces at $199/month ($7.96/space), 35 spaces at $249/month ($7.11/space), and 45 spaces at $349/month ($7.76/space). Notice the mild sawtooth pattern: effective unit cost peaks at 25 spaces ($7.96/space) before dipping back down at 35 spaces ($7.11/space). Adding Skedda's Visitor add-on adds a flat $99/month across every tier ($198 to $448/month). Above 45 spaces, buyers should confirm expanded tiers directly with Skedda.",
+        "Envoy prices its Desks/Rooms module linearly at $5/resource/month with no published minimum floor listed in our rate-card summary. Standalone, Envoy Desks/Rooms undercuts Skedda at every published tier — $75 vs $99 at 15 spaces, $125 vs $199 at 25 spaces, $175 vs $249 at 35 spaces, and $225 vs $349 at 45 spaces. However, buyers must verify with Envoy whether Desks/Rooms can be contracted standalone or requires bundling Visitors ($362/loc/mo annual), which flips the comparison completely.",
+        "Officely illustrates the power of a minimum-spend floor. Its unit rates look lowest on paper ($2/bookable space/month annual, $2.50 monthly), yet the $500/month minimum commitment locks every office from 15 spaces through 200 spaces (monthly) or 250 spaces (annual) at $500/month. At 15 spaces, that creates an effective rate of $33.33/space/month — over five times Skedda's $6.60/space. Officely only becomes the cheapest per-space option above 100 resources versus Envoy ($500 each at 100 spaces), and it unlocks full unit efficiency at 250 spaces annual ($500/month, $2.00/space) and 300 spaces annual ($600/month versus Envoy Desks/Rooms at $1,500/month)."
+      ],
+      "table": {
+        "headers": ["Bookable Spaces / Resources", "Skedda Annual (Eff. $/Space)", "Skedda + Visitor ($99/mo)", "Officely Annual ($2, $500 Min)", "Officely Monthly ($2.50, $500 Min)", "Envoy Desks/Rooms ($5/Res)"],
+        "rows": [
+          ["15 spaces", "$99.00 ($6.60/sp)", "$198.00", "$500.00 ($33.33/sp)", "$500.00 ($33.33/sp)", "$75.00"],
+          ["20 spaces", "$149.00 ($7.45/sp)", "$248.00", "$500.00 ($25.00/sp)", "$500.00 ($25.00/sp)", "$100.00"],
+          ["25 spaces", "$199.00 ($7.96/sp)", "$298.00", "$500.00 ($20.00/sp)", "$500.00 ($20.00/sp)", "$125.00"],
+          ["35 spaces", "$249.00 ($7.11/sp)", "$348.00", "$500.00 ($14.29/sp)", "$500.00 ($14.29/sp)", "$175.00"],
+          ["45 spaces", "$349.00 ($7.76/sp)", "$448.00", "$500.00 ($11.11/sp)", "$500.00 ($11.11/sp)", "$225.00"],
+          ["100 spaces", "Confirm >45 tier", "Confirm >45 tier", "$500.00 ($5.00/sp)", "$500.00 ($5.00/sp)", "$500.00"],
+          ["150 spaces", "Confirm >45 tier", "Confirm >45 tier", "$500.00 ($3.33/sp)", "$500.00 ($3.33/sp)", "$750.00"],
+          ["200 spaces", "Confirm >45 tier", "Confirm >45 tier", "$500.00 ($2.50/sp)", "$500.00 ($2.50/sp)", "$1,000.00"],
+          ["250 spaces", "Confirm >45 tier", "Confirm >45 tier", "$500.00 ($2.00/sp)", "$625.00 ($2.50/sp)", "$1,250.00"],
+          ["300 spaces", "Confirm >45 tier", "Confirm >45 tier", "$600.00 ($2.00/sp)", "$750.00 ($2.50/sp)", "$1,500.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Per-Active-User vs Modular Workplace Suites: deskbird vs Envoy Full Stack",
+      "paragraphs": [
+        "Hybrid corporate offices frequently compare per-user tools like deskbird ($3.75/active user/month starting from 25 users) against modular suites like Envoy (Visitors $362/loc/mo annual, Desks/Rooms $5/resource/mo, Deliveries $250/loc/mo, and Protect $2/user/mo). Because these tools charge on headcount, location, and resource counts simultaneously, realistic profiles pairing headcount with desk/room counts reveal the true break-even points.",
+        "For a 25-user team using 15 bookable resources, deskbird totals $93.75/month — less than a quarter of Envoy Visitors plus Desks/Rooms ($437/month). At 50 users and 25 resources, deskbird ($187.50/month) still costs less than half of Envoy Visitors plus Desks/Rooms ($487/month) and less than one-quarter of Envoy's full four-module stack ($837/month). Even at 100 users and 45 resources, deskbird ($375.00/month) stays $212/month below Envoy Visitors plus Desks/Rooms ($587/month).",
+        "At higher headcounts, however, linear per-user multiplication catches up fast. At 150 users sharing 45 resources, deskbird hits $562.50/month — just $24.50/month below Envoy Visitors plus Desks/Rooms ($587/month). At 300 users sharing 150 resources, deskbird climbs to $1,125.00/month, overtaking Envoy Visitors plus Desks/Rooms ($1,112.00/month) by $13/month. Adding Envoy Deliveries ($250/loc/mo) and Protect ($2/user/mo) pushes Envoy's full four-module deployment to $1,037/month at 100 users/45 resources, $1,512/month at 200 users/100 resources, and $1,962/month at 300 users/150 resources."
+      ],
+      "table": {
+        "headers": ["Profile (Active Users & Resources)", "deskbird ($3.75/User, 25+ Min)", "Envoy Visitors + Desks/Rooms", "Envoy Vis. + Deliv. + Desks/Rooms", "Envoy Full Stack (+Protect $2/User)"],
+        "rows": [
+          ["25 users / 15 resources", "$93.75", "$437.00", "$687.00", "$737.00"],
+          ["50 users / 25 resources", "$187.50", "$487.00", "$737.00", "$837.00"],
+          ["100 users / 45 resources", "$375.00", "$587.00", "$837.00", "$1,037.00"],
+          ["150 users / 45 resources", "$562.50", "$587.00", "$837.00", "$1,137.00"],
+          ["200 users / 100 resources", "$750.00", "$862.00", "$1,112.00", "$1,512.00"],
+          ["300 users / 150 resources", "$1,125.00", "$1,112.00", "$1,362.00", "$1,962.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Room Display Licenses & Lightweight Desk Tools: Joan, Meeting Room 365, and DeskFlex",
+      "paragraphs": [
+        "Not every workspace needs a multi-module workplace platform. Organizations already running Google Workspace or Microsoft 365 often buy door-mounted room display software or lightweight SSO-enabled desk scheduling as standalone layers. Three vendors in DeskWaxbill's verified rate cards address this segment cleanly: Joan, Meeting Room 365, and DeskFlex.",
+        "Joan starts at $51/month, with each extra connected display device license priced at $10.99/month. Because our verified rate-card summary does not assume how many screens are bundled into the $51/month starting price, the table below models strictly by number of extra display licenses (+0, +4, +9, +14, and +19 extra displays), giving transparent totals from $51.00 to $259.81/month — and reminding buyers to verify base screen count and e-paper hardware purchase costs separately.",
+        "Meeting Room 365 unbundles four low-cost modules: Meeting Room Display ($9/month), Room TV ($9/month), Desk Booking ($19/month), and Visitor Kiosk ($49/month). For signage alone, 10 room displays total $90/month and 20 room displays total $180/month. Combining 10 room displays with 1 Room TV, 1 Desk Booking module, and 1 Visitor Kiosk brings the software stack to $167/month ($90 + $9 + $19 + $49) — less than half of Envoy Visitors alone ($362/loc/mo). Confirm whether Desk Booking ($19/mo) and Visitor Kiosk ($49/mo) apply per office or per device in your target rollout.",
+        "DeskFlex offers two published flat-entry tiers: Growth at $50/month for hybrid desk scheduling and Professional at $75/month adding Microsoft Entra and Okta SSO. That $25/month step-up for enterprise identity integration is unusually explicit compared with competitors that restrict SSO to custom Enterprise contracts. Buyers should confirm room/desk caps and user limits on both tiers before purchasing."
+      ],
+      "table": {
+        "headers": ["Deployment Scope", "Joan ($51 Base + Extra Licenses) [1]", "MR365 (Displays Only, $9 Each)", "MR365 (Displays + 1 TV + 1 Desk + 1 Kiosk) [2]", "DeskFlex Published Tier"],
+        "rows": [
+          ["Small (3 displays / +0 extra Joan)", "$51.00 (+0 extra)", "$27.00", "$104.00", "$50 Growth / $75 Pro"],
+          ["Compact (5 displays / +4 extra Joan)", "$94.96 (+4 extra)", "$45.00", "$122.00", "$50 Growth / $75 Pro"],
+          ["Mid-size (10 displays / +9 extra Joan)", "$149.91 (+9 extra)", "$90.00", "$167.00", "$50 Growth / $75 Pro"],
+          ["Growing (15 displays / +14 extra Joan)", "$204.86 (+14 extra)", "$135.00", "$212.00", "$50 Growth / $75 Pro"],
+          ["Large (20 displays / +19 extra Joan)", "$259.81 (+19 extra)", "$180.00", "$257.00", "$50 Growth / $75 Pro"]
+        ]
+      },
+      "bullets": [
+        "[1] Joan totals add N x $10.99/mo extra connected display device licenses to the $51/mo start price; verify how many displays are included inside $51/mo on Joan's live checkout, and budget physical display hardware separately.",
+        "[2] Meeting Room 365 bundled column adds 1 Room TV ($9) + 1 Desk Booking ($19) + 1 Visitor Kiosk ($49) = $77/mo on top of $9/mo per Meeting Room Display; confirm multi-office or per-desk multipliers before scaling.",
+        "DeskFlex note: Microsoft Entra and Okta SSO are included on Professional ($75/mo) rather than hidden inside a five-figure enterprise tier; confirm maximum seat and desk capacity directly."
+      ]
+    },
+    {
+      "heading": "Scheduling-Link Software for Tours, Call Booths & External Bookings",
+      "paragraphs": [
+        "Coworking operators and community managers often pair desk-booking systems with external scheduling links for building tours, trial-day intakes, conference-room inquiries, and member coaching calls. Five scheduling-link vendors publish clear USD rates in DeskWaxbill's 2026 audit: Cal.com, Calendly, Acuity Scheduling, SavvyCal, and Setmore.",
+        "For solo operators (1 user), three tools offer $0 entry tiers: Cal.com (free forever for individuals), Calendly (free tier available), and Setmore (free up to 4 users!). Once a team reaches 5 to 20 schedulers, billing structures separate rapidly. Setmore Pro costs just $5/user/month billed annually ($12 monthly — a 58.3% annual discount) with unlimited staff, making 20 seats $100/month annual ($240 monthly). Calendly Standard ($10/seat/mo) and SavvyCal Basic annual ($10/user/mo; $12 monthly, saving 16.7%) both hit $200/month at 20 seats, while Cal.com Teams ($12/user/mo) lands at $240/month and Calendly Teams ($16/seat/mo) hits $320/month.",
+        "Notice the sharp ceiling jumps on Cal.com Organizations ($28/user/mo, or $560/month for 20 seats) and Calendly Enterprise (starting at $15,000/year, equivalent to $1,250/month!). By contrast, Acuity Scheduling uses flat plan tiers rather than multiplying per seat: Starter is $16/month annual ($20 monthly, 20.0% saved), Standard is $27/month annual ($34 monthly, 20.6% saved), and Premium is $55/month annual ($69 monthly, 20.3% saved) — verify each tier's calendar-count allowance on Acuity's live pricing page if you manage more than a handful of staff or rooms."
+      ],
+      "table": {
+        "headers": ["Platform & Tier", "1 User", "4 Users", "5 Users", "10 Users", "20 Users", "Billing Cycle / Key Limit"],
+        "rows": [
+          ["Cal.com Free (Individual)", "$0.00", "N/A (Teams)", "N/A (Teams)", "N/A (Teams)", "N/A (Teams)", "Free forever for individuals"],
+          ["Cal.com Teams", "$12.00", "$48.00", "$60.00", "$120.00", "$240.00", "Per user/mo; OSS sibling MIT"],
+          ["Cal.com Organizations", "$28.00", "$112.00", "$140.00", "$280.00", "$560.00", "Per user/mo"],
+          ["Calendly Standard", "$10.00", "$40.00", "$50.00", "$100.00", "$200.00", "Per seat/mo; free tier available"],
+          ["Calendly Teams", "$16.00", "$64.00", "$80.00", "$160.00", "$320.00", "Per seat/mo; Enterprise from $15k/yr ($1,250/mo)"],
+          ["SavvyCal Basic (Annual)", "$10.00", "$40.00", "$50.00", "$100.00", "$200.00", "Saves 16.7% vs $12/user/mo monthly"],
+          ["SavvyCal Basic (Monthly)", "$12.00", "$48.00", "$60.00", "$120.00", "$240.00", "Per user/mo, no annual lock"],
+          ["Setmore Free", "$0.00", "$0.00", "Upgrade req.", "Upgrade req.", "Upgrade req.", "Free up to 4 users"],
+          ["Setmore Pro (Annual)", "$5.00", "$20.00", "$25.00", "$50.00", "$100.00", "Saves 58.3% vs $12/user/mo monthly"],
+          ["Setmore Pro (Monthly)", "$12.00", "$48.00", "$60.00", "$120.00", "$240.00", "Per user/mo; unlimited staff"],
+          ["Acuity Scheduling (Flat Tiers)", "$16-$55 ann", "Check cal cap", "Check cal cap", "Check cal cap", "Check cal cap", "Starter $16/$20, Std $27/$34, Prem $55/$69 mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Quote-Only Benchmarks (Robin, Kadence) & Clean-SPDX Open-Source Options",
+      "paragraphs": [
+        "Enterprise hybrid-office platforms Robin (robinpowered.com/pricing) and Kadence (kadence.co/pricing/) operate quote-only pricing pages with no published USD table captured in our 2026-12-25 audit. When requesting quotes from Robin or Kadence, anchor discussions against the modeled benchmarks above: Skedda ($6.60–$7.96/space/mo up to 45 spaces), deskbird ($3.75/active user/mo from 25 users), Officely ($2/space/mo annual above its 250-space floor), and Envoy ($5/resource/mo plus modular add-ons).",
+        "Teams with internal IT capacity can also review five clean-SPDX open-source booking and scheduling repositories that passed DeskWaxbill's strict license audit at $0 software license cost (totaling 56,378 GitHub stars among these five booking tools within the 11-repo, 158,998-star catalog). Note two important audit exclusions: LibreBooking/librebooking (873 stars, GPL-3.0, last push 2026-12-25) is an active clean-SPDX room-booking project omitted from the directory solely because automated media capture lacked both logo and preview files; meanwhile, stale or non-SPDX repositories such as julia-/room-booking-system (584 stars, NONE, last push 2022-12-22) and neokoenig/RoomBooking (192 stars, NONE, last push 2018-04-09) were excluded strictly on licensing and maintenance grounds."
+      ],
+      "table": {
+        "headers": ["Repository", "GitHub Stars", "SPDX License", "Last Push Date", "Catalog Status & Primary Focus"],
+        "rows": [
+          ["calcom/cal.diy", "51,088", "MIT", "2026-12-25", "Cataloged ($0 license); self-hosted scheduling infrastructure"],
+          ["alextselegidis/easyappointments", "4,566", "GPL-3.0", "2026-12-21", "Cataloged ($0 license); appointment & room slot booking"],
+          ["seatsurfing/seatsurfing", "324", "GPL-3.0", "2026-12-25", "Cataloged ($0 license); hot-desk & seat booking"],
+          ["classroombookings/classroombookings", "227", "AGPL-3.0", "2026-11-27", "Cataloged ($0 license); recurring room timetable booking"],
+          ["sebo-b/warp", "173", "MIT", "2026-10-29", "Cataloged ($0 license); lightweight desk/room scheduler"],
+          ["LibreBooking/librebooking", "873", "GPL-3.0", "2026-12-25", "Media-skipped (clean SPDX; omitted solely due to capture parity)"]
+        ]
+      }
+    },
+    {
+      "heading": "Buyer Selection Guide, Methodology & Compliance Notice",
+      "paragraphs": [
+        "Choosing the right fee model comes down to four variables: your ratio of people to bookable desks/rooms, whether you need physical door screens or lobby kiosks, whether IT mandates Entra/Okta SSO, and whether bookings serve internal staff or external visitors and tours. When more than 3 employees share each desk or room, per-space models (Skedda up to 45 spaces, Officely at 250+ spaces, or Envoy Desks/Rooms) usually beat per-active-user subscriptions. When nearly every employee needs a dedicated calendar booking link for external tours or client calls, Setmore Pro ($5 annual), SavvyCal Basic ($10 annual), Calendly Standard ($10), or Cal.com Teams ($12) deliver much tighter unit economics than full workplace suites.",
+        "Always check compliance and operational boundaries before rollout. Meeting room and desk-booking platforms manage schedules and occupancy convenience, not statutory fire-code capacity enforcement, emergency-egress certification, real-estate lease interpretation, network-security audits, or PCI-DSS payment sign-offs. Confirm data-retention rules, SSO protocols, calendar sync permissions, and hardware warranty terms directly with the vendor.",
+        "Methodology: All rate cards, stars, SPDX licenses, push dates, and URLs reflect DeskWaxbill's 2026-12-25 audit of 153 verified items (including 33 desk-rooms products, 42 modeled commercial/freemium vendors, 11 cataloged clean-SPDX open-source repos, and 100 quote-only vendors). No guessed intermediate tiers, hardware bundles, or unlisted enterprise discounts are added."
+      ],
+      "bullets": [
+        "Under 45 bookable spaces with shared access: benchmark Skedda ($99–$349/mo annual) against Envoy Desks/Rooms standalone eligibility ($75–$225/mo).",
+        "250+ bookable spaces on annual billing: Officely clears its $500/mo floor at 250 spaces ($2.00/space/mo), outperforming $5/resource linear models.",
+        "Need low-cost room tablets and kiosks without an enterprise suite: compare Meeting Room 365 ($9/display, $9 TV, $19 desk, $49 kiosk) with Joan ($51 base + $10.99/extra display).",
+        "Need Entra or Okta SSO quickly: DeskFlex Professional ($75/mo) publishes SSO explicitly without pushing you to a custom Enterprise quote.",
+        "Self-hosting option: confirm hosting, backup, TLS, and copyleft obligations (GPL-3.0 / AGPL-3.0) before deploying open-source tools like Seatsurfing, Easy!Appointments, or Cal.diy (MIT)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does Officely's $500/month minimum commitment actually make sense?",
+      "a": "Officely bills $2/bookable space/month on annual billing ($2.50 monthly) with a $500/month minimum. That floor clears at exactly 250 bookable spaces on annual billing or 200 spaces on monthly billing. Below 100 spaces, effective cost ranges from $5.00/space (100 spaces) up to $33.33/space (15 spaces), which is far pricier than Skedda ($6.60–$7.96/space up to 45 spaces) or Envoy Desks/Rooms ($5/resource). Above 150 to 300 spaces, Officely undercuts Envoy Desks/Rooms substantially ($500–$600 vs $750–$1,500)."
+    },
+    {
+      "q": "Is Skedda cheaper per space at 35 spaces or 25 spaces?",
+      "a": "On published annual tiers, Skedda charges $199/month for 25 spaces ($7.96/space/month) and $249/month for 35 spaces ($7.11/space/month). That means scaling from 25 to 35 spaces adds 10 spaces for only $50/month ($5.00 per incremental space), making the 35-space tier more cost-efficient per unit than the 25-space tier. Adding Skedda's Visitor add-on costs a flat $99/month regardless of space count."
+    },
+    {
+      "q": "How do deskbird and Envoy compare for a 100-person vs 300-person hybrid office?",
+      "a": "At 100 active users sharing 45 bookable resources, deskbird costs $375.00/month ($3.75/user) versus $587/month for Envoy Visitors ($362) plus Desks/Rooms ($225). At 300 active users sharing 150 resources, however, deskbird reaches $1,125.00/month while Envoy Visitors plus Desks/Rooms totals $1,112.00/month ($362 + $750). Adding Envoy Deliveries ($250/loc/mo) and Protect ($2/user/mo) lifts the 300-user full Envoy stack to $1,962/month."
+    },
+    {
+      "q": "What is the cheapest way to deploy meeting room door displays for 10 rooms?",
+      "a": "Among published 2026 software rate cards, Meeting Room 365 lists $9/month per Meeting Room Display, totaling $90/month for 10 displays (excluding physical tablets/mounts). Joan starts at $51/month plus $10.99/month per extra connected display device license; with 9 extra licenses (+9), Joan totals $149.91/month (verify how many devices are included in the $51 base before comparing 1:1, and check e-paper hardware pricing separately)."
+    },
+    {
+      "q": "Which desk-booking tool explicitly includes Entra and Okta SSO under $100/month?",
+      "a": "DeskFlex publishes Microsoft Entra and Okta SSO on its Professional tier at $75/month (its Growth tier without SSO is $50/month). Confirm maximum desk, room, and user capacity with DeskFlex during checkout to verify it fits your headcount."
+    },
+    {
+      "q": "Which scheduling-link tool gives the lowest cost for a 10-person tour and sales team?",
+      "a": "Setmore Pro billed annually is the lowest per-user rate verified at $5/user/month ($50/month for 10 users, saving 58.3% versus $12 monthly) with unlimited staff. Calendly Standard ($10/seat) and SavvyCal Basic annual ($10/user) both total $100/month for 10 seats, Cal.com Teams ($12/user) totals $120/month, and Calendly Teams ($16/seat) totals $160/month. Acuity Scheduling offers flat tiers ($16–$55 annual / $20–$69 monthly) — verify calendar limits before deploying for 10 staff."
+    },
+    {
+      "q": "Why are Robin and Kadence marked quote-only?",
+      "a": "Neither Robin (robinpowered.com/pricing) nor Kadence (kadence.co/pricing/) displayed a public USD rate table during our 2026-12-25 audit. Buyers evaluating them should request itemized per-seat vs per-resource pricing, SSO fees, and minimum commitments, then compare against verified benchmarks from Skedda, deskbird, Envoy, and Officely."
+    },
+    {
+      "q": "Are open-source room-booking tools truly free?",
+      "a": "Software license fees are $0 for clean-SPDX projects like calcom/cal.diy (51,088 stars, MIT), alextselegidis/easyappointments (4,566 stars, GPL-3.0), seatsurfing/seatsurfing (324 stars, GPL-3.0), classroombookings/classroombookings (227 stars, AGPL-3.0), and sebo-b/warp (173 stars, MIT). However, self-hosting still requires cloud compute, backups, uptime monitoring, security patching, and compliance review for copyleft licenses (GPL-3.0 / AGPL-3.0)."
+    }
+  ],
+  "sources": [
+    { "label": "Skedda Official Pricing", "url": "https://www.skedda.com/pricing" },
+    { "label": "deskbird Official Pricing", "url": "https://www.deskbird.com/pricing" },
+    { "label": "Envoy Official Pricing", "url": "https://envoy.com/pricing/" },
+    { "label": "Joan Official Pricing", "url": "https://getjoan.com/pricing/" },
+    { "label": "DeskFlex Official Pricing", "url": "https://www.deskflex.com/pricing/" },
+    { "label": "Officely Official Pricing", "url": "https://www.getofficely.com/pricing" },
+    { "label": "Meeting Room 365 Official Pricing", "url": "https://www.meetingroom365.com/pricing" },
+    { "label": "Cal.com Official Pricing", "url": "https://cal.com/pricing" },
+    { "label": "Calendly Official Pricing", "url": "https://calendly.com/pricing" },
+    { "label": "Acuity Scheduling Official Pricing", "url": "https://acuityscheduling.com/pricing" },
+    { "label": "SavvyCal Official Pricing", "url": "https://savvycal.com/pricing" },
+    { "label": "Setmore Official Pricing", "url": "https://www.setmore.com/pricing" },
+    { "label": "Robin Official Pricing (Quote-Only)", "url": "https://robinpowered.com/pricing" },
+    { "label": "Kadence Official Pricing (Quote-Only)", "url": "https://kadence.co/pricing/" }
+  ]
+}
