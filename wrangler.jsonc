@@ -47,6 +47,10 @@
         {
           "pattern": "deskwaxbill.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "deskwaxbill-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
